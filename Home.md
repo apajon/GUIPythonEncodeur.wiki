@@ -8,15 +8,12 @@ This program, written in Python, allows us to use the encoder simply. We designe
 #### 1.1 Touchscreen display
 Connect the rapsberry Pie to the official touchscreen.
 
-
-[IMAGE]
+![](https://github.com/apajon/GUIPythonEncodeur/blob/f738b070a56b26b4eb2fb8a3b9175f67f15b2ff4/_IMAGES%20DOCUMENTATION/1.JPG)
 
 #### 1.2 Choose the OS
 Download image at [https://www.raspberrypi.org/software/operating-systems/](https://www.raspberrypi.org/software/operating-systems/).
 
 Choose “Raspberry Pi OS with desktop”
-
-It must be an image file with .zip extension.
 
 #### 1.3 Install the OS
 
