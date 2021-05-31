@@ -550,6 +550,55 @@ A new window will open with graph and plot based on the last data log file with:
 
 **Note**: You need to close the plot window before accessing the main GUI.
 
+### 2.9 Language
+
+You can choose the language you want the text in the software to be displayed. To do that, select in the menu bar _Display_, then _Language_, and you can choose between English (ENG) and French (FR).
+
+Note: When you chose the application, the language setting is saved when you re-open it.
+
+### 2.10 Color settings
+
+We have designed this application to be customisable. The user can personnalise it to be like he wants.
+
+#### 2.10.1 Clear mode
+
+The clear mode is mostly made of white and light tones, and the text is black. To choose it, select in the menu bar _Display_, then _Color_, then _Clear mode_.
+
+[IMAGE]
+
+#### 2.10.2 Dark mode
+
+The clear mode is mostly made of darkened grey tones, and the text is black. To choose it, select in the menu bar _Display_, then _Color_, then _Dark mode_.
+
+[IMAGE]
+
+#### 2.10.3 Personnalisable background color
+
+To choose the background color, select in the menu bar _Display_, then _Color_, then _Choose a background color_. A new tab with a color dialog will appear, in which you can choose the color you want for the background.
+
+[IMAGE]
+
+#### 2.10.4 Personnalisable text color
+
+To choose the text color, select in the menu bar _Display_, then _Color_, then _Choose a text Color_. A new tab with a color dialog will appear, in which you can choose the color you want for the text.
+
+[IMAGE]
+
+### 2.11 Font setting
+
+#### 2.11.1 Font
+
+To choose the font of the text, select in the menu bar _Display_, then _Modify font_, then _Font_. A new tab with a font dialog will appear, in which you can choose different parameters for the text like the font, its size and some styling.
+
+#### 2.11.2 Default font
+
+To reset the font parameters of the text to the default ones, select in the menu bar _Display_, then _Modify font_, then _Default font_. These default parameters are the 
+
+
+
+[IMAGE]
+
+
 ## Nétographie:
 
 [https://www.raspberrypi.org/documentation/configuration/wireless/access-point-routed.md](https://www.raspberrypi.org/documentation/configuration/wireless/access-point-routed.md)
