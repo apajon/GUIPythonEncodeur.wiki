@@ -438,6 +438,63 @@ The frame rate (FPS) of display is 10Hz, even if the measure sampling frequency 
 
 Clicking on the _Enregistrement_ checkbox starts the recording of measures in a data log file.
 
+[IMAGE]
+
+A message box will alert that the recording session has begun.
+
+[IMAGE]
+
+When the measures are recorded, the checkbox is checked and the slider is on the right place (the slider is only visual)
+
+[IMAGE]
+
+Clicking on the Enregistrement checkbox will stop the recording of measures in the data log file and a message box will alert that the recording session has stopped.
+
+[IMAGE]
+
+### 2.5 Reset distance
+
+The Reset distance button reset the displayed Distance to 0.
+
+Note: the displayed Distance is only visual and not recorded in the data log file.
+
+[IMAGE]
+
+### 2.6 Data interval
+
+In the Data interval section, you can select the minimal sampling period of counted impulse in milliseconds.
+
+[IMAGE]
+
+Note: This value does not influence the data display framerate.
+
+Note: The last saved value is used even if it is not the value written at the start of the system.
+
+Note: The min-max possible values are blocked. Check in `config.cfg` file in section `[encoder]` the value of `minivaluedataint `and `maxvaluedataint`. They must follow the encoder specifications.
+
+[IMAGE]
+
+### 2.7 Data log
+
+#### 2.7.1 Format file
+
+The data logs are recorded in a text file (.txt) in CSV format.
+
+The first line is the header column of the CSV format and the column delimiter is “, “.
+
+Note : don’t forget the space after the comma in the column delimiter.
+
+[IMAGE]
+
+The recorded data are:
+
+– TimeRecording: in second, the duration from the software opening.
+
+– PositionChange: the number of impulses detected by the encoder during the last time interval with a duration represented by TimeChange.
+
+– TimeChange: in millisecond, the time interval since the last time impulse where counted, related to PositionChange.
+
+– IndexTriggered: I don’t know what it is exactly since I have used it. Check Phidget22 documentation for more informations.
 
 
 
@@ -450,10 +507,3 @@ Clicking on the _Enregistrement_ checkbox starts the recording of measures in a 
 
 
 
-
-
-
-
-
-
-## 
