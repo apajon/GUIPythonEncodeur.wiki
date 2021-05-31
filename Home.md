@@ -294,9 +294,103 @@ Then install iptables with : `sudo DEBIAN_FRONTEND=noninteractive apt install -y
 
 It must have open a file. Scroll down to the end and add:
 
-interface wlan0      
-     static ip_address=192.168.4.1/24
-     nohook wpa_supplicant
+    interface wlan0      
+        static ip_address=192.168.4.1/24
+        nohook wpa_supplicant
+
+[IMAGE]
+
+`Ctrl+s` and then `Ctrl+x`
+
+sudo cp /etc/dhcpcd.conf /etc/dhcpcd.conf.AC
+
+You now have two files: `/etc/dhcpcd.conf.wifi` and `/etc/dhcpcd.conf.AC`. They will be used to activate or disactivate the Access Point.
+
+Note: when the Access Point is active, the Raspberry have no longer access to the internet or wifi network.
+
+###### 1.9.2.3 Configure the dnsmask with:
+
+`sudo mv /etc/dnsmasq.conf /etc/dnsmasq.conf.orig`
+
+`sudo nano /etc/dnsmasq.conf`
+
+It must have open a file. Scroll down to the end and add:
+
+    interface=wlan0 # Listening interface
+    dhcp-range=192.168.4.2,192.168.4.20,255.255.255.0,24h
+                    # Pool of IP addresses served via DHCP
+    domain=wlan     # Local wireless DNS domain
+    address=/gw.wlan/192.168.4.1
+                    # Alias for this router
+
+[IMAGE]
+
+Ctrl+s and then Ctrl+x
+
+`sudo rfkill unblock wlan`
+
+###### 1.9.2.4 Configure hostapd
+
+`sudo nano /etc/hostapd/hostapd.conf`
+
+It must have open a file. Scroll down to the end and add or modify as follow:
+
+    country_code=CA
+    interface=wlan0
+    ssid=PiEncoder
+    hw_mode=g
+    channel=7
+    macaddr_acl=0
+    auth_algs=1
+    ignore_broadcast_ssid=0
+    wpa=2
+    wpa_passphrase=amylior1234
+    wpa_key_mgmt=WPA-PSK
+    wpa_pairwise=TKIP
+    rsn_pairwise=CCMP
+
+Note the line `ssid=PiEncoder`: it configures the access point name.
+
+Note the line `wpa_passphrase=amylior1234`: it configures the access point password.
+
+Note the line `country_code=CA`: it configures the computer to use the correct wireless frequencies in the United Kingdom. Adapt this line and specify the two-letter ISO code of your country. See Wikipedia for a list of two-letter ISO 3166-1 country codes.
+
+[IMAGE]
+
+You can now connect via access point to the raspberryPi like on any wifi network. (WARNING, the internet connection is not shared via the access point)
+
+##### 1.9.3 Shortcut on Desktop
+
+When everything is OK, you can copy on the Desktop the files:
+
+`install_OS/activate_accessPoint.sh`
+
+and
+
+`install_OS/desactivate_accessPoint.sh`
+
+[IMAGE]
+
+
+You can now reboot the system.
+
+At reboot, the wifi is desactivated and the access point is activated. You can see the Raspberry access point on your computer or smartphone available wifi.
+
+To activate the wifi, use the activate shortcut. To activate access point, use desactivate shortcut.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
