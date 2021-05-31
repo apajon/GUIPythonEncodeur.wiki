@@ -8,6 +8,7 @@ This program, written in Python, allows us to use the encoder simply. We designe
 #### 1.1 Touchscreen display
 Connect the rapsberry Pie to the official touchscreen.
 
+
 [IMAGE]
 
 #### 1.2 Choose the OS
@@ -21,7 +22,7 @@ It must be an image file with .zip extension.
 
 Insert the SD memory card in the SD card reader usb dongle.
 
-[IMAGE]
+![1](https://github.com/apajon/GUIPythonEncodeur/blob/f738b070a56b26b4eb2fb8a3b9175f67f15b2ff4/_IMAGES%20DOCUMENTATION/1.JPG)
 
 Plug the usb dongle in your computer.
 
