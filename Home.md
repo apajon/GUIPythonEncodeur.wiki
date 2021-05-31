@@ -378,6 +378,65 @@ At reboot, the wifi is desactivated and the access point is activated. You can s
 
 To activate the wifi, use the activate shortcut. To activate access point, use desactivate shortcut.
 
+## 2 Use the Encoder software
+
+### 2.1 Start the recording software
+
+Normally you have an `Encoder_Control` folder on the desktop, open it.
+
+[IMAGE]
+
+You have an `Encoder_Control_GUI` executable. Execute it.
+
+[IMAGE]
+
+The RaspberryPie will ask how to execute the software. Select Execute (without terminal).
+
+Note: Execute with terminal can give additional information but is mainly for debug.
+
+[IMAGE]
+
+As the software is bundle in onefile, it may take time to execute. Be patient!
+
+[IMAGE]
+
+### 2.2 Connection to the encoder
+
+Click on _Connexion _and a message _Connection succeed_ will appear.
+
+[IMAGE]
+
+If nothing appears or a failed connection, try:
+
+– Unplug/plug the encoder
+
+– Go back to section the section Encoder software and install again
+
+– Contact the developer: adrien.pajon@gmail.com
+
+If everything goes well, if you move the encoder wheel, you will see the displaying numbers related to measures.
+
+Click on Déconnexion will disconnect the Encoder.
+
+### 2.3 Displayed measures
+
+The displayed measures in order from top to bottom are:
+
+– Time recording: in second, display the duration from the software opening
+
+– Position Change: the number of impulses detected by the encoder during the last time interval with a duration represented by Time Change.
+
+– Time Change: in millisecond, the time interval since the last time impulse where counted, related to Position Change
+
+– Distance: in decimeter, the total absolute recorded distance measured by the encoder, forward and backward. Distance is only visual and is not recorded.
+
+The frame rate (FPS) of display is 10Hz, even if the measure sampling frequency is higher, because higher FPS is too quick to be observable by humans.
+
+[IMAGE]
+
+### 2.4 Record data
+
+Clicking on the _Enregistrement_ checkbox starts the recording of measures in a data log file.
 
 
 
@@ -396,10 +455,5 @@ To activate the wifi, use the activate shortcut. To activate access point, use d
 
 
 
-
-
-
-
-## Customisation
 
 ## 
