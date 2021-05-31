@@ -96,57 +96,207 @@ Install phidget needed drivers and libraries
 
 Install usb drivers:
 
-sudo apt-get install libusb-1.0-0-dev -y
+`sudo apt-get install libusb-1.0-0-dev -y`
 
 
 Install Phidget22 drivers:
 
-wget https://www.phidgets.com/downloads/phidget22/libraries/linux/libphidget22.tar.gz
+`wget https://www.phidgets.com/downloads/phidget22/libraries/linux/libphidget22.tar.gz`
 
-mkdir libphidget
+`mkdir libphidget`
 
-tar -xf libphidget22.tar.gz -C libphidget
+`tar -xf libphidget22.tar.gz -C libphidget`
 
-cd libphidget/libphidget22*
+`cd libphidget/libphidget22*`
 
-./configure
+`./configure`
 
-make
+`make`
 
-sudo make install
+`sudo make install`
 
-sudo cp plat/linux/udev/99-libphidget22.rules /etc/udev/rules.d
+`sudo cp plat/linux/udev/99-libphidget22.rules /etc/udev/rules.d`
 
-cd ../..
+`cd ../..`
 
-rm -R libphidget
+`rm -R libphidget`
 
-rm libphidget22.tar.gz
+`rm libphidget22.tar.gz`
 
 
-Install Phidget22 for python3
+Install Phidget22 for python3:
 
-sudo pip3 install Phidget22
+`sudo pip3 install Phidget22`
 
 You can reboot the system to applied changes
 
 ##### 1.5.3 Config files
 
-If you have installed mosquitto be sure to have the following parameters in the file
+If you have installed mosquitto be sure to have the following parameters in the file `config.cfg`
 
-config.cfg
+[IMAGE]
 
+If mosquito is not installed, you can let empty those parameters.
 
+#### 1.6 Set touchscreen orientation
 
+If the touchscreen is upside-down with respect to the box case orientation, there is two way to rotate the screen, the easy one and less easy (respectively with and without automatic script).
 
+##### 1.6.1 With script
 
+Use the script named `install_OS/install_rotate_lcd.sh`
 
+Reboot the system to activate the modification and return the screen.
 
+##### 1.6.2 With command line
 
+Open a new terminal with `Ctrl+shift+T` or click on the menu bar button
 
+[IMAGE]
 
+A terminal must open
 
+[IMAGE]
 
+Write the following command: `sudo nano /boot/config.txt` then press ENTER
+
+Scroll down to the end of the file and add: `lcd_rotate=2`
+
+[IMAGE]
+
+Then press `Ctrl+s` (to save) and then `Ctrl+x` (to quit)
+
+To reboot write `sudo reboot` press ENTER
+
+#### 1.7 Install VNC (optionnal but recommended)
+
+VNC is useful to remote control the Desktop of the RaspberryPie.
+
+###### 1.7.1 On the Raspberry
+
+Open the Software installer of the Raspberry Pie.
+
+[IMAGE]
+
+Select the VNC viewer and apply to install it.
+
+[IMAGE]
+
+Normally it will install VCN without error.
+
+You can check the installation and IP addres by clicking on the VNC button in the menu bar.
+
+[IMAGE]
+
+##### 1.7.2 On your computer
+
+Download VCN viewer: [https://www.realvnc.com/fr/connect/download/viewer/](https://www.realvnc.com/fr/connect/download/viewer/)
+
+install and open it
+
+add a new connection
+
+add the VNC IP address from as written in the VNC window on the Raspberry Pie
+
+add a name to remember the raspberry like “Encoder Network” (Optionnal)
+
+open the connection, the first time it may ask to add the ssh, agree, and the use
+
+username : “pi”
+
+password : “amylior1234”
+
+#### 1.8 Install mosquitto (optional but recommended)
+
+Mosquitto is useful to facilitate the recording of Encoder data with a high sampling frequency.
+
+Two way to install, the easy one and less easy (respectively with and without automatic script).
+
+##### With script
+
+Use the script named `install_OS/installMosquitto.sh`
+
+Reboot the system is not required.
+
+##### With command line
+
+Open a new terminal with `Ctrl+shift+T` or click on the menu bar button
+
+[IMAGE]
+
+Use the command:
+
+`sudo apt update`
+
+`sudo apt install -y mosquitto mosquitto-clients`
+
+[IMAGE]
+
+Activate the service with: `sudo systemctl enable mosquitto.service`
+
+[IMAGE]
+
+Verify that mosquitto is well installed and running with: `mosquitto -v`
+
+[IMAGE]
+
+Note: sometimes the command mosquitto -v prompts a warning message saying “Error:
+Address already in use“. That warning message means that your Mosquitto Broker is already
+running, so don’t worry about that.
+
+#### 1.9 Install access point (optional but recommended)
+
+The Access point is useful to connect via wifi to the RaspberryPie when no network are available.
+
+Two way to install, the easy one and less easy (respectively with and without automatic script).
+
+##### 1.9.1 With script
+
+Use the script named `install_OS/install_accessPoint.sh`
+
+Reboot the system to activate the modification.
+
+##### 1.9.2 With command line
+
+Open a new terminal with `Ctrl+shift+T` or click on the menu bar button
+
+[IMAGE]
+
+This method is based on [w1]
+
+###### 1.9.2.1 Install the software
+
+Begin with the command : `sudo apt install -y hostapd`
+
+[IMAGE]
+
+Then activate the hostapd service with:
+
+`sudo systemctl unmask hostapd`
+
+`sudo systemctl enable hostapd`
+
+[IMAGE]
+
+Install dnsmask with: `sudo apt install dnsmasq`
+
+[IMAGE]
+
+Then install iptables with : `sudo DEBIAN_FRONTEND=noninteractive apt install -y netfilter-persistent iptables-persistent`
+
+[IMAGE]
+
+###### 1.9.2.2
+
+`sudo cp /etc/dhcpcd.conf /etc/dhcpcd.conf.wifi`
+
+`sudo nano /etc/dhcpcd.conf`
+
+It must have open a file. Scroll down to the end and add:
+
+interface wlan0      
+     static ip_address=192.168.4.1/24
+     nohook wpa_supplicant
 
 
 
