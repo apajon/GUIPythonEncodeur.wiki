@@ -562,25 +562,25 @@ We have designed this application to be customisable. The user can personnalise 
 
 #### 2.10.1 Clear mode
 
-The clear mode is mostly made of white and light tones, and the text is black. To choose it, select in the menu bar _Display_, then _Color_, then _Clear mode_.
+The clear mode is mostly made of white and light tones, and the text is black. To choose it, select in the menu bar _Display_, then _Color_, then _Clear mode_ (`CTRL `+ `C`).
 
 [IMAGE]
 
 #### 2.10.2 Dark mode
 
-The clear mode is mostly made of darkened grey tones, and the text is black. To choose it, select in the menu bar _Display_, then _Color_, then _Dark mode_.
+The clear mode is mostly made of darkened grey tones, and the text is black. To choose it, select in the menu bar _Display_, then _Color_, then _Dark mode_ (`CTRL `+ `S`).
 
 [IMAGE]
 
 #### 2.10.3 Personnalisable background color
 
-To choose the background color, select in the menu bar _Display_, then _Color_, then _Choose a background color_. A new tab with a color dialog will appear, in which you can choose the color you want for the background.
+To choose the background color, select in the menu bar _Display_, then _Color_, then _Choose a background color_ (`CTRL `+ `P`). A new tab with a color dialog will appear, in which you can choose the color you want for the background.
 
 [IMAGE]
 
 #### 2.10.4 Personnalisable text color
 
-To choose the text color, select in the menu bar _Display_, then _Color_, then _Choose a text Color_. A new tab with a color dialog will appear, in which you can choose the color you want for the text.
+To choose the text color, select in the menu bar _Display_, then _Color_, then _Choose a text Color_ (`CTRL `+ `Q`). A new tab with a color dialog will appear, in which you can choose the color you want for the text.
 
 [IMAGE]
 
@@ -588,12 +588,19 @@ To choose the text color, select in the menu bar _Display_, then _Color_, then _
 
 #### 2.11.1 Font
 
-To choose the font of the text, select in the menu bar _Display_, then _Modify font_, then _Font_. A new tab with a font dialog will appear, in which you can choose different parameters for the text like the font, its size and some styling.
+To choose the font of the text, select in the menu bar _Display_, then _Modify font_, then _Font_ (`CTRL `+ `M`). A new tab with a font dialog will appear, in which you can choose different parameters for the text like the font, its size and some styling.
 
 #### 2.11.2 Default font
 
-To reset the font parameters of the text to the default ones, select in the menu bar _Display_, then _Modify font_, then _Default font_. These default parameters are the 
+To reset the font parameters of the text to the default ones, select in the menu bar _Display_, then _Modify font_, then _Default font_ (`CTRL `+ `D`). These default parameters are the _MS Shell Dlg 2_ font at the size 8.
 
+## 2.12 Help Menu
+
+### 2.12.1 About
+If the user wants to see who participed in the development of this appliation, he can select in the menu bar _Help_, then _About_. It will open the about tab, where there is some information. To do the same thing, he can only click on the about tab.
+
+### 2.12.2 Help online
+If the user wants to learn more about the application, he can select in the menu bar _Help_, then _Help online_. It will open an Internet page on the Git repo of this application.
 
 
 [IMAGE]
