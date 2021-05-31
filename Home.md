@@ -240,7 +240,7 @@ Verify that mosquitto is well installed and running with: `mosquitto -v`
 
 [IMAGE]
 
-Note: sometimes the command mosquitto -v prompts a warning message saying “Error:
+**Note**: sometimes the command mosquitto -v prompts a warning message saying “Error:
 Address already in use“. That warning message means that your Mosquitto Broker is already
 running, so don’t worry about that.
 
@@ -306,7 +306,7 @@ sudo cp /etc/dhcpcd.conf /etc/dhcpcd.conf.AC
 
 You now have two files: `/etc/dhcpcd.conf.wifi` and `/etc/dhcpcd.conf.AC`. They will be used to activate or disactivate the Access Point.
 
-Note: when the Access Point is active, the Raspberry have no longer access to the internet or wifi network.
+**Note**: when the Access Point is active, the Raspberry have no longer access to the internet or wifi network.
 
 ###### 1.9.2.3 Configure the dnsmask with:
 
@@ -392,7 +392,7 @@ You have an `Encoder_Control_GUI` executable. Execute it.
 
 The RaspberryPie will ask how to execute the software. Select Execute (without terminal).
 
-Note: Execute with terminal can give additional information but is mainly for debug.
+**Note**: Execute with terminal can give additional information but is mainly for debug.
 
 [IMAGE]
 
@@ -402,7 +402,7 @@ As the software is bundle in onefile, it may take time to execute. Be patient!
 
 ### 2.2 Connection to the encoder
 
-Click on _Connexion _and a message _Connection succeed_ will appear.
+Click on _Connexion_, in the tab _Connexion_ and a message _Connection succeed_ will appear.
 
 [IMAGE]
 
@@ -420,7 +420,7 @@ Click on Déconnexion will disconnect the Encoder.
 
 ### 2.3 Displayed measures
 
-The displayed measures in order from top to bottom are:
+The displayed measures, all in the tab _Connexion_, in order from top to bottom are:
 
 – Time recording: in second, display the duration from the software opening
 
@@ -436,7 +436,7 @@ The frame rate (FPS) of display is 10Hz, even if the measure sampling frequency 
 
 ### 2.4 Record data
 
-Clicking on the _Enregistrement_ checkbox starts the recording of measures in a data log file.
+Clicking on the _Enregistrement_ checkbox, in the tab _Connexion_, starts the recording of measures in a data log file.
 
 [IMAGE]
 
@@ -454,23 +454,23 @@ Clicking on the Enregistrement checkbox will stop the recording of measures in t
 
 ### 2.5 Reset distance
 
-The Reset distance button reset the displayed Distance to 0.
+The Reset distance button, in the tab _Connexion_, reset the displayed Distance to 0.
 
-Note: the displayed Distance is only visual and not recorded in the data log file.
+**Note**: the displayed Distance is only visual and not recorded in the data log file.
 
 [IMAGE]
 
 ### 2.6 Data interval
 
-In the Data interval section, you can select the minimal sampling period of counted impulse in milliseconds.
+In the Data interval section, in the tab _Options_ you can select the minimal sampling period of counted impulse in milliseconds.
 
 [IMAGE]
 
-Note: This value does not influence the data display framerate.
+**Note**: This value does not influence the data display framerate.
 
-Note: The last saved value is used even if it is not the value written at the start of the system.
+**Note**: The last saved value is used even if it is not the value written at the start of the system.
 
-Note: The min-max possible values are blocked. Check in `config.cfg` file in section `[encoder]` the value of `minivaluedataint `and `maxvaluedataint`. They must follow the encoder specifications.
+**Note**: The min-max possible values are blocked. Check in `config.cfg` file in section `[encoder]` the value of `minivaluedataint `and `maxvaluedataint`. They must follow the encoder specifications.
 
 [IMAGE]
 
@@ -482,7 +482,7 @@ The data logs are recorded in a text file (.txt) in CSV format.
 
 The first line is the header column of the CSV format and the column delimiter is “, “.
 
-Note : don’t forget the space after the comma in the column delimiter.
+**Note**: don’t forget the space after the comma in the column delimiter.
 
 [IMAGE]
 
@@ -498,25 +498,25 @@ The recorded data are:
 
 #### 2.7.2 Filename
 
-You can choose the filename with _Fichier_.
+You can choose the filename with _Fichier_, in the tab _Options_.
 
 [IMAGE]
 
-Note: The filename is automatically incremented starting with 00 when starting the data recording. The file created with filename “XXXX_” are like: XXXX_00.txt, XXXX_01.txt, XXX_02.txt, …
+**Note**: The filename is automatically incremented starting with 00 when starting the data recording. The file created with filename “XXXX_” are like: XXXX_00.txt, XXXX_01.txt, XXX_02.txt, …
 
-Note: The last saved filename is used even if it is not the filename written at the start of the system.
+**Note**: The last saved filename is used even if it is not the filename written at the start of the system.
 
 #### 2.7.3 Folder
 
-You can choose the folder path in which save the data log files. The folder is automatically created if needed.
+You can choose the folder path with _Directory_, in the tab _Options_. The folder path is where the datas are saved in log files. The folder is automatically created if needed.
 
 [IMAGE]
 
-Note: if you use “./” at the start of the folder name, the folder will be in the same folder of the software
+**Note**: if you use “./” at the start of the folder name, the folder will be in the same folder of the software.
 
-Note: if you only use “./” as a folder name, the data log file will be directly in the folder containing the software.
+**Note**: if you only use “./” as a folder name, the data log file will be directly in the folder containing the software.
 
-Note: don’t forget to put a “/”at the end of the folder name. if not, the folder name will be used and you will obtain:
+**Note**: don’t forget to put a “/”at the end of the folder name. if not, the folder name will be used and you will obtain:
 
 – Folder name: “./YYYY”
 
@@ -524,31 +524,31 @@ Note: don’t forget to put a “/”at the end of the folder name. if not, the 
 
 – Resulting filename “YYYYXXXX_00.txt”
 
-Note: The last saved folder path is used even if it is not the folder path written at the start of the system.
+**Note**: The last saved folder path is used even if it is not the folder path written at the start of the system.
 
 ### 2.8 Quick plot
 
-Clicking on Graphique will display the plot from the last data log file.
+Clicking on Graphique, in the tab in the tab _Graphique_. will display the plot from the last data log file.
 
 [IMAGE]
 
 A new window will open with graph and plot based on the last data log file with:
 
-– The name of the data log file used for the plot is readable in the title of the graph
+– The name of the data log file used for the plot is readable in the title of the graph.
 
-– The absciss represent the timeline of the recorded data in s
+– The absciss represent the timeline of the recorded data in s.
 
-– The recorded velocity (blue) in m/s is plotted with its scale on the left side
+– The recorded velocity (blue) in m/s is plotted with its scale on the left side.
 
-– The recorded position (red) in m is plotted with its scale on the right side
+– The recorded position (red) in m is plotted with its scale on the right side.
 
 [IMAGE]
 
-Note: The data log file used to plot the data is based on the last saved folder path + filename.
+**Note**: The data log file used to plot the data is based on the last saved folder path + filename.
 
-Note: The plot search for the last of consecutive data log files. Which means that if you have (for example) files from 00 to 05 but the 04 is missing, the 03 will be plot.
+**Note**: The plot search for the last of consecutive data log files. Which means that if you have (for example) files from 00 to 05 but the 04 is missing, the 03 will be plot.
 
-Note: You need to close the plot window before accessing the main GUI.
+**Note**: You need to close the plot window before accessing the main GUI.
 
 ## Nétographie:
 
