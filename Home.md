@@ -496,6 +496,68 @@ The recorded data are:
 
 – IndexTriggered: I don’t know what it is exactly since I have used it. Check Phidget22 documentation for more informations.
 
+#### 2.7.2 Filename
+
+You can choose the filename with _Fichier_.
+
+[IMAGE]
+
+Note: The filename is automatically incremented starting with 00 when starting the data recording. The file created with filename “XXXX_” are like: XXXX_00.txt, XXXX_01.txt, XXX_02.txt, …
+
+Note: The last saved filename is used even if it is not the filename written at the start of the system.
+
+#### 2.7.3 Folder
+
+You can choose the folder path in which save the data log files. The folder is automatically created if needed.
+
+[IMAGE]
+
+Note: if you use “./” at the start of the folder name, the folder will be in the same folder of the software
+
+Note: if you only use “./” as a folder name, the data log file will be directly in the folder containing the software.
+
+Note: don’t forget to put a “/”at the end of the folder name. if not, the folder name will be used and you will obtain:
+
+– Folder name: “./YYYY”
+
+– File name: “XXXX”
+
+– Resulting filename “YYYYXXXX_00.txt”
+
+Note: The last saved folder path is used even if it is not the folder path written at the start of the system.
+
+### 2.8 Quick plot
+
+Clicking on Graphique will display the plot from the last data log file.
+
+[IMAGE]
+
+A new window will open with graph and plot based on the last data log file with:
+
+– The name of the data log file used for the plot is readable in the title of the graph
+
+– The absciss represent the timeline of the recorded data in s
+
+– The recorded velocity (blue) in m/s is plotted with its scale on the left side
+
+– The recorded position (red) in m is plotted with its scale on the right side
+
+[IMAGE]
+
+Note: The data log file used to plot the data is based on the last saved folder path + filename.
+
+Note: The plot search for the last of consecutive data log files. Which means that if you have (for example) files from 00 to 05 but the 04 is missing, the 03 will be plot.
+
+Note: You need to close the plot window before accessing the main GUI.
+
+## Nétographie:
+
+[https://www.raspberrypi.org/documentation/configuration/wireless/access-pointrouted.md](https://www.raspberrypi.org/documentation/configuration/wireless/access-pointrouted. md)
+
+
+
+
+
 
 
 
