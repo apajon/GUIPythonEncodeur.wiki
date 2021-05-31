@@ -53,14 +53,14 @@ Wait, the screen may display automatic code line during the first start (don’t
 Wait for the first startup configuration windows to open and allow to configure the
 Raspberry :
 
-– Change startup settings like country.
-
-– If you use the Raspberry official keyboard, choose US keyboard; Otherwise,
-choose your own keyboard setting
-
-– Change password to: amylior1234
-
-– Connect to local network you will be using with internet connection (Needed).
+-
+    Change startup settings like country.
+-
+    If you use the Raspberry official keyboard, choose US keyboard; Otherwise, choose your own keyboard setting
+-
+    Change password to: amylior1234
+-
+    Connect to local network you will be using with internet connection (Needed).
 
 At the end of the configuration, you can verify that you are connected to the right wifi
 network.
@@ -190,21 +190,18 @@ You can check the installation and IP addres by clicking on the VNC button in th
 
 ##### 1.7.2 On your computer
 
-Download VCN viewer: [https://www.realvnc.com/fr/connect/download/viewer/](https://www.realvnc.com/fr/connect/download/viewer/)
-
-install and open it
-
-add a new connection
-
-add the VNC IP address from as written in the VNC window on the Raspberry Pie
-
-add a name to remember the raspberry like “Encoder Network” (Optionnal)
-
-open the connection, the first time it may ask to add the ssh, agree, and the use
-
-username : “pi”
-
-password : “amylior1234”
+-
+    Download VCN viewer: [https://www.realvnc.com/fr/connect/download/viewer/](https://www.realvnc.com/fr/connect/download/viewer/).
+-
+    Install and open it.
+-
+    Add a new connection
+-
+    Add the VNC IP address from as written in the VNC window on the Raspberry Pie
+-
+    Add a name to remember the raspberry like “Encoder Network” (Optionnal)
+-
+    Open the connection, the first time it may ask to add the ssh, agree, and the use _Username : “`pi`”_ and _Password : “`amylior1234`”_
 
 #### 1.8 Install mosquitto (optional but recommended)
 
@@ -357,7 +354,7 @@ Note the line `country_code=CA`: it configures the computer to use the correct w
 
 [IMAGE]
 
-You can now connect via access point to the raspberryPi like on any wifi network. (WARNING, the internet connection is not shared via the access point)
+You can now connect via access point to the raspberryPi like on any Wifi network. (WARNING, the internet connection is not shared via the access point)
 
 ##### 1.9.3 Shortcut on Desktop
 
