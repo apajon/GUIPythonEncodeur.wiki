@@ -552,7 +552,7 @@ Note: You need to close the plot window before accessing the main GUI.
 
 ## Nétographie:
 
-[https://www.raspberrypi.org/documentation/configuration/wireless/access-pointrouted.md](https://www.raspberrypi.org/documentation/configuration/wireless/access-pointrouted.md)
+[https://www.raspberrypi.org/documentation/configuration/wireless/access-point-routed.md](https://www.raspberrypi.org/documentation/configuration/wireless/access-point-routed.md)
 
 
 
