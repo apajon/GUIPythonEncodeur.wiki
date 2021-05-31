@@ -8,32 +8,33 @@ This program, written in Python, allows us to use the encoder simply. We designe
 #### 1.1 Touchscreen display
 Connect the rapsberry Pie to the official touchscreen.
 
-![](https://github.com/apajon/GUIPythonEncodeur/blob/f738b070a56b26b4eb2fb8a3b9175f67f15b2ff4/_IMAGES%20DOCUMENTATION/1.JPG)
+![1](https://github.com/apajon/GUIPythonEncodeur/blob/f738b070a56b26b4eb2fb8a3b9175f67f15b2ff4/_IMAGES%20DOCUMENTATION/1.JPG)
 
 #### 1.2 Choose the OS
 Download image at [https://www.raspberrypi.org/software/operating-systems/](https://www.raspberrypi.org/software/operating-systems/).
 
 Choose “Raspberry Pi OS with desktop”
 
+It must be an image file with .zip extension.
+
 #### 1.3 Install the OS
 
 Insert the SD memory card in the SD card reader usb dongle.
-
-![1](https://github.com/apajon/GUIPythonEncodeur/blob/f738b070a56b26b4eb2fb8a3b9175f67f15b2ff4/_IMAGES%20DOCUMENTATION/1.JPG)
+![2](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/2.JPG)
 
 Plug the usb dongle in your computer.
 
 Use balenaEtcher, download at https://www.balena.io/etcher/
 
-[IMAGE]
+![3](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/3.JPG)
 
-[IMAGE]
+![4](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/4.JPG)
 
-[IMAGE]
+![5](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/5.JPG)
 
-[IMAGE]
+![6](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/6.JPG)
 
-[IMAGE]
+![7](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/7.JPG)
 
 Get back the SD card from the usb dongle and plug into the Raspberry Pie
 
@@ -45,7 +46,7 @@ Plug the keyboard and the mouse.
 
 Powered the energy raspberry (not the screen).
 
-[IMAGE]
+![8](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/8.JPG)
 
 Wait, the screen may display automatic code line during the first start (don’t be afraid).
 Wait for the first startup configuration windows to open and allow to configure the
@@ -63,7 +64,7 @@ Raspberry :
 At the end of the configuration, you can verify that you are connected to the right wifi
 network.
 
-[IMAGE]
+![9](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/9.JPG)
 
 You can also turn off the bluetooth to save ressources from the raspberry.
 
@@ -86,7 +87,7 @@ Reboot the system to activate the modification and return the screen.
 
 Open a new terminal with Ctrl+shift+T or click on the menu bar button
 
-[IMAGE]
+![10](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/10.JPG)
 
 A terminal must open
 
@@ -132,7 +133,7 @@ You can reboot the system to applied changes
 
 If you have installed mosquitto be sure to have the following parameters in the file `config.cfg`
 
-[IMAGE]
+![11](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/11.JPG)
 
 If mosquito is not installed, you can let empty those parameters.
 
@@ -150,17 +151,17 @@ Reboot the system to activate the modification and return the screen.
 
 Open a new terminal with `Ctrl+shift+T` or click on the menu bar button
 
-[IMAGE]
+![12](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/12.JPG)
 
 A terminal must open
 
-[IMAGE]
+![13](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/13.JPG)
 
 Write the following command: `sudo nano /boot/config.txt` then press ENTER
 
 Scroll down to the end of the file and add: `lcd_rotate=2`
 
-[IMAGE]
+![14](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/14.JPG)
 
 Then press `Ctrl+s` (to save) and then `Ctrl+x` (to quit)
 
@@ -174,17 +175,20 @@ VNC is useful to remote control the Desktop of the RaspberryPie.
 
 Open the Software installer of the Raspberry Pie.
 
-[IMAGE]
+![15](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/15.JPG)
 
 Select the VNC viewer and apply to install it.
 
-[IMAGE]
+![16](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/16.JPG)
 
 Normally it will install VCN without error.
 
 You can check the installation and IP addres by clicking on the VNC button in the menu bar.
 
-[IMAGE]
+![17](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/17.JPG)
+
+![18](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/18.JPG)
+
 
 ##### 1.7.2 On your computer
 
