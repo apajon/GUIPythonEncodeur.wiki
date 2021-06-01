@@ -15,19 +15,19 @@ _Figure 1. : RaspberryPi 4 (upside) connected to the touchscreen (downside)_
 #### 1.2 Choose the OS
 Download image at [https://www.raspberrypi.org/software/operating-systems/](https://www.raspberrypi.org/software/operating-systems/).
 
-Choose “Raspberry Pi OS with desktop”
+Choose “Raspberry Pi OS with desktop”.
 
 It must be an image file with .zip extension.
 
 #### 1.3 Install the OS
 
-Insert the SD memory card in the SD card reader usb dongle.
+Insert the SD memory card in the SD card reader USB dongle.
 
 ![2](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/2.JPG)
 
-_Figure 2. : Usb SD card reader_
+_Figure 2. : USB SD card reader_
 
-Plug the usb dongle in your computer.
+Plug the USB dongle in your computer.
 
 Use balenaEtcher, download at https://www.balena.io/etcher/
 
@@ -37,7 +37,7 @@ _Figure 3. : BalenaEtcher: choose the OS source file_
 
 ![4](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/4.JPG)
 
-_Figure 4. : BalenaEtcher: choose the usb SD card reader with the SD card_
+_Figure 4. : BalenaEtcher: choose the USB SD card reader with the SD card_
 
 ![5](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/5.JPG)
 
@@ -45,13 +45,13 @@ _Figure 5. : BalenaEtcher: start the Os installation_
 
 ![6](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/6.JPG)
 
-_Figure 6. : BalenaEtcher: wait for OS installation_
+_Figure 6. : BalenaEtcher: wait for the OS installation_
 
 ![7](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/7.JPG)
 
 _Figure 7. : BalenaEtcher: Os installation finished_
 
-Get back the SD card from the usb dongle and plug into the RaspberryPi
+Get back the SD card from the USB dongle and plug into the RaspberryPi
 
 #### 1.4 RaspberryPi: First start
 
@@ -72,20 +72,20 @@ Raspberry :
 -
     Change startup settings like country.
 -
-    If you use the Raspberry official keyboard, choose US keyboard; Otherwise, choose your own keyboard setting
+    If you use the Raspberry official keyboard, choose US keyboard; Otherwise, choose your own keyboard setting.
 -
     Change password to: amylior1234
 -
     Connect to local network you will be using with internet connection (Needed).
 
-At the end of the configuration, you can verify that you are connected to the right wifi
+At the end of the configuration, you can verify that you are connected to the right Wi-fi
 network.
 
 ![9](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/9.JPG)
 
-_Figure 9. : Wifi network verification_
+_Figure 9. : Wi-fi network verification_
 
-You can also turn off the bluetooth to save ressources from the raspberry.
+You can also turn off the Bluetooth to save resources from the raspberry.
 
 #### 1.5 Encoder software (TODO)
 
@@ -111,9 +111,9 @@ _Figure 10. : Button to open a new terminal_
 
 A terminal must open
 
-Install phidget needed drivers and libraries
+Install Phidget needed drivers and libraries
 
-Install usb drivers:
+Install USB drivers:
 
 `sudo apt-get install libusb-1.0-0-dev -y`
 
@@ -161,7 +161,7 @@ If mosquito is not installed, you can let empty those parameters.
 
 #### 1.6 Set touchscreen orientation
 
-If the touchscreen is upside-down with respect to the box case orientation, there is two way to rotate the screen, the easy one and less easy (respectively with and without automatic script).
+If the touchscreen is upside-down with respect to the box case orientation, there are two ways to rotate the screen, the easy one and less easy (respectively with and without automatic script).
 
 ##### 1.6.1 With script
 
@@ -195,7 +195,7 @@ Then press `Ctrl+s` (to save) and then `Ctrl+x` (to quit)
 
 To reboot write `sudo reboot` press `ENTER`.
 
-#### 1.7 Install VNC (optionnal but recommended)
+#### 1.7 Install VNC (optional but recommended)
 
 VNC is useful to remote control the Desktop of the RaspberryPi.
 
@@ -215,7 +215,7 @@ _Figure 16. : Select VNC Viewer and apply_
 
 Normally it will install VCN without error.
 
-You can check the installation and IP addres by clicking on the VNC button in the menu bar.
+You can check the installation and IP address by clicking on the VNC button in the menu bar.
 
 ![17](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/17.JPG)
 
@@ -236,11 +236,11 @@ _Figure 18. : Window of VNC viewer and IP address_
 -
     Add the VNC IP address from as written in the VNC window on the RaspberryPi.
 -
-    Add a name to remember the raspberry like “Encoder Network” (Optionnal).
+    Add a name to remember the raspberry like “Encoder Network” (Optional).
 -
     Open the connection, the first time it may ask to add the ssh, agree, and the use _Username : “`pi`”_ and _Password : “`amylior1234`”_
 
-#### 1.8 Install mosquitto (optional but recommended)
+#### 1.8 Install Mosquitto (optional but recommended)
 
 Mosquitto is useful to facilitate the recording of Encoder data with a high sampling frequency.
 
@@ -276,19 +276,19 @@ Activate the service with: `sudo systemctl enable mosquitto.service`
 
 _Figure 21. : Terminal with activation service command_
 
-Verify that mosquitto is well installed and running with: `mosquitto -v`
+Verify that Mosquitto is well installed and running with: `mosquitto -v`
 
 ![22](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/22.JPG)
 
 _Figure 22. : Terminal with verification command of mosquitto_
 
-**Note**: sometimes the command mosquitto -v prompts a warning message saying “Error: Address already in use“. That warning message means that your Mosquitto Broker is already running, so don’t worry about that.
+**Note**: sometimes the command Mosquitto -v prompts a warning message saying “Error: Address already in use“. That warning message means that your Mosquitto Broker is already running, so don’t worry about that.
 
 #### 1.9 Install access point (optional but recommended)
 
-The Access point is useful to connect via wifi to the RaspberryPi when no network are available.
+The Access point is useful to connect via Wi-fi to the RaspberryPi when no network is available.
 
-Two way to install, the easy one and less easy (respectively with and without automatic script).
+Two ways to install, the easy one and less easy (respectively with and without automatic script).
 
 ##### 1.9.1 With script
 
@@ -387,7 +387,7 @@ _Figure 29. : Terminal with edited file dnsmask.conf_
 
 `sudo nano /etc/hostapd/hostapd.conf`
 
-It must have open a file. Scroll down to the end and add or modify as follow:
+It must have opened a file. Scroll down to the end and add or modify as follows:
 
     country_code=CA
     interface=wlan0
@@ -413,7 +413,7 @@ Note the line `country_code=CA`: it configures the computer to use the correct w
 
 _Figure 30. : Terminal with edited file hostapd.conf_
 
-You can now connect via access point to the raspberryPi like on any Wifi network. (WARNING, the internet connection is not shared via the access point).
+You can now connect via access point to the raspberryPi like on any Wi-fi network. (WARNING, the internet connection is not shared via the access point).
 
 ##### 1.9.3 Shortcut on Desktop
 
@@ -431,9 +431,9 @@ _Figure 31. : RaspberryPi desktop with access point control shortcuts_
 
 You can now reboot the system.
 
-At reboot, the wifi is desactivated and the access point is activated. You can see the Raspberry access point on your computer or smartphone available Wifi.
+At reboot, the Wi-fi is desactivated and the access point is activated. You can see the Raspberry access point on your computer or smartphone available Wifi.
 
-To activate the Wifi, use the activate shortcut. To activate access point, use desactivate shortcut.
+To activate the Wi-fi, use the activate shortcut. To activate access point, use desactivate shortcut.
 
 ## 2 Use the Encoder software
 
@@ -459,7 +459,7 @@ The RaspberryPi will ask how to execute the software. Select Execute (without te
 
 _Figure 34. : RaspberryPi desktop with access point control shortcuts_
 
-As the software is bundle in onefile, it may take time to execute. Be patient!
+As the software is a bundle in one file, it may take time to execute. Be patient!
 
 ![35](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/35.JPG)
 
@@ -471,7 +471,7 @@ Click on _Connect_, in the tab _Connexion_ and a message _Connection succeed_ wi
 
 _![36](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/36.jpg)_
 
-_Figure 36. : Main GUI of the Encoder software with succeed connection_
+_Figure 36. : Main GUI of the Encoder software with succeeded connection_
 
 If nothing appears or a failed connection, try:
 
@@ -773,7 +773,7 @@ _Figure 68. : How to access to the Git repo_
 ### Script installEncoder.sh
 
     # Install phidget needed drivers and libraries
-    echo "Install usb drivers"
+    echo "Install USB drivers"
     sudo apt-get install libusb-1.0-0-dev -y
 
     echo "Install Phidget22 drivers"
