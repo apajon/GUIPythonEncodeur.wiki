@@ -553,6 +553,8 @@ A new window will open with graph and plot based on the last data log file with:
 
 You can choose the language you want the text in the software to be displayed. To do that, select in the menu bar _Display_, then _Language_, and you can choose between English (ENG) and French (FR).
 
+[IMAGE]
+
 Note: When you chose the application, the language setting is saved when you re-open it.
 
 ### 2.10 Color settings
@@ -593,13 +595,13 @@ To choose the font of the text, select in the menu bar _Display_, then _Modify f
 
 To reset the font parameters of the text to the default ones, select in the menu bar _Display_, then _Modify font_, then _Default font_ (`CTRL `+ `D`). These default parameters are the _MS Shell Dlg 2_ font at the size 8.
 
-## 2.12 Help Menu
+### 2.12 Help Menu
 
-### 2.12.1 About
+#### 2.12.1 About
 If the user wants to see who participed in the development of this appliation, he can select in the menu bar _Help_, then _About_. It will open the about tab, where there is some information. To do the same thing, he can only click on the about tab.
 
-### 2.12.2 Help online
-If the user wants to learn more about the application, he can select in the menu bar _Help_, then _Help online_. It will open an Internet page on the Git repo of this application.
+#### 2.12.2 Help online
+If the user wants to learn more about the application, he can select in the menu bar _Help_, then _Help online_. It will open an Internet page on the Git repo of this application: [https://github.com/apajon/GUIPythonEncodeur/](https://github.com/apajon/GUIPythonEncodeur/).
 
 
 [IMAGE]
