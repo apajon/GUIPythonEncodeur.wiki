@@ -6,11 +6,11 @@ This program, written in Python, allows us to use the encoder simply. We designe
 
 ### 1 - Install new system 
 #### 1.1 Touchscreen display
-Connect the rapsberry Pie to the official touchscreen.
+Connect the RaspberryPi to the official touchscreen.
 
 ![1](https://github.com/apajon/GUIPythonEncodeur/blob/f738b070a56b26b4eb2fb8a3b9175f67f15b2ff4/_IMAGES%20DOCUMENTATION/1.JPG)
 
-_Figure 1. : RapsberryPi 4 (upside) connected to the touchscreen (downside)_
+_Figure 1. : RaspberryPi 4 (upside) connected to the touchscreen (downside)_
 
 #### 1.2 Choose the OS
 Download image at [https://www.raspberrypi.org/software/operating-systems/](https://www.raspberrypi.org/software/operating-systems/).
@@ -51,9 +51,9 @@ _Figure 6. : BalenaEtcher: wait for OS installation_
 
 _Figure 7. : BalenaEtcher: Os installation finished_
 
-Get back the SD card from the usb dongle and plug into the Raspberry Pie
+Get back the SD card from the usb dongle and plug into the RaspberryPi
 
-#### 1.4 Raspberry Pie: First start
+#### 1.4 RaspberryPi: First start
 
 Put the system in the screen box.
 
@@ -63,7 +63,7 @@ Powered the energy raspberry (not the screen).
 
 ![8](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/8.JPG)
 
-_Figure 8. : RaspberryPie power plug_
+_Figure 8. : RaspberryPi power plug_
 
 Wait, the screen may display automatic code line during the first start (don’t be afraid).
 Wait for the first startup configuration windows to open and allow to configure the
@@ -232,11 +232,11 @@ _Figure 18. : Window of VNC viewer and IP address_
 -
     Install and open it.
 -
-    Add a new connection
+    Add a new connection.
 -
-    Add the VNC IP address from as written in the VNC window on the Raspberry Pie
+    Add the VNC IP address from as written in the VNC window on the RaspberryPi.
 -
-    Add a name to remember the raspberry like “Encoder Network” (Optionnal)
+    Add a name to remember the raspberry like “Encoder Network” (Optionnal).
 -
     Open the connection, the first time it may ask to add the ssh, agree, and the use _Username : “`pi`”_ and _Password : “`amylior1234`”_
 
@@ -286,7 +286,7 @@ _Figure 22. : Terminal with verification command of mosquitto_
 
 #### 1.9 Install access point (optional but recommended)
 
-The Access point is useful to connect via wifi to the RaspberryPie when no network are available.
+The Access point is useful to connect via wifi to the RaspberryPi when no network are available.
 
 Two way to install, the easy one and less easy (respectively with and without automatic script).
 
@@ -427,7 +427,7 @@ and
 
 ![31](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/31.JPG)
 
-_Figure 31. : RaspberryPie desktop with access point control shortcuts_
+_Figure 31. : RaspberryPi desktop with access point control shortcuts_
 
 You can now reboot the system.
 
@@ -443,7 +443,7 @@ Normally you have an `Encoder_Control` folder on the desktop, open it.
 
 ![32](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/32.JPG)
 
-_Figure 32. : RaspberryPie desktop with access point control shortcuts_
+_Figure 32. : RaspberryPi desktop with access point control shortcuts_
 
 You have an `Encoder_Control_GUI` executable. Execute it.
 
@@ -451,13 +451,13 @@ You have an `Encoder_Control_GUI` executable. Execute it.
 
 _Figure 33. : Encoder_Control folder_
 
-The RaspberryPie will ask how to execute the software. Select Execute (without terminal).
+The RaspberryPi will ask how to execute the software. Select Execute (without terminal).
 
 **Note**: Execute with terminal can give additional information but is mainly for debug.
 
 ![34](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/34.JPG)
 
-_Figure 34. : RaspberryPie desktop with access point control shortcuts_
+_Figure 34. : RaspberryPi desktop with access point control shortcuts_
 
 As the software is bundle in onefile, it may take time to execute. Be patient!
 
@@ -467,7 +467,7 @@ _Figure 35. : Main GUI of the Encoder software_
 
 ### 2.2 Connection to the encoder
 
-Click on _Connexion_, in the tab _Connexion_ and a message _Connection succeed_ will appear.
+Click on _Connect_, in the tab _Connexion_ and a message _Connection succeed_ will appear.
 
 _![36](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/36.jpg)_
 
@@ -483,7 +483,7 @@ If nothing appears or a failed connection, try:
 
 If everything goes well, if you move the encoder wheel, you will see the displaying numbers related to measures.
 
-Click on Déconnexion will disconnect the Encoder.
+Click on `Disconnect` will disconnect the Encoder.
 
 ### 2.3 Displayed measures
 
