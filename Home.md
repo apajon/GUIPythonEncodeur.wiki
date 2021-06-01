@@ -403,7 +403,7 @@ As the software is bundle in onefile, it may take time to execute. Be patient!
 
 Click on _Connexion_, in the tab _Connexion_ and a message _Connection succeed_ will appear.
 
-![36](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/36.JPG)
+![36](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/36.jpg)
 
 If nothing appears or a failed connection, try:
 
