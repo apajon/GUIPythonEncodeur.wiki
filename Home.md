@@ -431,25 +431,25 @@ The displayed measures, all in the tab _Connexion_, in order from top to bottom 
 
 The frame rate (FPS) of display is 10Hz, even if the measure sampling frequency is higher, because higher FPS is too quick to be observable by humans.
 
-![37](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/37.JPG)
+![37](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/37.jpg)
 
 ### 2.4 Record data
 
 Clicking on the _Enregistrement_ checkbox, in the tab _Connexion_, starts the recording of measures in a data log file.
 
-![38](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/38.JPG)
+![38](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/38.jpg)
 
 A message box will alert that the recording session has begun.
 
-![39](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/39.JPG)
+![39](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/39.jpg)
 
 When the measures are recorded, the checkbox is checked and the slider is on the right place (the slider is only visual)
 
-![40](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/40.JPG)
+![40](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/40.jpg)
 
 Clicking on the Enregistrement checkbox will stop the recording of measures in the data log file and a message box will alert that the recording session has stopped.
 
-![41](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/41.JPG)
+![41](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/41.jpg)
 
 ### 2.5 Reset distance
 
@@ -457,7 +457,7 @@ The Reset distance button, in the tab _Connexion_, reset the displayed Distance 
 
 **Note**: the displayed Distance is only visual and not recorded in the data log file.
 
-![42](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/42.JPG)
+![42](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/42.jpg)
 
 ### 2.6 Data interval
 
