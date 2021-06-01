@@ -463,7 +463,7 @@ The Reset distance button, in the tab _Connexion_, reset the displayed Distance 
 
 In the Data interval section, in the tab _Options_ you can select the minimal sampling period of counted impulse in milliseconds.
 
-![43](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/43.JPG)
+![43](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/43.jpg)
 
 **Note**: This value does not influence the data display framerate.
 
@@ -499,7 +499,7 @@ The recorded data are:
 
 You can choose the filename with _Fichier_, in the tab _Options_.
 
-![46](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/46.JPG)
+![46](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/46.jpg)
 
 **Note**: The filename is automatically incremented starting with 00 when starting the data recording. The file created with filename “XXXX_” are like: XXXX_00.txt, XXXX_01.txt, XXX_02.txt, …
 
@@ -509,7 +509,7 @@ You can choose the filename with _Fichier_, in the tab _Options_.
 
 You can choose the folder path with _Directory_, in the tab _Options_. The folder path is where the datas are saved in log files. The folder is automatically created if needed.
 
-![47](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/47.JPG)
+![47](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/47.jpg)
 
 **Note**: if you use “./” at the start of the folder name, the folder will be in the same folder of the software.
 
@@ -529,7 +529,7 @@ You can choose the folder path with _Directory_, in the tab _Options_. The folde
 
 Clicking on Graphique, in the tab in the tab _Graphique_. will display the plot from the last data log file.
 
-![48](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/48.JPG)
+![48](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/48.jpg)
 
 A new window will open with graph and plot based on the last data log file with:
 
