@@ -1,4 +1,6 @@
 # Using the Encoder GUI Program
+
+
 ## Introduction
 This program, written in Python, allows us to use the encoder simply. We designed the graphic interface to make it friendly to use, and highly customizable. 
 
@@ -93,7 +95,7 @@ Download the
 
 You need to install the Phidget22 drivers to be able to use the encoder.
 
-Two way to install, the easy one and less easy (respectively with and without automatic script).
+Two ways to install, the easy one and less easy (respectively with and without automatic script).
 
 ##### 1.5.1 With script
 
