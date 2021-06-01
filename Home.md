@@ -10,6 +10,8 @@ Connect the rapsberry Pie to the official touchscreen.
 
 ![1](https://github.com/apajon/GUIPythonEncodeur/blob/f738b070a56b26b4eb2fb8a3b9175f67f15b2ff4/_IMAGES%20DOCUMENTATION/1.JPG)
 
+_Figure 1. : RapsberryPi 4 (upside) connected to the touchscreen (downside)_
+
 #### 1.2 Choose the OS
 Download image at [https://www.raspberrypi.org/software/operating-systems/](https://www.raspberrypi.org/software/operating-systems/).
 
@@ -23,19 +25,31 @@ Insert the SD memory card in the SD card reader usb dongle.
 
 ![2](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/2.JPG)
 
+_Figure 2. : Usb SD card reader_
+
 Plug the usb dongle in your computer.
 
 Use balenaEtcher, download at https://www.balena.io/etcher/
 
 ![3](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/3.JPG)
 
+_Figure 3. : BalenaEtcher choose the OS source file_
+
 ![4](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/4.JPG)
+
+_Figure 4. : BalenaEtcher choose the usb SD card reader with the SD card_
 
 ![5](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/5.JPG)
 
+_Figure 5. : BalenaEtcher start the Os installation_
+
 ![6](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/6.JPG)
 
+_Figure 6. : BalenaEtcher wait for OS installation_
+
 ![7](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/7.JPG)
+
+_Figure 7. : BalenaEtcher Os installation finished_
 
 Get back the SD card from the usb dongle and plug into the Raspberry Pie
 
@@ -48,6 +62,8 @@ Plug the keyboard and the mouse.
 Powered the energy raspberry (not the screen).
 
 ![8](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/8.JPG)
+
+_Figure 8. : RaspberryPie power plug_
 
 Wait, the screen may display automatic code line during the first start (don’t be afraid).
 Wait for the first startup configuration windows to open and allow to configure the
@@ -66,6 +82,8 @@ At the end of the configuration, you can verify that you are connected to the ri
 network.
 
 ![9](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/9.JPG)
+
+_Figure 9. : Wifi network verification_
 
 You can also turn off the bluetooth to save ressources from the raspberry.
 
@@ -89,6 +107,8 @@ Reboot the system to activate the modification and return the screen.
 Open a new terminal with Ctrl+shift+T or click on the menu bar button
 
 ![10](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/10.JPG)
+
+_Figure 10. : Button to open a new terminal_
 
 A terminal must open
 
@@ -136,6 +156,8 @@ If you have installed mosquitto be sure to have the following parameters in the 
 
 ![11](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/11.JPG)
 
+_Figure 11. : Parameters in config.cfg_
+
 If mosquito is not installed, you can let empty those parameters.
 
 #### 1.6 Set touchscreen orientation
@@ -154,15 +176,21 @@ Open a new terminal with `Ctrl+shift+T` or click on the menu bar button
 
 ![12](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/12.JPG)
 
+_Figure 12. : Button to open a new terminal_
+
 A terminal must open
 
 ![13](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/13.JPG)
+
+_Figure 13. : new terminal_
 
 Write the following command: `sudo nano /boot/config.txt` then press ENTER
 
 Scroll down to the end of the file and add: `lcd_rotate=2`
 
 ![14](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/14.JPG)
+
+_Figure 14. : modification of /boot/config.txt_
 
 Then press `Ctrl+s` (to save) and then `Ctrl+x` (to quit)
 
