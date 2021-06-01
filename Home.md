@@ -397,13 +397,13 @@ The RaspberryPie will ask how to execute the software. Select Execute (without t
 
 As the software is bundle in onefile, it may take time to execute. Be patient!
 
-[IMAGE]
+![35](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/35.JPG)
 
 ### 2.2 Connection to the encoder
 
 Click on _Connexion_, in the tab _Connexion_ and a message _Connection succeed_ will appear.
 
-[IMAGE]
+![36](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/36.JPG)
 
 If nothing appears or a failed connection, try:
 
@@ -431,25 +431,25 @@ The displayed measures, all in the tab _Connexion_, in order from top to bottom 
 
 The frame rate (FPS) of display is 10Hz, even if the measure sampling frequency is higher, because higher FPS is too quick to be observable by humans.
 
-[IMAGE]
+![37](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/37.JPG)
 
 ### 2.4 Record data
 
 Clicking on the _Enregistrement_ checkbox, in the tab _Connexion_, starts the recording of measures in a data log file.
 
-[IMAGE]
+![38](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/38.JPG)
 
 A message box will alert that the recording session has begun.
 
-[IMAGE]
+![39](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/39.JPG)
 
 When the measures are recorded, the checkbox is checked and the slider is on the right place (the slider is only visual)
 
-[IMAGE]
+![40](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/40.JPG)
 
 Clicking on the Enregistrement checkbox will stop the recording of measures in the data log file and a message box will alert that the recording session has stopped.
 
-[IMAGE]
+![41](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/41.JPG)
 
 ### 2.5 Reset distance
 
@@ -457,13 +457,13 @@ The Reset distance button, in the tab _Connexion_, reset the displayed Distance 
 
 **Note**: the displayed Distance is only visual and not recorded in the data log file.
 
-[IMAGE]
+![42](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/42.JPG)
 
 ### 2.6 Data interval
 
 In the Data interval section, in the tab _Options_ you can select the minimal sampling period of counted impulse in milliseconds.
 
-[IMAGE]
+![43](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/43.JPG)
 
 **Note**: This value does not influence the data display framerate.
 
@@ -471,7 +471,7 @@ In the Data interval section, in the tab _Options_ you can select the minimal sa
 
 **Note**: The min-max possible values are blocked. Check in `config.cfg` file in section `[encoder]` the value of `minivaluedataint `and `maxvaluedataint`. They must follow the encoder specifications.
 
-[IMAGE]
+![44](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/44.JPG)
 
 ### 2.7 Data log
 
@@ -483,7 +483,7 @@ The first line is the header column of the CSV format and the column delimiter i
 
 **Note**: don’t forget the space after the comma in the column delimiter.
 
-[IMAGE]
+![45](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/45.JPG)
 
 The recorded data are:
 
@@ -499,7 +499,7 @@ The recorded data are:
 
 You can choose the filename with _Fichier_, in the tab _Options_.
 
-[IMAGE]
+![46](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/46.JPG)
 
 **Note**: The filename is automatically incremented starting with 00 when starting the data recording. The file created with filename “XXXX_” are like: XXXX_00.txt, XXXX_01.txt, XXX_02.txt, …
 
@@ -509,7 +509,7 @@ You can choose the filename with _Fichier_, in the tab _Options_.
 
 You can choose the folder path with _Directory_, in the tab _Options_. The folder path is where the datas are saved in log files. The folder is automatically created if needed.
 
-[IMAGE]
+![47](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/47.JPG)
 
 **Note**: if you use “./” at the start of the folder name, the folder will be in the same folder of the software.
 
@@ -529,7 +529,7 @@ You can choose the folder path with _Directory_, in the tab _Options_. The folde
 
 Clicking on Graphique, in the tab in the tab _Graphique_. will display the plot from the last data log file.
 
-[IMAGE]
+![48](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/48.JPG)
 
 A new window will open with graph and plot based on the last data log file with:
 
@@ -541,7 +541,7 @@ A new window will open with graph and plot based on the last data log file with:
 
 – The recorded position (red) in m is plotted with its scale on the right side.
 
-[IMAGE]
+![49](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/49.JPG)
 
 **Note**: The data log file used to plot the data is based on the last saved folder path + filename.
 
