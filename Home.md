@@ -516,9 +516,9 @@ _Figure 38. : Main GUI with Enregistrement checkbox_
 
 A message box will alert that the recording session has begun.
 
-![39](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/39.jpg)
+![39](https://github.com/apajon/GUIPythonEncodeur/blob/63555a6eb147f0d98f9cfbcde0f7cf748c96ecbe/_IMAGES%20DOCUMENTATION/39.jpg)
 
-_Figure 39. : The Connect button_
+_Figure 39. : Main GUI with alert of recording session started_
 
 When the measures are recorded, the checkbox is checked and the slider is on the right place (the slider is only visual)
 
@@ -652,6 +652,8 @@ You can choose the language you want the text in the software to be displayed. T
 
 ![50](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/50.jpg)
 
+_Figure 50. : How to change the language_
+
 Note: When you chose the application, the language setting is saved when you re-open it.
 
 ### 2.10 Color settings
@@ -664,7 +666,11 @@ The clear mode is mostly made of white and light tones, and the text is black. T
 
 ![51](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/51.jpg)
 
+_Figure 51. : How to change the colors to the clear mode_
+
 ![52](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/52.jpg)
+
+_Figure 52. : The clear mode_
 
 #### 2.10.2 Dark mode
 
@@ -672,7 +678,11 @@ The clear mode is mostly made of darkened grey tones, and the text is black. To 
 
 ![53](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/53.jpg)
 
+_Figure 53. : How to change the colors to the dark mode_
+
 ![54](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/54.jpg)
+
+_Figure 54. : The dark mode_
 
 #### 2.10.3 Personnalisable background color
 
@@ -680,9 +690,15 @@ To choose the background color, select in the menu bar _Display_, then _Color_, 
 
 ![55](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/55.jpg)
 
+_Figure 55. : How to choose custom a background color_
+
 ![56](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/56.jpg)
 
+_Figure 56. : The color dialog_
+
 ![57](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/57.jpg)
+
+_Figure 57. : An example of custom background color_
 
 #### 2.10.4 Personnalisable text color
 
@@ -690,9 +706,15 @@ To choose the text color, select in the menu bar _Display_, then _Color_, then _
 
 ![58](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/58.jpg)
 
+_Figure 58. : How to choose custom a text color_
+
 ![59](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/59.jpg)
 
+_Figure 59. : The color dialog_
+
 ![60](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/60.jpg)
+
+_Figure 60. : An example of a custom text color_
 
 ### 2.11 Font setting
 
@@ -702,9 +724,15 @@ To choose the font of the text, select in the menu bar _Display_, then _Modify f
 
 ![61](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/61.jpg)
 
+_Figure 61. : How to choose a custom font_
+
 ![62](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/62.jpg)
 
+_Figure 62. : The font dialog_
+
 ![63](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/63.jpg)
+
+_Figure 63. : An example of a custom font_
 
 #### 2.11.2 Default font
 
@@ -712,7 +740,11 @@ To reset the font parameters of the text to the default ones, select in the menu
 
 ![64](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/64.jpg)
 
+_Figure 64. : How to reset the font to the default one_
+
 ![65](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/65.jpg)
+
+_Figure 65. : The default font_
 
 ### 2.12 Help Menu
 
@@ -721,12 +753,18 @@ If the user wants to see who participed in the development of this appliation, h
 
 ![66](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/66.jpg)
 
+_Figure 66. : How to access the section about_
+
 ![67](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/67.jpg)
+
+_Figure 67. : The section about_
 
 #### 2.12.2 Help online
 If the user wants to learn more about the application, he can select in the menu bar _Help_, then _Help online_. It will open an Internet page on the Git repo of this application: [https://github.com/apajon/GUIPythonEncodeur/](https://github.com/apajon/GUIPythonEncodeur/).
 
 ![68](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/68.jpg)
+
+_Figure 68. : How to access to the Git repo_
 
 
 ## Nétographie:
