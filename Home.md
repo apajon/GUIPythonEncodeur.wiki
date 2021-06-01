@@ -1,6 +1,6 @@
-# Using the encoder GUI program
+# Using the Encoder GUI Program
 ## Introduction
-This program, written in Python, allows us to use the encoder simply. We designed the graphic interface to make it friendly to use, and highly customisable. 
+This program, written in Python, allows us to use the encoder simply. We designed the graphic interface to make it friendly to use, and highly customizable. 
 
 ## Pulse protocol
 
@@ -78,12 +78,12 @@ Raspberry :
 -
     Connect to local network you will be using with internet connection (Needed).
 
-At the end of the configuration, you can verify that you are connected to the right Wi-fi
+At the end of the configuration, you can verify that you are connected to the right Wi-Fi
 network.
 
 ![9](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/9.JPG)
 
-_Figure 9. : Wi-fi network verification_
+_Figure 9. : Wi-Fi network verification_
 
 You can also turn off the Bluetooth to save resources from the raspberry.
 
@@ -238,7 +238,7 @@ _Figure 18. : Window of VNC viewer and IP address_
 -
     Add a name to remember the raspberry like “Encoder Network” (Optional).
 -
-    Open the connection, the first time it may ask to add the ssh, agree, and the use _Username : “`pi`”_ and _Password : “`amylior1234`”_
+    Open the connection, the first time it may ask to add the SSH, agree, and the use _Username : “`pi`”_ and _Password : “`amylior1234`”_
 
 #### 1.8 Install Mosquitto (optional but recommended)
 
@@ -286,7 +286,7 @@ _Figure 22. : Terminal with verification command of mosquitto_
 
 #### 1.9 Install access point (optional but recommended)
 
-The Access point is useful to connect via Wi-fi to the RaspberryPi when no network is available.
+The Access point is useful to connect via Wi-Fi to the RaspberryPi when no network is available.
 
 Two ways to install, the easy one and less easy (respectively with and without automatic script).
 
@@ -413,7 +413,7 @@ Note the line `country_code=CA`: it configures the computer to use the correct w
 
 _Figure 30. : Terminal with edited file hostapd.conf_
 
-You can now connect via access point to the raspberryPi like on any Wi-fi network. (WARNING, the internet connection is not shared via the access point).
+You can now connect via access point to the raspberryPi like on any Wi-Fi network. (WARNING, the internet connection is not shared via the access point).
 
 ##### 1.9.3 Shortcut on Desktop
 
@@ -431,9 +431,9 @@ _Figure 31. : RaspberryPi desktop with access point control shortcuts_
 
 You can now reboot the system.
 
-At reboot, the Wi-fi is desactivated and the access point is activated. You can see the Raspberry access point on your computer or smartphone available Wifi.
+At reboot, the Wi-Fi is deactivated and the access point is activated. You can see the Raspberry access point on your computer or smartphone available Wifi.
 
-To activate the Wi-fi, use the activate shortcut. To activate access point, use desactivate shortcut.
+To activate the Wi-Fi, use the activate shortcut. To activate access point, use deactivate shortcut.
 
 ## 2 Use the Encoder software
 
@@ -493,11 +493,11 @@ The displayed measures, all in the tab _Connexion_, in order from top to bottom 
 -
     Position Change: the number of impulses detected by the encoder during the last time interval with a duration represented by Time Change.
 -
-    Time Change: in millisecond, the time interval since the last time impulse where counted, related to Position Change
+    Time Change: in milliseconds, the time interval since the last time impulse where counted, related to Position Change
 -
-    Distance: in decimeter, the total absolute recorded distance measured by the encoder, forward and backward. Distance is only visual and is not recorded.
+    Distance: in decimeters, the total absolute recorded distance measured by the encoder, forward and backward. Distance is only visual and is not recorded.
 
-The frame rate (FPS) of display is 10Hz, even if the measure sampling frequency is higher, because higher FPS is too quick to be observable by humans.
+The frame rate (FPS) of display is 10 Hz, even if the measure sampling frequency is higher, because higher FPS is too quick to be observable by humans.
 
 ![37](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/37.jpg)
 
@@ -577,9 +577,9 @@ The recorded data are:
 
 – PositionChange: the number of impulses detected by the encoder during the last time interval with a duration represented by TimeChange.
 
-– TimeChange: in millisecond, the time interval since the last time impulse where counted, related to PositionChange.
+– TimeChange: in milliseconds, the time interval since the last time impulse where counted, related to PositionChange.
 
-– IndexTriggered: I don’t know what it is exactly since I have used it. Check Phidget22 documentation for more informations.
+– IndexTriggered: I don’t know what it is exactly since I have used it. Check Phidget22 documentation for more information.
 
 #### 2.7.2 Filename
 
@@ -627,7 +627,7 @@ A new window will open with graph and plot based on the last data log file with:
 
 – The name of the data log file used for the plot is readable in the title of the graph.
 
-– The absciss represent the timeline of the recorded data in s.
+– The absciss represents the timeline of the recorded data in s.
 
 – The recorded velocity (blue) in m/s is plotted with its scale on the left side.
 
@@ -639,7 +639,7 @@ _Figure 49. : Example of data log plotting_
 
 **Note**: The data log file used to plot the data is based on the last saved folder path + filename.
 
-**Note**: The plot search for the last of consecutive data log files. Which means that if you have (for example) files from 00 to 05 but the 04 is missing, the 03 will be plot.
+**Note**: The plot search for the last of consecutive data log files. Which means that if you have (for example) files from 00 to 05 but the 04 is missing, the 03 will be plotted.
 
 **Note**: You need to close the plot window before accessing the main GUI.
 
@@ -655,7 +655,7 @@ Note: When you chose the application, the language setting is saved when you re-
 
 ### 2.10 Color settings
 
-We have designed this application to be customisable. The user can personnalise it to be like he wants.
+We have designed this application to be customizable. The user can personalize it to be like he wants.
 
 #### 2.10.1 Clear mode
 
@@ -691,7 +691,7 @@ _Figure 55. : How to choose custom a background color_
 
 ![56](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/56.jpg)
 
-_Figure 56. : The color dialog_
+_Figure 56. : The Color dialog_
 
 ![57](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/57.jpg)
 
@@ -725,7 +725,7 @@ _Figure 61. : How to choose a custom font_
 
 ![62](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/62.jpg)
 
-_Figure 62. : The font dialog_
+_Figure 62. : The Font dialog_
 
 ![63](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/63.jpg)
 
@@ -746,7 +746,7 @@ _Figure 65. : The default font_
 ### 2.12 Help Menu
 
 #### 2.12.1 About
-If the user wants to see who participed in the development of this appliation, he can select in the menu bar _Help_, then _About_. It will open the about tab, where there is some information. To do the same thing, he can only click on the about tab.
+If the user wants to see who participated in the development of this application, he can select in the menu bar _Help_, then _About_. It will open the about tab, where there is some information. To do the same thing, he can only click on the about tab.
 
 ![66](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/66.jpg)
 
