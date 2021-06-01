@@ -206,9 +206,13 @@ Open the Software installer of the Raspberry Pie.
 
 ![15](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/15.JPG)
 
+_Figure 15. : Open the Software installer of the RaspberryPie_
+
 Select the VNC viewer and apply to install it.
 
 ![16](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/16.JPG)
+
+_Figure 16. : Select VNC Viewer and apply_
 
 Normally it will install VCN without error.
 
@@ -216,8 +220,11 @@ You can check the installation and IP addres by clicking on the VNC button in th
 
 ![17](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/17.JPG)
 
+_Figure 17. VNC button in the Menu bar_
+
 ![18](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/18.JPG)
 
+_Figure 18. : Window of VNC viewer and IP address_
 
 ##### 1.7.2 On your computer
 
@@ -252,6 +259,8 @@ Open a new terminal with `Ctrl+shift+T` or click on the menu bar button
 
 ![19](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/19.JPG)
 
+_Figure 19. : Button to open a new terminal_
+
 Use the command:
 
 `sudo apt update`
@@ -260,13 +269,19 @@ Use the command:
 
 ![20](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/20.JPG)
 
+_Figure 20. : Terminal with install command_
+
 Activate the service with: `sudo systemctl enable mosquitto.service`
 
 ![21](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/21.JPG)
 
+_Figure 21. : Terminal with activation service command_
+
 Verify that mosquitto is well installed and running with: `mosquitto -v`
 
 ![22](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/22.JPG)
+
+_Figure 22. : Terminal with verification command of mosquitto_
 
 **Note**: sometimes the command mosquitto -v prompts a warning message saying “Error:
 Address already in use“. That warning message means that your Mosquitto Broker is already
@@ -290,6 +305,8 @@ Open a new terminal with `Ctrl+shift+T` or click on the menu bar button
 
 ![23](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/23.JPG)
 
+_Figure 23. : Button to open a new terminal_
+
 This method is based on [w1]
 
 ###### 1.9.2.1 Install the software
@@ -297,6 +314,8 @@ This method is based on [w1]
 Begin with the command : `sudo apt install -y hostapd`
 
 ![24](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/24.JPG)
+
+_Figure 24. : Terminal with command to install hostapd_
 
 Then activate the hostapd service with:
 
@@ -306,13 +325,19 @@ Then activate the hostapd service with:
 
 ![25](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/25.JPG)
 
+_Figure 25. : Terminal with command to activate hostapd_
+
 Install dnsmask with: `sudo apt install dnsmasq`
 
 ![26](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/26.JPG)
 
+_Figure 26. : Terminal with command to install dnsmask_
+
 Then install iptables with : `sudo DEBIAN_FRONTEND=noninteractive apt install -y netfilter-persistent iptables-persistent`
 
 ![27](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/27.JPG)
+
+_Figure 27. : Terminal with command to install iptables_
 
 ###### 1.9.2.2
 
@@ -327,6 +352,8 @@ It must have open a file. Scroll down to the end and add:
         nohook wpa_supplicant
 
 ![28](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/28.JPG)
+
+_Figure 28. : Terminal with edited file dhcpcd.conf_
 
 `Ctrl+s` and then `Ctrl+x`
 
@@ -352,6 +379,8 @@ It must have open a file. Scroll down to the end and add:
                     # Alias for this router
 
 ![29](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/29.JPG)
+
+_Figure 29. : Terminal with edited file dnsmask.conf_
 
 Ctrl+s and then Ctrl+x
 
@@ -385,6 +414,8 @@ Note the line `country_code=CA`: it configures the computer to use the correct w
 
 ![30](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/30.JPG)
 
+_Figure 30. : Terminal with edited file hostapd.conf_
+
 You can now connect via access point to the raspberryPi like on any Wifi network. (WARNING, the internet connection is not shared via the access point)
 
 ##### 1.9.3 Shortcut on Desktop
@@ -398,6 +429,8 @@ and
 `install_OS/desactivate_accessPoint.sh`
 
 ![31](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/31.JPG)
+
+_Figure 31. : RaspberryPie desktop with access point control shortcuts_
 
 You can now reboot the system.
 
@@ -413,9 +446,13 @@ Normally you have an `Encoder_Control` folder on the desktop, open it.
 
 ![32](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/32.JPG)
 
+_Figure 32. : RaspberryPie desktop with access point control shortcuts_
+
 You have an `Encoder_Control_GUI` executable. Execute it.
 
 ![33](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/33.JPG)
+
+_Figure 33. : Encoder_Control folder_
 
 The RaspberryPie will ask how to execute the software. Select Execute (without terminal).
 
@@ -423,15 +460,21 @@ The RaspberryPie will ask how to execute the software. Select Execute (without t
 
 ![34](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/34.JPG)
 
+_Figure 34. : RaspberryPie desktop with access point control shortcuts_
+
 As the software is bundle in onefile, it may take time to execute. Be patient!
 
 ![35](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/35.JPG)
+
+_Figure 35. : Main GUI of the Encoder software_
 
 ### 2.2 Connection to the encoder
 
 Click on _Connexion_, in the tab _Connexion_ and a message _Connection succeed_ will appear.
 
-![36](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/36.jpg)
+_![36](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/36.jpg)_
+
+_Figure 36. : Main GUI of the Encoder software with succeed connection_
 
 If nothing appears or a failed connection, try:
 
@@ -461,23 +504,33 @@ The frame rate (FPS) of display is 10Hz, even if the measure sampling frequency 
 
 ![37](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/37.jpg)
 
+_Figure 37. : Main GUI of the Encoder software with measures from the Encoder_
+
 ### 2.4 Record data
 
 Clicking on the _Enregistrement_ checkbox, in the tab _Connexion_, starts the recording of measures in a data log file.
 
 ![38](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/38.jpg)
 
+_Figure 38. : Main GUI with Enregistrement checkbox_
+
 A message box will alert that the recording session has begun.
 
 ![39](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/39.jpg)
+
+_Figure 39. : The Connect button_
 
 When the measures are recorded, the checkbox is checked and the slider is on the right place (the slider is only visual)
 
 ![40](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/40.jpg)
 
+_Figure 40. : Main GUI when measured are recorded_
+
 Clicking on the Enregistrement checkbox will stop the recording of measures in the data log file and a message box will alert that the recording session has stopped.
 
 ![41](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/41.jpg)
+
+_Figure 41. : Main GUI with alert of recording session stopped_
 
 ### 2.5 Reset distance
 
@@ -487,11 +540,15 @@ The Reset distance button, in the tab _Connexion_, reset the displayed Distance 
 
 ![42](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/42.jpg)
 
+_Figure 42. : Main GUI of the Encoder software to reset Distance measures_
+
 ### 2.6 Data interval
 
 In the Data interval section, in the tab _Options_ you can select the minimal sampling period of counted impulse in milliseconds.
 
 ![43](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/43.jpg)
+
+_Figure 43. : Main GUI of the Encoder software with Data Interval section_
 
 **Note**: This value does not influence the data display framerate.
 
@@ -500,6 +557,8 @@ In the Data interval section, in the tab _Options_ you can select the minimal sa
 **Note**: The min-max possible values are blocked. Check in `config.cfg` file in section `[encoder]` the value of `minivaluedataint `and `maxvaluedataint`. They must follow the encoder specifications.
 
 ![44](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/44.JPG)
+
+_Figure 44. : Settings in config.cfg file of the min-max Data interval_
 
 ### 2.7 Data log
 
@@ -512,6 +571,8 @@ The first line is the header column of the CSV format and the column delimiter i
 **Note**: don’t forget the space after the comma in the column delimiter.
 
 ![45](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/45.JPG)
+
+_Figure 45. : Example of data log file_
 
 The recorded data are:
 
@@ -529,6 +590,8 @@ You can choose the filename with _Fichier_, in the tab _Options_.
 
 ![46](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/46.jpg)
 
+_Figure 46. : Main GUI of the Encoder software to choose filename_
+
 **Note**: The filename is automatically incremented starting with 00 when starting the data recording. The file created with filename “XXXX_” are like: XXXX_00.txt, XXXX_01.txt, XXX_02.txt, …
 
 **Note**: The last saved filename is used even if it is not the filename written at the start of the system.
@@ -538,6 +601,8 @@ You can choose the filename with _Fichier_, in the tab _Options_.
 You can choose the folder path with _Directory_, in the tab _Options_. The folder path is where the datas are saved in log files. The folder is automatically created if needed.
 
 ![47](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/47.jpg)
+
+_Figure 47. : Main GUI of the Encoder software to choose filename_
 
 **Note**: if you use “./” at the start of the folder name, the folder will be in the same folder of the software.
 
@@ -559,6 +624,8 @@ Clicking on Graphique, in the tab in the tab _Graphique_. will display the plot 
 
 ![48](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/48.jpg)
 
+_Figure 48. : Main GUI of the Encoder software to choose filename_
+
 A new window will open with graph and plot based on the last data log file with:
 
 – The name of the data log file used for the plot is readable in the title of the graph.
@@ -570,6 +637,8 @@ A new window will open with graph and plot based on the last data log file with:
 – The recorded position (red) in m is plotted with its scale on the right side.
 
 ![49](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/49.JPG)
+
+_Figure 49. : Example of data log plotting_
 
 **Note**: The data log file used to plot the data is based on the last saved folder path + filename.
 
