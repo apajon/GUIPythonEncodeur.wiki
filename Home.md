@@ -221,7 +221,7 @@ Reboot the system is not required.
 
 Open a new terminal with `Ctrl+shift+T` or click on the menu bar button
 
-[IMAGE]
+![19](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/19.JPG)
 
 Use the command:
 
@@ -229,15 +229,15 @@ Use the command:
 
 `sudo apt install -y mosquitto mosquitto-clients`
 
-[IMAGE]
+![20](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/20.JPG)
 
 Activate the service with: `sudo systemctl enable mosquitto.service`
 
-[IMAGE]
+![21](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/21.JPG)
 
 Verify that mosquitto is well installed and running with: `mosquitto -v`
 
-[IMAGE]
+![22](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/22.JPG)
 
 **Note**: sometimes the command mosquitto -v prompts a warning message saying “Error:
 Address already in use“. That warning message means that your Mosquitto Broker is already
@@ -259,7 +259,7 @@ Reboot the system to activate the modification.
 
 Open a new terminal with `Ctrl+shift+T` or click on the menu bar button
 
-[IMAGE]
+![23](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/23.JPG)
 
 This method is based on [w1]
 
@@ -267,7 +267,7 @@ This method is based on [w1]
 
 Begin with the command : `sudo apt install -y hostapd`
 
-[IMAGE]
+![24](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/24.JPG)
 
 Then activate the hostapd service with:
 
@@ -275,15 +275,15 @@ Then activate the hostapd service with:
 
 `sudo systemctl enable hostapd`
 
-[IMAGE]
+![25](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/25.JPG)
 
 Install dnsmask with: `sudo apt install dnsmasq`
 
-[IMAGE]
+![26](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/26.JPG)
 
 Then install iptables with : `sudo DEBIAN_FRONTEND=noninteractive apt install -y netfilter-persistent iptables-persistent`
 
-[IMAGE]
+![27](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/27.JPG)
 
 ###### 1.9.2.2
 
@@ -297,7 +297,7 @@ It must have open a file. Scroll down to the end and add:
         static ip_address=192.168.4.1/24
         nohook wpa_supplicant
 
-[IMAGE]
+![28](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/28.JPG)
 
 `Ctrl+s` and then `Ctrl+x`
 
@@ -322,7 +322,7 @@ It must have open a file. Scroll down to the end and add:
     address=/gw.wlan/192.168.4.1
                     # Alias for this router
 
-[IMAGE]
+![29](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/29.JPG)
 
 Ctrl+s and then Ctrl+x
 
@@ -354,7 +354,7 @@ Note the line `wpa_passphrase=amylior1234`: it configures the access point passw
 
 Note the line `country_code=CA`: it configures the computer to use the correct wireless frequencies in the United Kingdom. Adapt this line and specify the two-letter ISO code of your country. See Wikipedia for a list of two-letter ISO 3166-1 country codes.
 
-[IMAGE]
+![30](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/30.JPG)
 
 You can now connect via access point to the raspberryPi like on any Wifi network. (WARNING, the internet connection is not shared via the access point)
 
@@ -368,8 +368,7 @@ and
 
 `install_OS/desactivate_accessPoint.sh`
 
-[IMAGE]
-
+![31](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/31.JPG)
 
 You can now reboot the system.
 
@@ -383,17 +382,17 @@ To activate the wifi, use the activate shortcut. To activate access point, use d
 
 Normally you have an `Encoder_Control` folder on the desktop, open it.
 
-[IMAGE]
+![32](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/32.JPG)
 
 You have an `Encoder_Control_GUI` executable. Execute it.
 
-[IMAGE]
+![33](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/33.JPG)
 
 The RaspberryPie will ask how to execute the software. Select Execute (without terminal).
 
 **Note**: Execute with terminal can give additional information but is mainly for debug.
 
-[IMAGE]
+![34](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/34.JPG)
 
 As the software is bundle in onefile, it may take time to execute. Be patient!
 
