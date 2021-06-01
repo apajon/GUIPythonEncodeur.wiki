@@ -20,6 +20,7 @@ It must be an image file with .zip extension.
 #### 1.3 Install the OS
 
 Insert the SD memory card in the SD card reader usb dongle.
+
 ![2](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/2.JPG)
 
 Plug the usb dongle in your computer.
