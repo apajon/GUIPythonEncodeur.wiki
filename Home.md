@@ -33,23 +33,23 @@ Use balenaEtcher, download at https://www.balena.io/etcher/
 
 ![3](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/3.JPG)
 
-_Figure 3. : BalenaEtcher choose the OS source file_
+_Figure 3. : BalenaEtcher: choose the OS source file_
 
 ![4](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/4.JPG)
 
-_Figure 4. : BalenaEtcher choose the usb SD card reader with the SD card_
+_Figure 4. : BalenaEtcher: choose the usb SD card reader with the SD card_
 
 ![5](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/5.JPG)
 
-_Figure 5. : BalenaEtcher start the Os installation_
+_Figure 5. : BalenaEtcher: start the Os installation_
 
 ![6](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/6.JPG)
 
-_Figure 6. : BalenaEtcher wait for OS installation_
+_Figure 6. : BalenaEtcher: wait for OS installation_
 
 ![7](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/7.JPG)
 
-_Figure 7. : BalenaEtcher Os installation finished_
+_Figure 7. : BalenaEtcher: Os installation finished_
 
 Get back the SD card from the usb dongle and plug into the Raspberry Pie
 
@@ -93,8 +93,7 @@ Download the
 
 You need to install the Phidget22 drivers to be able to use the encoder.
 
-Two way to install, the easy one and less easy (respectively with and without automatic
-script).
+Two way to install, the easy one and less easy (respectively with and without automatic script).
 
 ##### 1.5.1 With script
 
@@ -148,11 +147,11 @@ Install Phidget22 for python3:
 
 `sudo pip3 install Phidget22`
 
-You can reboot the system to applied changes
+You can reboot the system to applied changes.
 
 ##### 1.5.3 Config files
 
-If you have installed mosquitto be sure to have the following parameters in the file `config.cfg`
+If you have installed mosquitto be sure to have the following parameters in the file `config.cfg`.
 
 ![11](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/11.JPG)
 
@@ -178,15 +177,15 @@ Open a new terminal with `Ctrl+shift+T` or click on the menu bar button
 
 _Figure 12. : Button to open a new terminal_
 
-A terminal must open
+A terminal must open.
 
 ![13](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/13.JPG)
 
 _Figure 13. : new terminal_
 
-Write the following command: `sudo nano /boot/config.txt` then press ENTER
+Write the following command: `sudo nano /boot/config.txt` then press `ENTER`.
 
-Scroll down to the end of the file and add: `lcd_rotate=2`
+Scroll down to the end of the file and add: `lcd_rotate=2`.
 
 ![14](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/14.JPG)
 
@@ -194,19 +193,19 @@ _Figure 14. : modification of /boot/config.txt_
 
 Then press `Ctrl+s` (to save) and then `Ctrl+x` (to quit)
 
-To reboot write `sudo reboot` press ENTER
+To reboot write `sudo reboot` press `ENTER`.
 
 #### 1.7 Install VNC (optionnal but recommended)
 
-VNC is useful to remote control the Desktop of the RaspberryPie.
+VNC is useful to remote control the Desktop of the RaspberryPi.
 
 ###### 1.7.1 On the Raspberry
 
-Open the Software installer of the Raspberry Pie.
+Open the Software installer of the RaspberryPi.
 
 ![15](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/15.JPG)
 
-_Figure 15. : Open the Software installer of the RaspberryPie_
+_Figure 15. : Open the Software installer of the RaspberryPi_
 
 Select the VNC viewer and apply to install it.
 
@@ -283,9 +282,7 @@ Verify that mosquitto is well installed and running with: `mosquitto -v`
 
 _Figure 22. : Terminal with verification command of mosquitto_
 
-**Note**: sometimes the command mosquitto -v prompts a warning message saying “Error:
-Address already in use“. That warning message means that your Mosquitto Broker is already
-running, so don’t worry about that.
+**Note**: sometimes the command mosquitto -v prompts a warning message saying “Error: Address already in use“. That warning message means that your Mosquitto Broker is already running, so don’t worry about that.
 
 #### 1.9 Install access point (optional but recommended)
 
@@ -301,7 +298,7 @@ Reboot the system to activate the modification.
 
 ##### 1.9.2 With command line
 
-Open a new terminal with `Ctrl+shift+T` or click on the menu bar button
+Open a new terminal with `Ctrl+shift+T` or click on the menu bar button.
 
 ![23](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/23.JPG)
 
@@ -382,7 +379,7 @@ It must have open a file. Scroll down to the end and add:
 
 _Figure 29. : Terminal with edited file dnsmask.conf_
 
-Ctrl+s and then Ctrl+x
+`Ctrl+s` and then `Ctrl+x`
 
 `sudo rfkill unblock wlan`
 
@@ -416,7 +413,7 @@ Note the line `country_code=CA`: it configures the computer to use the correct w
 
 _Figure 30. : Terminal with edited file hostapd.conf_
 
-You can now connect via access point to the raspberryPi like on any Wifi network. (WARNING, the internet connection is not shared via the access point)
+You can now connect via access point to the raspberryPi like on any Wifi network. (WARNING, the internet connection is not shared via the access point).
 
 ##### 1.9.3 Shortcut on Desktop
 
@@ -434,9 +431,9 @@ _Figure 31. : RaspberryPie desktop with access point control shortcuts_
 
 You can now reboot the system.
 
-At reboot, the wifi is desactivated and the access point is activated. You can see the Raspberry access point on your computer or smartphone available wifi.
+At reboot, the wifi is desactivated and the access point is activated. You can see the Raspberry access point on your computer or smartphone available Wifi.
 
-To activate the wifi, use the activate shortcut. To activate access point, use desactivate shortcut.
+To activate the Wifi, use the activate shortcut. To activate access point, use desactivate shortcut.
 
 ## 2 Use the Encoder software
 
@@ -478,11 +475,11 @@ _Figure 36. : Main GUI of the Encoder software with succeed connection_
 
 If nothing appears or a failed connection, try:
 
-– Unplug/plug the encoder
+– Unplug/plug the encoder.
 
-– Go back to section the section Encoder software and install again
+– Go back to section the section Encoder software and install again.
 
-– Contact the developer: adrien.pajon@gmail.com
+– Contact the developer: adrien.pajon@gmail.com.
 
 If everything goes well, if you move the encoder wheel, you will see the displaying numbers related to measures.
 
@@ -491,14 +488,14 @@ Click on Déconnexion will disconnect the Encoder.
 ### 2.3 Displayed measures
 
 The displayed measures, all in the tab _Connexion_, in order from top to bottom are:
-
-– Time recording: in second, display the duration from the software opening
-
-– Position Change: the number of impulses detected by the encoder during the last time interval with a duration represented by Time Change.
-
-– Time Change: in millisecond, the time interval since the last time impulse where counted, related to Position Change
-
-– Distance: in decimeter, the total absolute recorded distance measured by the encoder, forward and backward. Distance is only visual and is not recorded.
+-
+    Time recording: in second, display the duration from the software opening
+-
+    Position Change: the number of impulses detected by the encoder during the last time interval with a duration represented by Time Change.
+-
+    Time Change: in millisecond, the time interval since the last time impulse where counted, related to Position Change
+-
+    Distance: in decimeter, the total absolute recorded distance measured by the encoder, forward and backward. Distance is only visual and is not recorded.
 
 The frame rate (FPS) of display is 10Hz, even if the measure sampling frequency is higher, because higher FPS is too quick to be observable by humans.
 
@@ -508,11 +505,11 @@ _Figure 37. : Main GUI of the Encoder software with measures from the Encoder_
 
 ### 2.4 Record data
 
-Clicking on the _Enregistrement_ checkbox, in the tab _Connexion_, starts the recording of measures in a data log file.
+Clicking on the _Register_ checkbox, in the tab _Connexion_, starts the recording of measures in a data log file.
 
 ![38](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/38.jpg)
 
-_Figure 38. : Main GUI with Enregistrement checkbox_
+_Figure 38. : Main GUI with Register checkbox_
 
 A message box will alert that the recording session has begun.
 
@@ -526,7 +523,7 @@ When the measures are recorded, the checkbox is checked and the slider is on the
 
 _Figure 40. : Main GUI when measured are recorded_
 
-Clicking on the Enregistrement checkbox will stop the recording of measures in the data log file and a message box will alert that the recording session has stopped.
+Clicking on the Register checkbox will stop the recording of measures in the data log file and a message box will alert that the recording session has stopped.
 
 ![41](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/41.jpg)
 
@@ -586,7 +583,7 @@ The recorded data are:
 
 #### 2.7.2 Filename
 
-You can choose the filename with _Fichier_, in the tab _Options_.
+You can choose the filename with _File_, in the tab _Options_.
 
 ![46](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/46.jpg)
 
@@ -620,7 +617,7 @@ _Figure 47. : Main GUI of the Encoder software to choose filename_
 
 ### 2.8 Quick plot
 
-Clicking on Graphique, in the tab in the tab _Graphique_. will display the plot from the last data log file.
+Clicking on the button _Graph_, in the tab _Graph_ will display the plot from the last data log file.
 
 ![48](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/48.jpg)
 
