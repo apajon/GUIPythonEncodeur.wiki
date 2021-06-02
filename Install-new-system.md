@@ -1,4 +1,4 @@
-- [1 - Install new system](#1---install-new-system)
+- [1 Install new system](#1---install-new-system)
   * [1.1 Touchscreen display](#11-touchscreen-display)
   * [1.2 Choose the OS](#12-choose-the-os)
   * [1.3 Install the OS](#13-install-the-os)
