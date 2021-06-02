@@ -50,37 +50,34 @@ Retirer la carte SD du lecteur et la brancher sur le RapsberryPi.
 
 ## 1.4 RaspberryPi: Pour commencer
 
-Put the system in the screen box.
+Insérer le système dans le derrière de l'écran.
 
-Plug the keyboard and the mouse.
+Brancher le clavier et la souris.
 
-Powered the energy raspberry (not the screen).
+Alimenter l'énergie du rapsberryPi (par l'écran).
 
 ![8](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/8.JPG)
 
-_Figure 8. : RaspberryPi power plug_
+_Figure 8. : cable d'alimentation RaspberryPi_
 
-Wait, the screen may display automatic code line during the first start (don’t be afraid).
-Wait for the first startup configuration windows to open and allow to configure the
-Raspberry :
+Attendez, l'écran peut afficher des lignes de code automatiques durant le premier démarrage (ne vous inquiétez pas). Attendez que la première fenete de configuration ouvre et permette de configuer le RapsberryPi:
 
 -
-    Change startup settings like country.
+    Change startup settings like country. Changez les paramètres de démmarage comme le pays.
 -
-    If you use the Raspberry official keyboard, choose US keyboard; Otherwise, choose your own keyboard setting.
+    Si vous utilisez le clavier certifié de Rapsberry, choisir la configuration US; Autrement, choisir ses propres paramètres de clavier.
 -
-    Change password to: amylior1234
+    Changer le mot de passe pour: amylior1234
 -
-    Connect to local network you will be using with internet connection (Needed).
+    Connecter votre réseau local que vous utilisez votre connexion Internet avec (nécessaire).
 
-At the end of the configuration, you can verify that you are connected to the right Wi-Fi
-network.
+À la fin de la configuration, vous pouvez vérifier que vous êtes connectés au bon réseau Wi-Fi.
 
 ![9](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/9.JPG)
 
-_Figure 9. : Wi-Fi network verification_
+_Figure 9. : Vérification du réseau Wi-Fi_
 
-You can also turn off the Bluetooth to save resources from the raspberry.
+Vous pouvez aussi désactiver le Bluetooth pour économiser des ressources au niveau du RapsberryPi.
 
 ## 1.5 Encoder software (TODO)
 
