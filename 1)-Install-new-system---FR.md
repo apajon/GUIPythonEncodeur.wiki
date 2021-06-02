@@ -148,110 +148,110 @@ Si vous avez installé Mosquitto, s'assurer d'avoir les paramètres suivants dan
 
 _Figure 11. : Paramètres dans config.cfg_
 
-Si Mosquitto n'est pas installé, vous pouvez laisser vide ces paramètres. 
+Si Mosquitto n'est pas installé, vous pouvez laisser vides ces paramètres. 
 
-## 1.6 Set touchscreen orientation
+## 1.6 Régler l'orientation de l'écran tactile
 
-If the touchscreen is upside-down with respect to the box case orientation, there are two ways to rotate the screen, the easy one and less easy (respectively with and without automatic script).
+Si l'écran taction est de haut en bas en conformité avec l'orientation avec le boitier, il y a deux façons de faire tourner l'écran, la facile et la moins facile (respectivement avec et sans un script automatique). 
 
-### 1.6.1 With script
+### 1.6.1 Avec un script
 
-Use the script named `install_OS/install_rotate_lcd.sh`
+utiliser le script nommé `install_OS/install_rotate_lcd.sh`
 
-Reboot the system to activate the modification and return the screen.
+Redémarrer le système pour activer la modification et retourner l'écran. 
 
-### 1.6.2 With command line
+### 1.6.2 Avec le terminal de commandes
 
-Open a new terminal with `Ctrl+shift+T` or click on the menu bar button
+Ouvrir un nouveau terminal avec `Ctrl+shift+T` ou cliquer sur le bouton de la barre de menu.
 
 ![12](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/12.JPG)
 
-_Figure 12. : Button to open a new terminal_
+_Figure 12. : Bouton pour ouvrir un nouveau terminal_
 
-A terminal must open.
+Un terminal s'ouvre.
 
 ![13](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/13.JPG)
 
-_Figure 13. : new terminal_
+_Figure 13. : Nouveau terminal_
 
-Write the following command: `sudo nano /boot/config.txt` then press `ENTER`.
+Écrire la commande suivante: `sudo nano /boot/config.txt` et appuyer sur `ENTER`.
 
-Scroll down to the end of the file and add: `lcd_rotate=2`.
+Descendre en bas du fichier et ajouter: `lcd_rotate=2`.
 
 ![14](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/14.JPG)
 
-_Figure 14. : modification of /boot/config.txt_
+_Figure 14. : modification de /boot/config.txt_
 
-Then press `Ctrl+s` (to save) and then `Ctrl+x` (to quit)
+Puis appuyer `Ctrl+s` (pour sauvegarder) et puis `Ctrl+x` (pour quitter)
 
-To reboot write `sudo reboot` press `ENTER`.
+Pour redémarrer, écrire `sudo reboot` puis appuyer sur `ENTER`.
 
-## 1.7 Install VNC (optional but recommended)
+## 1.7 Installer VNC (optionner mais recommandé)
 
-VNC is useful to remote control the Desktop of the RaspberryPi.
+VNC est utile pour contrôler à distance le bureau RaspberryPi.
 
-### 1.7.1 On the Raspberry
+### 1.7.1 Sur le RaspberryPi
 
-Open the Software installer of the RaspberryPi.
+Ouvrir l'installateur de logiciels du RaspberryPi.
 
 ![15](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/15.JPG)
 
-_Figure 15. : Open the Software installer of the RaspberryPi_
+_Figure 15. : Ouvrir l'installateur de logiciels du RaspberryPi_
 
-Select the VNC viewer and apply to install it.
+Choisir _VNC viewer_ et appliquer pour l'installer.
 
 ![16](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/16.JPG)
 
-_Figure 16. : Select VNC Viewer and apply_
+_Figure 16. : Choisir VNC Viewer and appliquer_
 
-Normally it will install VCN without error.
+Normalement, ça va installer VNC sans erreur. 
 
-You can check the installation and IP address by clicking on the VNC button in the menu bar.
+Vous pouvez regarder l'installation et l'adresse IP en cliquant sur le bouton VNC sur la barre de menu. 
 
 ![17](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/17.JPG)
 
-_Figure 17. VNC button in the Menu bar_
+_Figure 17. Le bouton VNC sur la barre de menu_
 
 ![18](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/18.JPG)
 
-_Figure 18. : Window of VNC viewer and IP address_
+_Figure 18. : Fenêtre de VNC viewer et l'adresse IP_
 
-### 1.7.2 On your computer
+### 1.7.2 À partir de l'ordinateur
 
 -
-    Download VCN viewer: [https://www.realvnc.com/fr/connect/download/viewer/](https://www.realvnc.com/fr/connect/download/viewer/).
+    Télécharger VCN viewer: [https://www.realvnc.com/fr/connect/download/viewer/](https://www.realvnc.com/fr/connect/download/viewer/).
 -
-    Install and open it.
+    L'installer et l'ouvrir.
 -
-    Add a new connection.
+    Ajouter une nouvelle connexion.
 -
-    Add the VNC IP address from as written in the VNC window on the RaspberryPi.
+    Ajouter l'adresse IP de VNC de comme c'est écrit su la fenêtre VNC du RaspberryPi.
 -
-    Add a name to remember the raspberry like “Encoder Network” (Optional).
+    Ajouter un nom pour se souvenir du Raspberry comme “Réseau de l'encodeur” (optionnel).
 -
-    Open the connection, the first time it may ask to add the SSH, agree, and the use _Username : “`pi`”_ and _Password : “`amylior1234`”_
+    Ouvrir la connexion, la première fois, ça peut demander d'ajouter la SSH, acceptez, utiliser _Username : “`pi`”_ et _Password : “`amylior1234`”_
 
-## 1.8 Install Mosquitto (optional but recommended)
+## 1.8 Installer Mosquitto (optionnel mais recommandé)
 
-Mosquitto is useful to facilitate the recording of Encoder data with a high sampling frequency.
+Mosquitto est utile pour facilier l'enregistrement des données de l'encodeur avec une fréquence d'échantillonage élevée.
 
-Two way to install, the easy one and less easy (respectively with and without automatic script).
+Il y a deux alternatives pour l'installer, celle facile et celle moins facile (respectivement avec et sans un script automatique).
 
-### 1.8.1 With script
+### 1.8.1 Avec un script
 
-Use the script named `install_OS/installMosquitto.sh`
+Utiliser le script nommé `install_OS/installMosquitto.sh`
 
-Reboot the system is not required.
+Redémarrer le système n'est pas nécessaire.
 
-### 1.8.2 With command line
+### 1.8.2 Avec le terminal de commandes
 
-Open a new terminal with `Ctrl+shift+T` or click on the menu bar button
+Ouvrir un nouveau terminal avec`Ctrl+shift+T` ou cliquer sur le bouton de la barre de menu
 
 ![19](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/19.JPG)
 
-_Figure 19. : Button to open a new terminal_
+_Figure 19. : Bouton pour ouvrir un nouveau terminal_
 
-Use the command:
+Utiliser la commande:
 
 `sudo apt update`
 
@@ -259,53 +259,53 @@ Use the command:
 
 ![20](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/20.JPG)
 
-_Figure 20. : Terminal with install command_
+_Figure 20. : Un terminal avec la commande d'installation_
 
-Activate the service with: `sudo systemctl enable mosquitto.service`
+Activer le service avec: `sudo systemctl enable mosquitto.service`
 
 ![21](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/21.JPG)
 
-_Figure 21. : Terminal with activation service command_
+_Figure 21. : Un terminal avec la commande pour activer le service_
 
-Verify that Mosquitto is well installed and running with: `mosquitto -v`
+Vérifier que Mosquitto est bien installé avec la commande: `mosquitto -v`
 
 ![22](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/22.JPG)
 
-_Figure 22. : Terminal with verification command of mosquitto_
+_Figure 22. : Un terminal avec la commande de vérification de Mosquitto_
 
-**Note**: sometimes the command Mosquitto -v prompts a warning message saying “Error: Address already in use“. That warning message means that your Mosquitto Broker is already running, so don’t worry about that.
+**Note**: parfois la commande `mosquitto -v` génère un message d'avertissement disant: “Error: Address already in use“. Ce messgae signifie que que Mosquitto est en train de fonctionner, donc ne pas s'inquiéter par rapport à ça.
 
-## 1.9 Install access point (optional but recommended)
+## 1.9 Installer le point d'accès (optionner mais recommandé)
 
-The Access point is useful to connect via Wi-Fi to the RaspberryPi when no network is available.
+Le Point d'Accès est utile pour se connecter par Wi-Fi au RapsberryPi quand il n'y a pas de réseau disponible. 
 
-Two ways to install, the easy one and less easy (respectively with and without automatic script).
+Il y a deux alternatives pour l'installer, la facile et la moins facile (respectivement avec et sans un script automatique).
 
-### 1.9.1 With script
+### 1.9.1 Avec un script
 
-Use the script named `install_OS/install_accessPoint.sh`
+Utiliser le script `install_OS/install_accessPoint.sh`
 
-Reboot the system to activate the modification.
+Redémarrer le système pour activer la modification.
 
 ### 1.9.2 With command line
 
-Open a new terminal with `Ctrl+shift+T` or click on the menu bar button.
+Ouvrir un nouveau terminal `Ctrl+shift+T` ou cliquer sur le bouton de la barre de menu.
 
 ![23](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/23.JPG)
 
-_Figure 23. : Button to open a new terminal_
+_Figure 23. : Bouton pour ouvrir un nouveau terminal_
 
-This method is based on [w1]
+Cette méthode est basée sur [w1]
 
-#### 1.9.2.1 Install the software
+#### 1.9.2.1 Installer le logiciel
 
-Begin with the command : `sudo apt install -y hostapd`
+Commencer avec la commande : `sudo apt install -y hostapd`
 
 ![24](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/24.JPG)
 
-_Figure 24. : Terminal with command to install hostapd_
+_Figure 24. : Terminal avec la commande pour installer hostapd_
 
-Then activate the hostapd service with:
+Puis activer le service hostapd avec:
 
 `sudo systemctl unmask hostapd`
 
@@ -313,19 +313,19 @@ Then activate the hostapd service with:
 
 ![25](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/25.JPG)
 
-_Figure 25. : Terminal with command to activate hostapd_
+_Figure 25. : Terminal avec la commande pour activer hostapd_
 
-Install dnsmask with: `sudo apt install dnsmasq`
+Installer dnsmask avec: `sudo apt install dnsmasq`
 
 ![26](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/26.JPG)
 
-_Figure 26. : Terminal with command to install dnsmask_
+_Figure 26. : Terminal avec la commande pour installer dnsmask_
 
-Then install iptables with : `sudo DEBIAN_FRONTEND=noninteractive apt install -y netfilter-persistent iptables-persistent`
+Puis installer iptables avec: `sudo DEBIAN_FRONTEND=noninteractive apt install -y netfilter-persistent iptables-persistent`
 
 ![27](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/27.JPG)
 
-_Figure 27. : Terminal with command to install iptables_
+_Figure 27. : Terminal avec la commande pour installer iptables_
 
 #### 1.9.2.2
 
@@ -333,7 +333,7 @@ _Figure 27. : Terminal with command to install iptables_
 
 `sudo nano /etc/dhcpcd.conf`
 
-It must have open a file. Scroll down to the end and add:
+Ça va ouvrir un fichier. Descendre en bas du fichier at ajouter:
 
     interface wlan0      
         static ip_address=192.168.4.1/24
@@ -341,23 +341,23 @@ It must have open a file. Scroll down to the end and add:
 
 ![28](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/28.JPG)
 
-_Figure 28. : Terminal with edited file dhcpcd.conf_
+_Figure 28. : Terminal avec le fichier modifié dhcpcd.conf_
 
-`Ctrl+s` and then `Ctrl+x`
+`Ctrl+s` et puis `Ctrl+x`
 
 sudo cp /etc/dhcpcd.conf /etc/dhcpcd.conf.AC
 
-You now have two files: `/etc/dhcpcd.conf.wifi` and `/etc/dhcpcd.conf.AC`. They will be used to activate or disactivate the Access Point.
+Il y a maintenant deux fichiers: `/etc/dhcpcd.conf.wifi` et `/etc/dhcpcd.conf.AC`. Ils vont être utilisés pour activer et désactiver le point d'accès.
 
-**Note**: when the Access Point is active, the Raspberry have no longer access to the internet or wifi network.
+**Note**: quand le point d'accès est actif, le RaspberryPi n'a plus accès à Internet ou au réseau Wi-Fi.
 
-#### 1.9.2.3 Configure the dnsmask with:
+#### 1.9.2.3 Configurer le dnsmask avec:
 
 `sudo mv /etc/dnsmasq.conf /etc/dnsmasq.conf.orig`
 
 `sudo nano /etc/dnsmasq.conf`
 
-It must have open a file. Scroll down to the end and add:
+Ça a ouvert un fichier. Descendre en bas du fichier et ajouter:
 
     interface=wlan0 # Listening interface
     dhcp-range=192.168.4.2,192.168.4.20,255.255.255.0,24h
@@ -368,17 +368,17 @@ It must have open a file. Scroll down to the end and add:
 
 ![29](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/29.JPG)
 
-_Figure 29. : Terminal with edited file dnsmask.conf_
+_Figure 29. : Temrinal avec le fichier dnsmask.conf modifié_
 
-`Ctrl+s` and then `Ctrl+x`
+`Ctrl+s` et puis `Ctrl+x`
 
 `sudo rfkill unblock wlan`
 
-#### 1.9.2.4 Configure hostapd
+#### 1.9.2.4 Configurer hostapd
 
 `sudo nano /etc/hostapd/hostapd.conf`
 
-It must have opened a file. Scroll down to the end and add or modify as follows:
+Ça a ouvrer un fichier. Descendre en bas du fichier et ajouter et modifier comme suit:
 
     country_code=CA
     interface=wlan0
@@ -394,34 +394,34 @@ It must have opened a file. Scroll down to the end and add or modify as follows:
     wpa_pairwise=TKIP
     rsn_pairwise=CCMP
 
-Note the line `ssid=PiEncoder`: it configures the access point name.
+Noter la ligne `ssid=PiEncoder`: ça configure le nom du point d'accès.
 
-Note the line `wpa_passphrase=amylior1234`: it configures the access point password.
+Noter la ligne `wpa_passphrase=amylior1234`: ça configure le mot de passe du point d'accès.
 
-Note the line `country_code=CA`: it configures the computer to use the correct wireless frequencies in the United Kingdom. Adapt this line and specify the two-letter ISO code of your country. See Wikipedia for a list of two-letter ISO 3166-1 country codes.
+Noter la ligne `country_code=CA`: ça configure l'ordinateur pout utiliser les fréquences sans fil correctes au Royaume-Uni. Adapter cette ligne et spécifier le code ISO composé de deux lettes pour votre pays. Voir Wikipédia pour une liste des codes ISO 3166-1 à deux lettres.
 
 ![30](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/30.JPG)
 
-_Figure 30. : Terminal with edited file hostapd.conf_
+_Figure 30. : Terminal le fichier hostapd.conf édité_
 
-You can now connect via access point to the raspberryPi like on any Wi-Fi network. (WARNING, the internet connection is not shared via the access point).
+Vous pouvez maintenant vous connecter via le point d'accès du rapsberryPI comme sur n'importe quel réseau Wi-Fi. (ATTENTION, la connexion internet n'est pas partagée via le point d'accès).
 
-### 1.9.3 Shortcut on Desktop
+### 1.9.3 Raccourci sur le bureau
 
-When everything is OK, you can copy on the Desktop the files:
+Quand tout est OK, vous pouvez copier sur le bureau les fichiers:
 
 `install_OS/activate_accessPoint.sh`
 
-and
+et
 
 `install_OS/desactivate_accessPoint.sh`
 
 ![31](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/31.JPG)
 
-_Figure 31. : RaspberryPi desktop with access point control shortcuts_
+_Figure 31. : le bureau du RaspberryPi avec les raccourcis pour contrôler le point d'accès_
 
-You can now reboot the system.
+Vous pouvez maintenant redémarrer le système.
 
-At reboot, the Wi-Fi is deactivated and the access point is activated. You can see the Raspberry access point on your computer or smartphone available Wifi.
+Au redémarrage, le Wi-Fi est désactivé et le point d'accès est activé. Vous pouvez voir le point d'accès du RaspberryPi sur es réseaux disponible sur votre ordinateur ou téléphone.
 
-To activate the Wi-Fi, use the activate shortcut. To activate access point, use deactivate shortcut.
+Pour activer le Wi-Fi, utiliser le raccourci d'activation. Pour activer le point d'accès, utiliser le raccourci de désactivation.
