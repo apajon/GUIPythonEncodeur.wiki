@@ -23,6 +23,8 @@
   * [2.12 Help Menu](#212-help-menu)
     + [2.12.1 About](#2121-about)
     + [2.12.2 Help online](#2122-help-online)
+    + [2.12.3 Wiki](#2123-wiki)
+
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -354,3 +356,8 @@ If the user wants to learn more about the application, he can select in the menu
 ![68](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/68.jpg)
 
 _Figure 68. : How to access to the Git repo_
+
+### 2.12.3 Wiki
+If the user wants to access this wiki directly from the software, he can select in the menu bar _Help_, then _Wiki_. It will open a web tab directly to the root of this Wiki.
+
+![69](https://github.com/apajon/GUIPythonEncodeur/blob/2c2de622c0be1493206547f4f04b08287ca42d12/_IMAGES%20DOCUMENTATION/69.jpg)
