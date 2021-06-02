@@ -154,60 +154,58 @@ VOus pouvez choisir le nom du fichier avec _Fichier_, dans l'onglet _Options_.
 
 _Figure 46. : Interface graphique du logiciel de l'encodeur pour choisir le nom du fichier_
 
-**Note**: Le nom du fichier est automatiquement incrémenté en commençant avec 00 quand l'enregistrement des données commence. L “XXXX_” are like: XXXX_00.txt, XXXX_01.txt, XXX_02.txt, …
+**Note**: Le nom du fichier est automatiquement incrémenté en commençant avec 00 quand l'enregistrement des données commence. Les fichiers créés avec un nom quelconque de fichier “XXXX_” sont: XXXX_00.txt, XXXX_01.txt, XXX_02.txt, …
 
-**Note**: The last saved filename is used even if it is not the filename written at the start of the system.
+**Note**: Le dernier nom de fichier sauvegardé est utilisé même si ce n'est pas le nom de fichier écrit au démarrage du système.
 
-### 2.7.3 Folder
+### 2.7.3 Dossier
 
-You can choose the folder path with _Directory_, in the tab _Options_. The folder path is where the datas are saved in log files. The folder is automatically created if needed.
+Vous pouvez choisir le chemin du dossier avec _Dossier_, dans l'onglet _Options_. Le chemin du dossier est où les données sont sauvegardées dans les fichiers journaux. Le dossier est automatiquement créé si nécessaire.
 
 ![47](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/47.jpg)
 
-_Figure 47. : Main GUI of the Encoder software to choose filename_
+_Figure 47. : Interface graphique du logiciel de l'encodeur pour choisir le dossier_
 
-**Note**: if you use “./” at the start of the folder name, the folder will be in the same folder of the software.
+**Note**: si vous utilisez “./” au début du nom du dossier, le dossier va être le même que celui du logiciel.
 
-**Note**: if you only use “./” as a folder name, the data log file will be directly in the folder containing the software.
+**Note**: si vous utilisez seulement “./” comme nom de dossier, le fichier journal va être directement enregistré dans le dossier contenant le logiciel.
 
-**Note**: don’t forget to put a “/”at the end of the folder name. if not, the folder name will be used and you will obtain:
+**Note**: ne mettez pas un “/” à la fin du nom du dossier. Sinon, le nom du dossier va être utilisé et vous allez obtenir:
 
-– Folder name: “./YYYY”
+– Nom du dossier: “./YYYY”
 
-– File name: “XXXX”
+– Nom du fichier: “XXXX”
 
-– Resulting filename “YYYYXXXX_00.txt”
+– Nom du fichier résultant “YYYYXXXX_00.txt”
 
-**Note**: The last saved folder path is used even if it is not the folder path written at the start of the system.
+**Note**: Le dernier chemin de dossier sauvegardé est utilisé même s'il n'est pas le chemin de dossier écrit au démarrage du système.
 
-## 2.8 Quick plot
+## 2.8 Graphique rapide
 
-Clicking on the button _Graph_, in the tab _Graph_ will display the plot from the last data log file.
+Cliquer sur le bouton _Graphique_, dans l'onglet _Graphique_ va afficher le graphique à partir du dernier fichier journal de données enregistrées.
 
 ![48](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/48.jpg)
 
-_Figure 48. : Main GUI of the Encoder software to choose filename_
+_Figure 48. : Interface graphique du logiciel de l'encodeur pour afficher le graphique_
 
-A graph will appear in the space dedicated to it, and plot based on the last data log file with:
+Un graphique va apparaître dans l'espace dédié, et s'afficher par rapport au dernier fichier journal de données enregistrées avec:
 
 – 
-    The name of the data log file used for the plot is readable in the title of the graph.
+    Le nom du fichier journal utilisé pour le graphique va être le titre du graphique.
 – 
-    The absciss represents the timeline of the recorded data in s.
+    L'axe des abcisses représente le temps des données enregistrées en secondes. 
 – 
-    The recorded velocity (blue) in m/s is plotted with its scale on the left side.
+    La vitesse enregistrée (bleu) en m/s est affichée avec son échelle sur le côté gauche.
 – 
-    The recorded position (red) in m is plotted with its scale on the right side.
+    La position enregistrée (rouge) en m est affichée avec son échelle sur le côté droit.
 
 ![49](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/49.JPG)
 
-_Figure 49. : Example of data log plotting_
+_Figure 49. : Exemple de l'affichage d'un fichier journal sous forme de graphique_
 
-**Note**: The data log file used to plot the data is based on the last saved folder path + filename.
+**Note**: Le fichier journal utilisé pour afficher les données sous forme de graphique est basé sur le dernier chemin de dossier + fichier sauvegardé.
 
-**Note**: The plot search for the last of consecutive data log files. Which means that if you have (for example) files from 00 to 05 but the 04 is missing, the 03 will be plotted.
-
-**Note**: You need to close the plot window before accessing the main GUI.
+**Note**:  Le graphique cherche pour les dernier des fichiers journaux consécutifs. Ça signifie par exemple que si on a des fichiers de 00 à 05, mais le 05 est manquant, le 03 va être affiché sous forme de graphique.
 
 ## 2.9 Language
 
