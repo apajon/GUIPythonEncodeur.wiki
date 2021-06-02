@@ -1,3 +1,12 @@
+- [Authors of this Wiki](#authors-of-this-wiki)
+- [Partners](#partners)
+- [Table of abbreviations](#table-of-abbreviations)
+- [Table of setting names](#table-of-setting-names)
+- [Table of useful external software](#table-of-useful-external-software)
+- [Netography:](#netography-)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 # Authors of this Wiki
 
 - 
