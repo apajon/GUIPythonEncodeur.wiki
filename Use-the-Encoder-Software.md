@@ -2,7 +2,6 @@
   * [2.1 Start the recording software](#21-start-the-recording-software)
   * [2.2 Connection to the encoder](#22-connection-to-the-encoder)
   * [2.3 Displayed measures](#23-displayed-measures)
-  * [The displayed measures, all in the tab _Connexion_, in order from top to bottom are:](#the-displayed-measures--all-in-the-tab--connexion---in-order-from-top-to-bottom-are-)
   * [2.4 Record data](#24-record-data)
   * [2.5 Reset distance](#25-reset-distance)
   * [2.6 Data interval](#26-data-interval)
@@ -68,11 +67,12 @@ _Figure 36. : Main GUI of the Encoder software with succeeded connection_
 
 If nothing appears or a failed connection, try:
 
-– Unplug/plug the encoder.
-
-– Go back to section the section Encoder software and install again.
-
-– Contact the developer: adrien.pajon@gmail.com.
+– 
+    Unplug/plug the encoder.
+– 
+    Go back to section the section Encoder software and install again.
+– 
+    Contact the developer: adrien.pajon@gmail.com.
 
 If everything goes well, if you move the encoder wheel, you will see the displaying numbers related to measures.
 
@@ -81,6 +81,7 @@ Click on `Disconnect` will disconnect the Encoder.
 ## 2.3 Displayed measures
 
 The displayed measures, all in the tab _Connexion_, in order from top to bottom are:
+
 -
     Time recording: in second, display the duration from the software opening
 -    
