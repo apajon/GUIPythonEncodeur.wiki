@@ -1,3 +1,32 @@
+- [1 - Installation d'un nouveau système](#1---installation-d-un-nouveau-syst-me)
+  * [1.1 Écran tactile](#11--cran-tactile)
+  * [1.2 Choisir le système d'exploitation](#12-choisir-le-syst-me-d-exploitation)
+  * [1.3 Installer le système d'exploitation](#13-installer-le-syst-me-d-exploitation)
+  * [1.4 RaspberryPi: Pour commencer](#14-raspberrypi--pour-commencer)
+  * [1.5 Logiciel de l'encodeur (à faire)](#15-logiciel-de-l-encodeur----faire-)
+    + [1.5.1 Avec un script](#151-avec-un-script)
+    + [1.5.2 Avec le terminal de commandes](#152-avec-le-terminal-de-commandes)
+    + [1.5.3 Fichiers Config](#153-fichiers-config)
+  * [1.6 Régler l'orientation de l'écran tactile](#16-r-gler-l-orientation-de-l--cran-tactile)
+    + [1.6.1 Avec un script](#161-avec-un-script)
+    + [1.6.2 Avec le terminal de commandes](#162-avec-le-terminal-de-commandes)
+  * [1.7 Installer VNC (optionner mais recommandé)](#17-installer-vnc--optionner-mais-recommand--)
+    + [1.7.1 Sur le RaspberryPi](#171-sur-le-raspberrypi)
+    + [1.7.2 À partir de l'ordinateur](#172---partir-de-l-ordinateur)
+  * [1.8 Installer Mosquitto (optionnel mais recommandé)](#18-installer-mosquitto--optionnel-mais-recommand--)
+    + [1.8.1 Avec un script](#181-avec-un-script)
+    + [1.8.2 Avec le terminal de commandes](#182-avec-le-terminal-de-commandes)
+  * [1.9 Installer le point d'accès (optionner mais recommandé)](#19-installer-le-point-d-acc-s--optionner-mais-recommand--)
+    + [1.9.1 Avec un script](#191-avec-un-script)
+    + [1.9.2 With command line](#192-with-command-line)
+      - [1.9.2.1 Installer le logiciel](#1921-installer-le-logiciel)
+      - [1.9.2.2](#1922)
+      - [1.9.2.3 Configurer le dnsmask avec:](#1923-configurer-le-dnsmask-avec-)
+      - [1.9.2.4 Configurer hostapd](#1924-configurer-hostapd)
+    + [1.9.3 Raccourci sur le bureau](#193-raccourci-sur-le-bureau)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 # 1 - Installation d'un nouveau système
 ## 1.1 Écran tactile
 Connectez le RaspberryPi à l'écran tactile certifié.
