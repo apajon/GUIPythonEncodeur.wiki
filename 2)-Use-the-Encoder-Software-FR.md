@@ -190,13 +190,13 @@ _Figure 48. : Interface graphique du logiciel de l'encodeur pour afficher le gra
 
 Un graphique va apparaître dans l'espace dédié, et s'afficher par rapport au dernier fichier journal de données enregistrées avec:
 
-– 
+–
     Le nom du fichier journal utilisé pour le graphique va être le titre du graphique.
-– 
+–
     L'axe des abcisses représente le temps des données enregistrées en secondes. 
-– 
+–
     La vitesse enregistrée (bleu) en m/s est affichée avec son échelle sur le côté gauche.
-– 
+–
     La position enregistrée (rouge) en m est affichée avec son échelle sur le côté droit.
 
 ![49](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/49.JPG)
