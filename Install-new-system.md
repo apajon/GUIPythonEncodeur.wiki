@@ -1,22 +1,48 @@
+- [1 - Install new system](#1---install-new-system)
+  * [1.1 Touchscreen display](#11-touchscreen-display)
+  * [1.2 Choose the OS](#12-choose-the-os)
+  * [1.3 Install the OS](#13-install-the-os)
+  * [1.4 RaspberryPi: First start](#14-raspberrypi--first-start)
+  * [1.5 Encoder software (TODO)](#15-encoder-software--todo-)
+    + [1.5.1 With script](#151-with-script)
+    + [1.5.2 With command line](#152-with-command-line)
+    + [1.5.3 Config files](#153-config-files)
+  * [1.6 Set touchscreen orientation](#16-set-touchscreen-orientation)
+    + [1.6.1 With script](#161-with-script)
+    + [1.6.2 With command line](#162-with-command-line)
+  * [1.7 Install VNC (optional but recommended)](#17-install-vnc--optional-but-recommended-)
+    + [1.7.1 On the Raspberry](#171-on-the-raspberry)
+    + [1.7.2 On your computer](#172-on-your-computer)
+  * [1.8 Install Mosquitto (optional but recommended)](#18-install-mosquitto--optional-but-recommended-)
+    + [1.8.1 With script](#181-with-script)
+    + [1.8.2 With command line](#182-with-command-line)
+  * [1.9 Install access point (optional but recommended)](#19-install-access-point--optional-but-recommended-)
+    + [1.9.1 With script](#191-with-script)
+    + [1.9.2 With command line](#192-with-command-line)
+      - [1.9.2.1 Install the software](#1921-install-the-software)
+      - [1.9.2.2](#1922)
+      - [1.9.2.3 Configure the dnsmask with:](#1923-configure-the-dnsmask-with-)
+      - [1.9.2.4 Configure hostapd](#1924-configure-hostapd)
+    + [1.9.3 Shortcut on Desktop](#193-shortcut-on-desktop)
 
-# Pulse protocol
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
-## 1 - Install new system 
-### 1.1 Touchscreen display
+# 1 - Install new system 
+## 1.1 Touchscreen display
 Connect the RaspberryPi to the official touchscreen.
 
 ![1](https://github.com/apajon/GUIPythonEncodeur/blob/f738b070a56b26b4eb2fb8a3b9175f67f15b2ff4/_IMAGES%20DOCUMENTATION/1.JPG)
 
 _Figure 1. : RaspberryPi 4 (upside) connected to the touchscreen (downside)_
 
-### 1.2 Choose the OS
+## 1.2 Choose the OS
 Download image at [https://www.raspberrypi.org/software/operating-systems/](https://www.raspberrypi.org/software/operating-systems/).
 
 Choose “Raspberry Pi OS with desktop”.
 
 It must be an image file with .zip extension.
 
-### 1.3 Install the OS
+## 1.3 Install the OS
 
 Insert the SD memory card in the SD card reader USB dongle.
 
@@ -50,7 +76,7 @@ _Figure 7. : BalenaEtcher: Os installation finished_
 
 Get back the SD card from the USB dongle and plug into the RaspberryPi
 
-### 1.4 RaspberryPi: First start
+## 1.4 RaspberryPi: First start
 
 Put the system in the screen box.
 
@@ -84,7 +110,7 @@ _Figure 9. : Wi-Fi network verification_
 
 You can also turn off the Bluetooth to save resources from the raspberry.
 
-### 1.5 Encoder software (TODO)
+## 1.5 Encoder software (TODO)
 
 Download the
 
@@ -92,13 +118,13 @@ You need to install the Phidget22 drivers to be able to use the encoder.
 
 Two ways to install, the easy one and less easy (respectively with and without automatic script).
 
-#### 1.5.1 With script
+### 1.5.1 With script
 
 Use the script named installEncoder.sh
 
 Reboot the system to activate the modification and return the screen.
 
-#### 1.5.2 With command line
+### 1.5.2 With command line
 
 Open a new terminal with Ctrl+shift+T or click on the menu bar button
 
@@ -146,7 +172,7 @@ Install Phidget22 for python3:
 
 You can reboot the system to applied changes.
 
-#### 1.5.3 Config files
+### 1.5.3 Config files
 
 If you have installed mosquitto be sure to have the following parameters in the file `config.cfg`.
 
@@ -156,17 +182,17 @@ _Figure 11. : Parameters in config.cfg_
 
 If mosquito is not installed, you can let empty those parameters.
 
-### 1.6 Set touchscreen orientation
+## 1.6 Set touchscreen orientation
 
 If the touchscreen is upside-down with respect to the box case orientation, there are two ways to rotate the screen, the easy one and less easy (respectively with and without automatic script).
 
-#### 1.6.1 With script
+### 1.6.1 With script
 
 Use the script named `install_OS/install_rotate_lcd.sh`
 
 Reboot the system to activate the modification and return the screen.
 
-#### 1.6.2 With command line
+### 1.6.2 With command line
 
 Open a new terminal with `Ctrl+shift+T` or click on the menu bar button
 
@@ -192,11 +218,11 @@ Then press `Ctrl+s` (to save) and then `Ctrl+x` (to quit)
 
 To reboot write `sudo reboot` press `ENTER`.
 
-### 1.7 Install VNC (optional but recommended)
+## 1.7 Install VNC (optional but recommended)
 
 VNC is useful to remote control the Desktop of the RaspberryPi.
 
-##### 1.7.1 On the Raspberry
+### 1.7.1 On the Raspberry
 
 Open the Software installer of the RaspberryPi.
 
@@ -222,7 +248,7 @@ _Figure 17. VNC button in the Menu bar_
 
 _Figure 18. : Window of VNC viewer and IP address_
 
-#### 1.7.2 On your computer
+### 1.7.2 On your computer
 
 -
     Download VCN viewer: [https://www.realvnc.com/fr/connect/download/viewer/](https://www.realvnc.com/fr/connect/download/viewer/).
@@ -237,19 +263,19 @@ _Figure 18. : Window of VNC viewer and IP address_
 -
     Open the connection, the first time it may ask to add the SSH, agree, and the use _Username : “`pi`”_ and _Password : “`amylior1234`”_
 
-### 1.8 Install Mosquitto (optional but recommended)
+## 1.8 Install Mosquitto (optional but recommended)
 
 Mosquitto is useful to facilitate the recording of Encoder data with a high sampling frequency.
 
 Two way to install, the easy one and less easy (respectively with and without automatic script).
 
-#### With script
+### 1.8.1 With script
 
 Use the script named `install_OS/installMosquitto.sh`
 
 Reboot the system is not required.
 
-#### With command line
+### 1.8.2 With command line
 
 Open a new terminal with `Ctrl+shift+T` or click on the menu bar button
 
@@ -281,19 +307,19 @@ _Figure 22. : Terminal with verification command of mosquitto_
 
 **Note**: sometimes the command Mosquitto -v prompts a warning message saying “Error: Address already in use“. That warning message means that your Mosquitto Broker is already running, so don’t worry about that.
 
-### 1.9 Install access point (optional but recommended)
+## 1.9 Install access point (optional but recommended)
 
 The Access point is useful to connect via Wi-Fi to the RaspberryPi when no network is available.
 
 Two ways to install, the easy one and less easy (respectively with and without automatic script).
 
-#### 1.9.1 With script
+### 1.9.1 With script
 
 Use the script named `install_OS/install_accessPoint.sh`
 
 Reboot the system to activate the modification.
 
-#### 1.9.2 With command line
+### 1.9.2 With command line
 
 Open a new terminal with `Ctrl+shift+T` or click on the menu bar button.
 
@@ -303,7 +329,7 @@ _Figure 23. : Button to open a new terminal_
 
 This method is based on [w1]
 
-##### 1.9.2.1 Install the software
+#### 1.9.2.1 Install the software
 
 Begin with the command : `sudo apt install -y hostapd`
 
@@ -333,7 +359,7 @@ Then install iptables with : `sudo DEBIAN_FRONTEND=noninteractive apt install -y
 
 _Figure 27. : Terminal with command to install iptables_
 
-##### 1.9.2.2
+#### 1.9.2.2
 
 `sudo cp /etc/dhcpcd.conf /etc/dhcpcd.conf.wifi`
 
@@ -357,7 +383,7 @@ You now have two files: `/etc/dhcpcd.conf.wifi` and `/etc/dhcpcd.conf.AC`. They 
 
 **Note**: when the Access Point is active, the Raspberry have no longer access to the internet or wifi network.
 
-##### 1.9.2.3 Configure the dnsmask with:
+#### 1.9.2.3 Configure the dnsmask with:
 
 `sudo mv /etc/dnsmasq.conf /etc/dnsmasq.conf.orig`
 
@@ -380,7 +406,7 @@ _Figure 29. : Terminal with edited file dnsmask.conf_
 
 `sudo rfkill unblock wlan`
 
-##### 1.9.2.4 Configure hostapd
+#### 1.9.2.4 Configure hostapd
 
 `sudo nano /etc/hostapd/hostapd.conf`
 
@@ -412,7 +438,7 @@ _Figure 30. : Terminal with edited file hostapd.conf_
 
 You can now connect via access point to the raspberryPi like on any Wi-Fi network. (WARNING, the internet connection is not shared via the access point).
 
-#### 1.9.3 Shortcut on Desktop
+### 1.9.3 Shortcut on Desktop
 
 When everything is OK, you can copy on the Desktop the files:
 
