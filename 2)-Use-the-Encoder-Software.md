@@ -236,8 +236,6 @@ _Figure 49. : Example of data log plotting_
 
 **Note**: The plot search for the last of consecutive data log files. Which means that if you have (for example) files from 00 to 05 but the 04 is missing, the 03 will be plotted.
 
-**Note**: You need to close the plot window before accessing the main GUI.
-
 ## 2.9 Language
 
 You can choose the language you want the text in the software to be displayed. To do that, select in the menu bar _Display_, then _Language_, and you can choose between English (ENG) and French (FR).
