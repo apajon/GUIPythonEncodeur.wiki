@@ -31,7 +31,6 @@
     + [2.1 Start the recording software](#21-start-the-recording-software)
     + [2.2 Connection to the encoder](#22-connection-to-the-encoder)
     + [2.3 Displayed measures](#23-displayed-measures)
-  * [The displayed measures, all in the tab _Connexion_, in order from top to bottom are:](#the-displayed-measures--all-in-the-tab--connexion---in-order-from-top-to-bottom-are-)
     + [2.4 Record data](#24-record-data)
     + [2.5 Reset distance](#25-reset-distance)
     + [2.6 Data interval](#26-data-interval)
