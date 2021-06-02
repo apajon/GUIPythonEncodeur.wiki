@@ -190,14 +190,14 @@ _Figure 48. : Interface graphique du logiciel de l'encodeur pour afficher le gra
 
 Un graphique va apparaître dans l'espace dédié, et s'afficher par rapport au dernier fichier journal de données enregistrées avec:
 
+– 
+    Le nom du fichier journal utilisé pour le graphique va être le titre du graphique.
 –
-     Le nom du fichier journal utilisé pour le graphique va être le titre du graphique.
+    L'axe des abcisses représente le temps des données enregistrées en secondes. 
 –
-     L'axe des abcisses représente le temps des données enregistrées en secondes. 
+    La vitesse enregistrée (bleu) en m/s est affichée avec son échelle sur le côté gauche.
 –
-     La vitesse enregistrée (bleu) en m/s est affichée avec son échelle sur le côté gauche.
-–
-     La position enregistrée (rouge) en m est affichée avec son échelle sur le côté droit.
+    La position enregistrée (rouge) en m est affichée avec son échelle sur le côté droit.
 
 ![49](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/49.JPG)
 
@@ -209,31 +209,31 @@ _Figure 49. : Exemple de l'affichage d'un fichier journal sous forme de graphiqu
 
 ## 2.9 Language
 
-You can choose the language you want the text in the software to be displayed. To do that, select in the menu bar _Display_, then _Language_, and you can choose between English (ENG) and French (FR).
+ Vous pouvez choisir la langue à laquelle vous voulez que le texte dans le logiciel soit affiché. Pour y parvenir, choisir dans la barre de menu _Affichage_, plus _Language_, et vous pouvez choisir entre l'anglais (ENG) et le français (FR).
 
 ![50](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/50.jpg)
 
-_Figure 50. : How to change the language_
+_Figure 50. : Comment choisir la langue_
 
-Note: When you chose the application, the language setting is saved when you re-open it.
+**Note:** Quand vous fermez l'application, le paramètre de langue est sauvagardé pour quand vous le ré-ouvrez. 
 
-## 2.10 Color settings
+## 2.10 Paramètres de couleurs
 
-We have designed this application to be customizable. The user can personalize it to be like he wants.
+Nous avons conçu cette application pour être très personnalisable. L'utilisateur peut modifier des paramètres de couleur comme il veut. 
 
-### 2.10.1 Clear mode
+### 2.10.1 Le mode clair
 
-The clear mode is mostly made of white and light tones, and the text is black. To choose it, select in the menu bar _Display_, then _Color_, then _Clear mode_ (`CTRL `+ `C`).
+Le mode clair est principalement fait de blanc et de légers tons de gris, et le texte est noir. Pour le choisir, sélectionner dans la barre de menu _Affichage_, puis _Couleurs_, puis _Mode clair_ (`CTRL `+ `C`).
 
 ![51](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/51.jpg)
 
-_Figure 51. : How to change the colors to the clear mode_
+_Figure 51. : Comment changer les couleurs pour le mode clair_
 
 ![52](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/52.jpg)
 
-_Figure 52. : The clear mode_
+_Figure 52. : Le mode clair_
 
-### 2.10.2 Dark mode
+### 2.10.2 Le mode sombre
 
 The clear mode is mostly made of darkened grey tones, and the text is black. To choose it, select in the menu bar _Display_, then _Color_, then _Dark mode_ (`CTRL `+ `S`).
 
