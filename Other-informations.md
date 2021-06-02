@@ -34,9 +34,9 @@ If you follow the installation instructions you will have:
 
 # Table of useful external software
 
-VNC viewer: to remotely access and control the RaspberryPie desktop: https://www.realvnc.com/fr/connect/download/viewer/
+**VNC viewer:** to remotely access and control the RaspberryPie desktop: https://www.realvnc.com/fr/connect/download/viewer/
 
-CyberDuck: to easily transfer via SFTP protocol files between the RaspberryPie and a remote computer (to save backup of the data log files for example): https://cyberduck.io
+**CyberDuck:** to easily transfer via SFTP protocol files between the RaspberryPie and a remote computer (to save backup of the data log files for example): https://cyberduck.io
 
 # Netography:
 
