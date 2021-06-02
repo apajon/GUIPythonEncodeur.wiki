@@ -362,3 +362,5 @@ _Figure 68. : How to access to the Git repo_
 If the user wants to access this wiki directly from the software, he can select in the menu bar _Help_, then _Wiki_. It will open a web tab directly to the root of this Wiki.
 
 ![69](https://github.com/apajon/GUIPythonEncodeur/blob/2c2de622c0be1493206547f4f04b08287ca42d12/_IMAGES%20DOCUMENTATION/69.jpg)
+
+Figure 69. : How to access to the Wiki
