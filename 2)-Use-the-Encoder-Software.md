@@ -363,4 +363,4 @@ If the user wants to access this wiki directly from the software, he can select 
 
 ![69](https://github.com/apajon/GUIPythonEncodeur/blob/2c2de622c0be1493206547f4f04b08287ca42d12/_IMAGES%20DOCUMENTATION/69.jpg)
 
-Figure 69. : How to access to the Wiki
+_Figure 69. : How to access to the Wiki_
