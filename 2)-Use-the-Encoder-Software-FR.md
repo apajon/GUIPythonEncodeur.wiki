@@ -94,67 +94,67 @@ Décocher sur la casse enregistrement va arrêter l'enregistrement des mesures d
 
 _Figure 41. : Interface graphique avec la boite de message qui indique que la session d'enregistrement s'est terminée_
 
-## 2.5 Reset distance
+## 2.5 Réinitialiser la distance
 
-The Reset distance button, in the tab _Connexion_, reset the displayed Distance to 0.
+Le bouton _Réinitialiser distance_, dans l'onglet _Connexion_, remet à 0 la distance affichée.
 
-**Note**: the displayed Distance is only visual and not recorded in the data log file.
+**Note**: la distance affichée est seulement visuelle et n'est pas enregistrée dans le fichier journal d'enregistrement.
 
 ![42](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/42.jpg)
 
-_Figure 42. : Main GUI of the Encoder software to reset Distance measures_
+_Figure 42. : Le bouton Réinitialiser distance sur l'interface graphique du logiciel de l'interface graphique l'encodeur_
 
-## 2.6 Data interval
+## 2.6 Intervalle de données
 
-In the Data interval section, in the tab _Options_ you can select the minimal sampling period of counted impulse in milliseconds.
+Dans la section Intervalle de données, dans l'onglet _Options_, la période d'échantillonnage des impulsions minimale peut être sélectionnée. Elle est en millisecondes.
 
 ![43](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/43.jpg)
 
-_Figure 43. : Main GUI of the Encoder software with Data Interval section_
+_Figure 43. : Interface graphique du logiciel de l'encodeur avec la section Intervalle de données_
 
-**Note**: This value does not influence the data display framerate.
+**Note**: Cette valeur n'influence pas de taux de rafraîchissement des données affichées.
 
-**Note**: The last saved value is used even if it is not the value written at the start of the system.
+**Note**: La dernière valeur sauvegardée est utilisée même si ce n'est pas la valeur écrite au démarrage du système.
 
-**Note**: The min-max possible values are blocked. Check in `config.cfg` file in section `[encoder]` the value of `minivaluedataint `and `maxvaluedataint`. They must follow the encoder specifications.
+**Note**: Les valeurs possible minimales et maximales sont bloquées. Voir dans le fichier `config.cfg` dans la section `[encoder]`, les valeurs de `minivaluedataint `et `maxvaluedataint`. Elles doivent suivre les spécifications de l'encodeur.
 
 ![44](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/44.JPG)
 
-_Figure 44. : Settings in config.cfg file of the min-max Data interval_
+_Figure 44. : Paramètres dans le fichier config.cfg de l'intervalle de données minimal et maximal_
 
-## 2.7 Data log
+## 2.7 Journal d'enregistrement de données
 
-### 2.7.1 Format file
+### 2.7.1 Format du fichier
 
-The data logs are recorded in a text file (.txt) in CSV format.
+Les données enregistrées sont sauvegardées dans in fichier texte (.txt) en format CSV.
 
-The first line is the header column of the CSV format and the column delimiter is “, “.
+La première ligne est la colonne d'entête du format CSV et le délimiteur de colonne “, “.
 
-**Note**: don’t forget the space after the comma in the column delimiter.
+**Note**: ne pas oublier l'espace après la virgule dans le délimiteur de colonne.
 
 ![45](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/45.JPG)
 
-_Figure 45. : Example of data log file_
+_Figure 45. : Example d'un fichier journal d'enregistrement de données_
 
-The recorded data are:
+Les données enregistrées sont:
 
-– TimeRecording: in second, the duration from the software opening.
+-
+    Le temps d'enregistrement: en secondes, affiche la durée depuis que le logiciel est ouvert.
+-    
+    La variation de position: Le nombre d'impulsions détectées par l'encodeur durant le dernier intervalle de temps avec une durée représentée par la variation de temps. 
+-    
+    La variation de temps: en millisecondes, l'intervalle de temps depuis la dernière impulsion de temps a été comptée, relativement au changmeent de position.
+– Index déclenché: Je ne sais pas ce que c'est car je ne l'ai pas utilisé. Regarder la documentation de Phidget22 pour plus d'informations.
 
-– PositionChange: the number of impulses detected by the encoder during the last time interval with a duration represented by TimeChange.
+### 2.7.2 Nom du fichier
 
-– TimeChange: in milliseconds, the time interval since the last time impulse where counted, related to PositionChange.
-
-– IndexTriggered: I don’t know what it is exactly since I have used it. Check Phidget22 documentation for more information.
-
-### 2.7.2 Filename
-
-You can choose the filename with _File_, in the tab _Options_.
+VOus pouvez choisir le nom du fichier avec _Fichier_, dans l'onglet _Options_.
 
 ![46](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/46.jpg)
 
-_Figure 46. : Main GUI of the Encoder software to choose filename_
+_Figure 46. : Interface graphique du logiciel de l'encodeur pour choisir le nom du fichier_
 
-**Note**: The filename is automatically incremented starting with 00 when starting the data recording. The file created with filename “XXXX_” are like: XXXX_00.txt, XXXX_01.txt, XXX_02.txt, …
+**Note**: Le nom du fichier est automatiquement incrémenté en commençant avec 00 quand l'enregistrement des données commence. L “XXXX_” are like: XXXX_00.txt, XXXX_01.txt, XXX_02.txt, …
 
 **Note**: The last saved filename is used even if it is not the filename written at the start of the system.
 
