@@ -14,6 +14,6 @@ You can either choose a French or an English version of the pages you want to re
 
 ## Authors of this Wiki
 
-Raymond-Pierre Bouchard
-
 Adrien Pajon
+
+Raymond-Pierre Bouchard
