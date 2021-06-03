@@ -7,12 +7,12 @@
 
 **[🏡 Home](https://github.com/apajon/GUIPythonEncodeur/wiki/Home)**
 
-  * [1.1 Touchscreen display](https://github.com/apajon/GUIPythonEncodeur/wiki/11-touchscreen-display)
-  * [1.2 Choose the OS](#12-choose-the-os)
-  * [1.3 Install the OS](#13-install-the-os)
-  * [1.4 RaspberryPi: First start](#14-raspberrypi--first-start)
-  * [1.5 Encoder software (TODO)](#15-encoder-software--todo-)
-  * [1.6 Set touchscreen orientation](#16-set-touchscreen-orientation)
-  * [1.7 Install VNC (optional but recommended)](#17-install-vnc--optional-but-recommended-)
-  * [1.8 Install Mosquitto (optional but recommended)](#18-install-mosquitto--optional-but-recommended-)
-  * [1.9 Install access point (optional but recommended)](#19-install-access-point--optional-but-recommended-)
+  * [1.1 Touchscreen display](https://github.com/apajon/GUIPythonEncodeur/wiki/Touchscreen-display)
+  * [1.2 Choose the OS](https://github.com/apajon/GUIPythonEncodeur/wiki/Choose-the-OS)
+  * [1.3 Install the OS](https://github.com/apajon/GUIPythonEncodeur/wiki/Install-the-OS)
+  * [1.4 RaspberryPi: First start](https://github.com/apajon/GUIPythonEncodeur/wiki/RaspberryPi:-First-start)
+  * [1.5 Encoder software (TODO)](https://github.com/apajon/GUIPythonEncodeur/wiki/Encoder-software-(TODO))
+  * [1.6 Set touchscreen orientation](https://github.com/apajon/GUIPythonEncodeur/wiki/Set-touchscreen-orientation)
+  * [1.7 Install VNC (optional but recommended)](https://github.com/apajon/GUIPythonEncodeur/wiki/Install-VNC-(optional-but-recommended))
+  * [1.8 Install Mosquitto (optional but recommended)](https://github.com/apajon/GUIPythonEncodeur/wiki/Install-Mosquitto-(optional-but-recommended))
+  * [1.9 Install access point (optional but recommended)](https://github.com/apajon/GUIPythonEncodeur/wiki/Install-access-point-(optional-but-recommended))
