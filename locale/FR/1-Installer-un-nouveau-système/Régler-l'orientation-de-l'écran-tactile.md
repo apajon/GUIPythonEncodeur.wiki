@@ -1,35 +1,35 @@
-## 1.6 Set touchscreen orientation
+## 1.6 Régler l'orientation de l'écran tactile
 
-If the touchscreen is upside-down with respect to the box case orientation, there are two ways to rotate the screen, the easy one and less easy (respectively with and without automatic script).
+Si l'écran taction est de haut en bas en conformité avec l'orientation avec le boitier, il y a deux façons de faire tourner l'écran, la facile et la moins facile (respectivement avec et sans un script automatique). 
 
-### 1.6.1 With script
+### 1.6.1 Avec un script
 
-Use the script named `install_OS/install_rotate_lcd.sh`
+utiliser le script nommé `install_OS/install_rotate_lcd.sh`
 
-Reboot the system to activate the modification and return the screen.
+Redémarrer le système pour activer la modification et retourner l'écran. 
 
-### 1.6.2 With command line
+### 1.6.2 Avec le terminal de commandes
 
-Open a new terminal with `Ctrl+shift+T` or click on the menu bar button
+Ouvrir un nouveau terminal avec `Ctrl+shift+T` ou cliquer sur le bouton de la barre de menu.
 
 ![12](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/12.JPG)
 
-_Figure 12. : Button to open a new terminal_
+_Figure 12. : Bouton pour ouvrir un nouveau terminal_
 
-A terminal must open.
+Un terminal s'ouvre.
 
 ![13](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/13.JPG)
 
-_Figure 13. : new terminal_
+_Figure 13. : Nouveau terminal_
 
-Write the following command: `sudo nano /boot/config.txt` then press `ENTER`.
+Écrire la commande suivante: `sudo nano /boot/config.txt` et appuyer sur `ENTER`.
 
-Scroll down to the end of the file and add: `lcd_rotate=2`.
+Descendre en bas du fichier et ajouter: `lcd_rotate=2`.
 
 ![14](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/14.JPG)
 
-_Figure 14. : modification of /boot/config.txt_
+_Figure 14. : modification de /boot/config.txt_
 
-Then press `Ctrl+s` (to save) and then `Ctrl+x` (to quit)
+Puis appuyer `Ctrl+s` (pour sauvegarder) et puis `Ctrl+x` (pour quitter)
 
-To reboot write `sudo reboot` press `ENTER`.
+Pour redémarrer, écrire `sudo reboot` puis appuyer sur `ENTER`.
