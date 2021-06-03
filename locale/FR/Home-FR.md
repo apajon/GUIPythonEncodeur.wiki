@@ -16,8 +16,8 @@ Vous pouvez choisir la langue que vous souhaitez lire en français ou en anglais
 * **[Utilisation du logiciel avec l'encodeur](https://github.com/apajon/GUIPythonEncodeur/wiki/2-Utilisation-du-logiciel-de-l'encodeur)**
 
 ## Autres
-* **[Annexes Scripts](https://github.com/apajon/GUIPythonEncodeur/wiki/Annexes-Scripts-FR)**
-* **[Autres informations](https://github.com/apajon/GUIPythonEncodeur/wiki/Other-informations-FR)**
+* **[Annexes Scripts](https://github.com/apajon/GUIPythonEncodeur/wiki/Scripts-Annexes)**
+* **[Autres informations](https://github.com/apajon/GUIPythonEncodeur/wiki/Autres-Informations)**
 
 ## Dévelopeurs
 
