@@ -1,17 +1,17 @@
-## 2.6 Data interval
+## 2.6 Intervalle de données
 
-In the Data interval section, in the tab _Options_ you can select the minimal sampling period of counted impulse in milliseconds.
+Dans la section Intervalle de données, dans l'onglet _Options_, la période d'échantillonnage des impulsions minimale peut être sélectionnée. Elle est en millisecondes.
 
 ![43](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/43.jpg)
 
-_Figure 43. : Main GUI of the Encoder software with Data Interval section_
+_Figure 43. : Interface graphique du logiciel de l'encodeur avec la section Intervalle de données_
 
-**Note**: This value does not influence the data display framerate.
+**Note**: Cette valeur n'influence pas de taux de rafraîchissement des données affichées.
 
-**Note**: The last saved value is used even if it is not the value written at the start of the system.
+**Note**: La dernière valeur sauvegardée est utilisée même si ce n'est pas la valeur écrite au démarrage du système.
 
-**Note**: The min-max possible values are blocked. Check in `config.cfg` file in section `[encoder]` the value of `minivaluedataint `and `maxvaluedataint`. They must follow the encoder specifications.
+**Note**: Les valeurs possible minimales et maximales sont bloquées. Voir dans le fichier `config.cfg` dans la section `[encoder]`, les valeurs de `minivaluedataint `et `maxvaluedataint`. Elles doivent suivre les spécifications de l'encodeur.
 
 ![44](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/44.JPG)
 
-_Figure 44. : Settings in config.cfg file of the min-max Data interval_
+_Figure 44. : Paramètres dans le fichier config.cfg de l'intervalle de données minimal et maximal_
