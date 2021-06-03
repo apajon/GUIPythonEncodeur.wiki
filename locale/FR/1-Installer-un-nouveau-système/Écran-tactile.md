@@ -1,4 +1,3 @@
-# 1 - Installation d'un nouveau système
 ## 1.1 Écran tactile
 Connectez le RaspberryPi à l'écran tactile certifié.
 
