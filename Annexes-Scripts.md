@@ -1,10 +1,10 @@
 - [Annexes/Scipts](#annexes-scipts)
   * [Script installEncoder.sh](#script-installencodersh)
-  * [script installMosquitto.sh](#script-installmosquittosh)
-  * [script install_rotate_lcd.sh](#script-install-rotate-lcdsh)
-  * [script install_accessPoint.sh](#script-install-accesspointsh)
-  * [script activate_accessPoint.sh](#script-activate-accesspointsh)
-  * [script desactivate_accessPoint.sh](#script-desactivate-accesspointsh)
+  * [Script installMosquitto.sh](#script-installmosquittosh)
+  * [Script install_rotate_lcd.sh](#script-install-rotate-lcdsh)
+  * [Script install_accessPoint.sh](#script-install-accesspointsh)
+  * [Script activate_accessPoint.sh](#script-activate-accesspointsh)
+  * [Script desactivate_accessPoint.sh](#script-desactivate-accesspointsh)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
