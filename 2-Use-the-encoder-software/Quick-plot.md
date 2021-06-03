@@ -1,33 +1,26 @@
-## 1.3 Install the OS
+## 2.8 Quick plot
 
-Insert the SD memory card in the SD card reader USB dongle.
+Clicking on the button _Graph_, in the tab _Graph_ will display the plot from the last data log file.
 
-![2](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/2.JPG)
+![48](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/48.jpg)
 
-_Figure 2. : USB SD card reader_
+_Figure 48. : Main GUI of the Encoder software to choose filename_
 
-Plug the USB dongle in your computer.
+A graph will appear in the space dedicated to it, and plot based on the last data log file with:
 
-Use balenaEtcher, download at https://www.balena.io/etcher/
+– 
+    The name of the data log file used for the plot is readable in the title of the graph.
+– 
+    The absciss represents the timeline of the recorded data in s.
+– 
+    The recorded velocity (blue) in m/s is plotted with its scale on the left side.
+– 
+    The recorded position (red) in m is plotted with its scale on the right side.
 
-![3](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/3.JPG)
+![49](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/49.JPG)
 
-_Figure 3. : BalenaEtcher: choose the OS source file_
+_Figure 49. : Example of data log plotting_
 
-![4](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/4.JPG)
+**Note**: The data log file used to plot the data is based on the last saved folder path + filename.
 
-_Figure 4. : BalenaEtcher: choose the USB SD card reader with the SD card_
-
-![5](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/5.JPG)
-
-_Figure 5. : BalenaEtcher: start the Os installation_
-
-![6](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/6.JPG)
-
-_Figure 6. : BalenaEtcher: wait for the OS installation_
-
-![7](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/7.JPG)
-
-_Figure 7. : BalenaEtcher: Os installation finished_
-
-Get back the SD card from the USB dongle and plug into the RaspberryPi
+**Note**: The plot search for the last of consecutive data log files. Which means that if you have (for example) files from 00 to 05 but the 04 is missing, the 03 will be plotted.
