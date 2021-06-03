@@ -1,4 +1,4 @@
-## Choose the OS
+## 1.2 Choose the OS
 
 Download image at [https://www.raspberrypi.org/software/operating-systems/](https://www.raspberrypi.org/software/operating-systems/).
 
