@@ -5,11 +5,8 @@
  https://opensource.org/licenses/MIT
 -->
 
-| [![en-US](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)](https://github.com/apajon/GUIPythonEncodeur/wiki/Home) |
-| --- |
-
-| [![fr-FR](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/fr.png)](https://github.com/apajon/GUIPythonEncodeur/wiki/Home-FR) |
-| --- |
+| [![en-US](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)](https://github.com/apajon/GUIPythonEncodeur/wiki/Home) | [![fr-FR](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/fr.png)](https://github.com/apajon/GUIPythonEncodeur/wiki/Home-FR) |
+| --- | --- |
 
 ***
 
