@@ -1,24 +1,25 @@
-## 1.8 Install Mosquitto (optional but recommended)
 
-Mosquitto is useful to facilitate the recording of Encoder data with a high sampling frequency.
+## 1.8 Installer Mosquitto (optionnel mais recommandé)
 
-Two way to install, the easy one and less easy (respectively with and without automatic script).
+Mosquitto est utile pour facilier l'enregistrement des données de l'encodeur avec une fréquence d'échantillonage élevée.
 
-### 1.8.1 With script
+Il y a deux alternatives pour l'installer, celle facile et celle moins facile (respectivement avec et sans un script automatique).
 
-Use the script named `install_OS/installMosquitto.sh`
+### 1.8.1 Avec un script
 
-Reboot the system is not required.
+Utiliser le script nommé `install_OS/installMosquitto.sh`
 
-### 1.8.2 With command line
+Redémarrer le système n'est pas nécessaire.
 
-Open a new terminal with `Ctrl+shift+T` or click on the menu bar button
+### 1.8.2 Avec le terminal de commandes
+
+Ouvrir un nouveau terminal avec`Ctrl+shift+T` ou cliquer sur le bouton de la barre de menu
 
 ![19](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/19.JPG)
 
-_Figure 19. : Button to open a new terminal_
+_Figure 19. : Bouton pour ouvrir un nouveau terminal_
 
-Use the command:
+Utiliser la commande:
 
 `sudo apt update`
 
@@ -26,18 +27,18 @@ Use the command:
 
 ![20](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/20.JPG)
 
-_Figure 20. : Terminal with install command_
+_Figure 20. : Un terminal avec la commande d'installation_
 
-Activate the service with: `sudo systemctl enable mosquitto.service`
+Activer le service avec: `sudo systemctl enable mosquitto.service`
 
 ![21](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/21.JPG)
 
-_Figure 21. : Terminal with activation service command_
+_Figure 21. : Un terminal avec la commande pour activer le service_
 
-Verify that Mosquitto is well installed and running with: `mosquitto -v`
+Vérifier que Mosquitto est bien installé avec la commande: `mosquitto -v`
 
 ![22](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/22.JPG)
 
-_Figure 22. : Terminal with verification command of mosquitto_
+_Figure 22. : Un terminal avec la commande de vérification de Mosquitto_
 
-**Note**: sometimes the command Mosquitto -v prompts a warning message saying “Error: Address already in use“. That warning message means that your Mosquitto Broker is already running, so don’t worry about that.
+**Note**: parfois la commande `mosquitto -v` génère un message d'avertissement disant: “Error: Address already in use“. Ce messgae signifie que que Mosquitto est en train de fonctionner, donc ne pas s'inquiéter par rapport à ça.
