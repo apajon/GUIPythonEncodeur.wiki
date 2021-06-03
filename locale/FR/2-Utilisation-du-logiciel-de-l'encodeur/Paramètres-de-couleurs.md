@@ -1,59 +1,59 @@
-## 2.10 Color settings
+## 2.10 Paramètres de couleurs
 
-We have designed this application to be customizable. The user can personalize it to be like he wants.
+Nous avons conçu cette application pour être très personnalisable. L'utilisateur peut modifier des paramètres de couleur comme il veut. 
 
-### 2.10.1 Clear mode
+### 2.10.1 Le mode clair
 
-The clear mode is mostly made of white and light tones, and the text is black. To choose it, select in the menu bar _Display_, then _Color_, then _Clear mode_ (`CTRL `+ `C`).
+Le mode clair est principalement fait de blanc et de légers tons de gris, et le texte est noir. Pour le choisir, sélectionner dans la barre de menu _Affichage_, puis _Couleurs_, puis _Mode clair_ (`CTRL `+ `C`).
 
 ![51](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/51.jpg)
 
-_Figure 51. : How to change the colors to the clear mode_
+_Figure 51. : Comment changer les couleurs pour le mode clair_
 
 ![52](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/52.jpg)
 
-_Figure 52. : The clear mode_
+_Figure 52. : Le mode clair_
 
-### 2.10.2 Dark mode
+### 2.10.2 Le mode sombre
 
-The clear mode is mostly made of darkened grey tones, and the text is black. To choose it, select in the menu bar _Display_, then _Color_, then _Dark mode_ (`CTRL `+ `S`).
+Le mode sombre est principalement fait de tons de gris foncé, et le texte est blanc. Pour le choisir, sélectionner dans la barre de menu _Affichage_, puis _Couleurs_, puis _Mode sombre_ (`CTRL `+ `S`).
 
 ![53](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/53.jpg)
 
-_Figure 53. : How to change the colors to the dark mode_
+_Figure 53. : Comment changer les couleurs pour le mode sombre_
 
 ![54](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/54.jpg)
 
-_Figure 54. : The dark mode_
+_Figure 54. : Le mode sombre_
 
-### 2.10.3 Personnalisable background color
+### 2.10.3 Personnaliser la couleur d'arrière plan
 
-To choose the background color, select in the menu bar _Display_, then _Color_, then _Choose a background color_ (`CTRL `+ `P`). A new tab with a color dialog will appear, in which you can choose the color you want for the background.
+Pour choisir une couleur d'arrière-plan, sélectionner dans la barre de menu _Affichage_, puis _Couleur_, puis _Palette de couleur arrière-plan_ (`CTRL `+ `P`). Un nouvel onglet avec une palette de couleur va apparaître, dans lequel vous pouvez choisir la couleur que vous voulez pour l'arrière-plan.
 
 ![55](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/55.jpg)
 
-_Figure 55. : How to choose custom a background color_
+_Figure 55. : Comment personnaliser la couleur d'arrière-plan_
 
 ![56](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/56.jpg)
 
-_Figure 56. : The Color dialog_
+_Figure 56. : La palette de couleurs_
 
 ![57](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/57.jpg)
 
-_Figure 57. : An example of custom background color_
+_Figure 57. : Un example d'une couleur d'arrière-plan personnalisée_
 
-### 2.10.4 Personnalisable text color
+### 2.10.4 Personnaliser la couleur du texte
 
-To choose the text color, select in the menu bar _Display_, then _Color_, then _Choose a text Color_ (`CTRL `+ `Q`). A new tab with a color dialog will appear, in which you can choose the color you want for the text.
+Pour choisir la couleur du texte, choisir dans la barre de menu _Affichage_, puis _Couleur_, puis _Palette de couleur texte_ (`CTRL `+ `Q`). Un nouvel onglet avec une palette de couleur va apparaître, dans lequel bous pouvez choisir la couleur que vous voulez pour le texte.
 
 ![58](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/58.jpg)
 
-_Figure 58. : How to choose custom a text color_
+_Figure 58. : Comment personnaliser la couleur du texte_
 
 ![59](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/59.jpg)
 
-_Figure 59. : The color dialog_
+_Figure 59. : La palette de couleurs_
 
 ![60](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/60.jpg)
 
-_Figure 60. : An example of a custom text color_
+_Figure 60. : Un exemple d'une couleur de texte personnalisée_
