@@ -1,4 +1,3 @@
-
 ## 1.8 Installer Mosquitto (optionnel mais recommandé)
 
 Mosquitto est utile pour facilier l'enregistrement des données de l'encodeur avec une fréquence d'échantillonage élevée.
