@@ -1,33 +1,18 @@
-## 1.4 RaspberryPi: First start
+## 2.3 Displayed measures
 
-Put the system in the screen box.
-
-Plug the keyboard and the mouse.
-
-Powered the energy raspberry (not the screen).
-
-![8](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/8.JPG)
-
-_Figure 8. : RaspberryPi power plug_
-
-Wait, the screen may display automatic code line during the first start (don’t be afraid).
-Wait for the first startup configuration windows to open and allow to configure the
-Raspberry :
+The displayed measures, all in the tab _Connexion_, in order from top to bottom are:
 
 -
-    Change startup settings like country.
+    Time recording: in second, display the duration from the software opening
+-    
+    Position Change: the number of impulses detected by the encoder during the last time interval with a duration represented by Time Change.
+-    
+    Time Change: in milliseconds, the time interval since the last time impulse where counted, related to Position Change
 -
-    If you use the Raspberry official keyboard, choose US keyboard; Otherwise, choose your own keyboard setting.
--
-    Change password to: amylior1234
--
-    Connect to local network you will be using with internet connection (Needed).
+    Distance: in decimeters, the total absolute recorded distance measured by the encoder, forward and backward. Distance is only visual and is not recorded.
 
-At the end of the configuration, you can verify that you are connected to the right Wi-Fi
-network.
+The frame rate (FPS) of display is 10 Hz, even if the measure sampling frequency is higher, because higher FPS is too quick to be observable by humans.
 
-![9](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/9.JPG)
+![37](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/37.jpg)
 
-_Figure 9. : Wi-Fi network verification_
-
-You can also turn off the Bluetooth to save resources from the RaspberryPi.
+_Figure 37. : Main GUI of the Encoder software with measures from the Encoder_
