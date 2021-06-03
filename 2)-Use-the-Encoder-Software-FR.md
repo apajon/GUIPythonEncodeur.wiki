@@ -1,3 +1,31 @@
+- [2 Utilisation du logiciel de l'encodeur](#2-utilisation-du-logiciel-de-l-encodeur)
+  * [2.1 Ouvrir le logiciel d'enregistrement](#21-ouvrir-le-logiciel-d-enregistrement)
+  * [2.2 Connexion à l'encodeur](#22-connexion---l-encodeur)
+  * [2.3 Mesures affichées](#23-mesures-affich-es)
+  * [2.4 Enregistrer les données](#24-enregistrer-les-donn-es)
+  * [2.5 Réinitialiser la distance](#25-r-initialiser-la-distance)
+  * [2.6 Intervalle de données](#26-intervalle-de-donn-es)
+  * [2.7 Journal d'enregistrement de données](#27-journal-d-enregistrement-de-donn-es)
+    + [2.7.1 Format du fichier](#271-format-du-fichier)
+    + [2.7.2 Nom du fichier](#272-nom-du-fichier)
+    + [2.7.3 Dossier](#273-dossier)
+  * [2.8 Graphique rapide](#28-graphique-rapide)
+  * [2.9 Language](#29-language)
+  * [2.10 Paramètres de couleurs](#210-param-tres-de-couleurs)
+    + [2.10.1 Le mode clair](#2101-le-mode-clair)
+    + [2.10.2 Le mode sombre](#2102-le-mode-sombre)
+    + [2.10.3 Personnaliser la couleur d'arrière plan](#2103-personnaliser-la-couleur-d-arri-re-plan)
+    + [2.10.4 Personnaliser la couleur du texte](#2104-personnaliser-la-couleur-du-texte)
+  * [2.11 Paramètres de style](#211-param-tres-de-style)
+    + [2.11.1 Style](#2111-style)
+    + [2.11.2 Le style par défault](#2112-le-style-par-d-fault)
+  * [2.12 Menu aide](#212-menu-aide)
+    + [2.12.1 À propos](#2121---propos)
+    + [2.12.2 Aide sur Internet](#2122-aide-sur-internet)
+    + [2.12.3 Wiki](#2123-wiki)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 # 2 Utilisation du logiciel de l'encodeur
 
 ## 2.1 Ouvrir le logiciel d'enregistrement
