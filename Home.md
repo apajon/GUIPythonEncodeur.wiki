@@ -12,6 +12,8 @@ You can either choose a French or an English version of the pages you want to re
 * **[Annexes Scripts](https://github.com/apajon/GUIPythonEncodeur/wiki/Annexes-Scripts)**
 * **[Other informations](https://github.com/apajon/GUIPythonEncodeur/wiki/Other-informations)**
 
-## Developers
+## Authors of this Wiki
 
-IN PROGRESS
+Raymond-Pierre Bouchard
+
+Adrien Pajon
