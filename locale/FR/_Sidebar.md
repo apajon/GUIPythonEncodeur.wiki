@@ -17,7 +17,7 @@
 ## 👨‍🎓️ Principal
 
 * **[Installation nouveau système](https://github.com/apajon/GUIPythonEncodeur/wiki/1---Installation-d'un-nouveau-syst%C3%A8me)**
-* **[Utilisation du logiciel avec l'encodeur](https://github.com/apajon/GUIPythonEncodeur/wiki/2-Use-the-Encoder-Software-FR)**
+* **[Utilisation du logiciel avec l'encodeur](https://github.com/apajon/GUIPythonEncodeur/wiki/Utilisation-du-logiciel-de-l'encodeur)**
 
 ## 🧙 Autres
 * **[Annexes Scripts](https://github.com/apajon/GUIPythonEncodeur/wiki/Annexes-Scripts-FR)**
