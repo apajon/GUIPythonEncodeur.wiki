@@ -5,7 +5,7 @@
  https://opensource.org/licenses/MIT
 -->
 
-**[🏡 Home](https://github.com/apajon/GUIPythonEncodeur/wiki/Home)**
+**[Home](https://github.com/apajon/GUIPythonEncodeur/wiki/Home)**
 
   * [1.1 Touchscreen display](https://github.com/apajon/GUIPythonEncodeur/wiki/Touchscreen-display)
   * [1.2 Choose the OS](https://github.com/apajon/GUIPythonEncodeur/wiki/Choose-the-OS)
