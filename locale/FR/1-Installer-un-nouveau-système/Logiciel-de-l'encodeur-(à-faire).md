@@ -1,35 +1,34 @@
-## 1.5 Encoder software (TODO)
+## 1.5 Logiciel de l'encodeur (à faire)
 
-Download the
+Télécharger le 
 
-You need to install the Phidget22 drivers to be able to use the encoder.
+Vous devez installer les pilotes Phidget22 pour être en mesure à utiliser l'encodeur.
 
-Two ways to install, the easy one and less easy (respectively with and without automatic script).
+Deux alternatives pour les installer, une facile et l'autre moins facile (respectivement avec et sans un script automatique).
 
-### 1.5.1 With script
+### 1.5.1 Avec un script
 
-Use the script named installEncoder.sh
+Utiliser le script nommé installEncoder.sh
 
-Reboot the system to activate the modification and return the screen.
+Redémarrer le système pour activer la modification et retourner à l'écran. 
 
-### 1.5.2 With command line
+### 1.5.2 Avec le terminal de commandes
 
-Open a new terminal with Ctrl+shift+T or click on the menu bar button
+Ouvrir un nouveau terminal avec Ctrl+shift+T ou cliquer sur le bouton de la barre de menu.
 
 ![10](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/10.JPG)
 
-_Figure 10. : Button to open a new terminal_
+_Figure 10. : Bouton pour ouvrir un nouveau terminal_
 
-A terminal must open
+Un terminal s'ouvre
 
-Install Phidget needed drivers and libraries
+Installer les pilotes et librairies Phidget nécessaires.
 
-Install USB drivers:
+Installer les pilotes USB:
 
 `sudo apt-get install libusb-1.0-0-dev -y`
 
-
-Install Phidget22 drivers:
+Installer les pilotes Phidget22:
 
 `wget https://www.phidgets.com/downloads/phidget22/libraries/linux/libphidget22.tar.gz`
 
@@ -54,18 +53,18 @@ Install Phidget22 drivers:
 `rm libphidget22.tar.gz`
 
 
-Install Phidget22 for python3:
+Installer les pilotes Phidget22 pour python3:
 
 `sudo pip3 install Phidget22`
 
-You can reboot the system to applied changes.
+Redémarrer le système pour conserver les modifications.
 
-### 1.5.3 Config files
+### 1.5.3 Fichiers Config
 
-If you have installed mosquitto be sure to have the following parameters in the file `config.cfg`.
+Si vous avez installé Mosquitto, s'assurer d'avoir les paramètres suivants dans le fichier `config.cfg`.
 
 ![11](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/11.JPG)
 
-_Figure 11. : Parameters in config.cfg_
+_Figure 11. : Paramètres dans config.cfg_
 
-If mosquito is not installed, you can let empty those parameters.
+Si Mosquitto n'est pas installé, vous pouvez laisser vides ces paramètres. 
