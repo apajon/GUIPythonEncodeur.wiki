@@ -235,101 +235,103 @@ _Figure 52. : Le mode clair_
 
 ### 2.10.2 Le mode sombre
 
-The clear mode is mostly made of darkened grey tones, and the text is black. To choose it, select in the menu bar _Display_, then _Color_, then _Dark mode_ (`CTRL `+ `S`).
+Le mode sombre est principalement fait de tons de gris foncé, et le texte est blanc. Pour le choisir, sélectionner dans la barre de menu _Affichage_, puis _Couleurs_, puis _Mode sombre_ (`CTRL `+ `S`).
 
 ![53](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/53.jpg)
 
-_Figure 53. : How to change the colors to the dark mode_
+_Figure 53. : Comment changer les couleurs pour le mode sombre_
 
 ![54](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/54.jpg)
 
-_Figure 54. : The dark mode_
+_Figure 54. : Le mode sombre_
 
-### 2.10.3 Personnalisable background color
+### 2.10.3 Personnaliser la couleur d'arrière plan
 
-To choose the background color, select in the menu bar _Display_, then _Color_, then _Choose a background color_ (`CTRL `+ `P`). A new tab with a color dialog will appear, in which you can choose the color you want for the background.
+Pour choisir une couleur d'arrière-plan, sélectionner dans la barre de menu _Affichage_, puis _Couleur_, puis _Palette de couleur arrière-plan_ (`CTRL `+ `P`). Un nouvel onglet avec une palette de couleur va apparaître, dans lequel vous pouvez choisir la couleur que vous voulez pour l'arrière-plan.
 
 ![55](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/55.jpg)
 
-_Figure 55. : How to choose custom a background color_
+_Figure 55. : Comment personnaliser la couleur d'arrière-plan_
 
 ![56](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/56.jpg)
 
-_Figure 56. : The Color dialog_
+_Figure 56. : La palette de couleurs_
 
 ![57](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/57.jpg)
 
-_Figure 57. : An example of custom background color_
+_Figure 57. : Un example d'une couleur d'arrière-plan personnalisée_
 
-### 2.10.4 Personnalisable text color
+### 2.10.4 Personnaliser la couleur du texte
 
-To choose the text color, select in the menu bar _Display_, then _Color_, then _Choose a text Color_ (`CTRL `+ `Q`). A new tab with a color dialog will appear, in which you can choose the color you want for the text.
+Pour choisir la couleur du texte, choisir dans la barre de menu _Affichage_, puis _Couleur_, puis _Palette de couleur texte_ (`CTRL `+ `Q`). Un nouvel onglet avec une palette de couleur va apparaître, dans lequel bous pouvez choisir la couleur que vous voulez pour le texte.
 
 ![58](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/58.jpg)
 
-_Figure 58. : How to choose custom a text color_
+_Figure 58. : Comment personnaliser la couleur du texte_
 
 ![59](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/59.jpg)
 
-_Figure 59. : The color dialog_
+_Figure 59. : La palette de couleurs_
 
 ![60](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/60.jpg)
 
-_Figure 60. : An example of a custom text color_
+_Figure 60. : Un exemple d'une couleur de texte personnalisée_
 
-## 2.11 Font setting
+## 2.11 Paramètres de style
 
-### 2.11.1 Font
+### 2.11.1 Style
 
-To choose the font of the text, select in the menu bar _Display_, then _Modify font_, then _Font_ (`CTRL `+ `M`). A new tab with a font dialog will appear, in which you can choose different parameters for the text like the font, its size and some styling.
+Pour choisir le style du texte, sélectionner dans la barre de menu _Affichage_, plus _Modifier le style_, puis _Style_ (`CTRL `+ `M`). Un nouvel onglet de personnalisation de style va apparaître, dans lequel vous pouvez choisir différents paramètres pour le texte comme le style, sa taille et quelques éléments de style.
 
 ![61](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/61.jpg)
 
-_Figure 61. : How to choose a custom font_
+_Figure 61. : Comment personnaliser le style_
 
 ![62](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/62.jpg)
 
-_Figure 62. : The Font dialog_
+_Figure 62. : La fenêtre de personnalisation du style_
 
 ![63](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/63.jpg)
 
-_Figure 63. : An example of a custom font_
+_Figure 63. : Un exemple d'un style d'écriture personnalisé_
 
-### 2.11.2 Default font
+### 2.11.2 Le style par défault
 
-To reset the font parameters of the text to the default ones, select in the menu bar _Display_, then _Modify font_, then _Default font_ (`CTRL `+ `D`). These default parameters are the _MS Shell Dlg 2_ font at the size 8.
+Pour réinitialiser les paramètres de style d'écriture à ceux par défaut, choisir la dans la barre de menu _Affichage_, puis _Modifier le style_, puis _Style par défaut_ (`CTRL `+ `D`). Ces paramètre par défaut sont un style _MS Shell Dlg 2_ à une taille 8.
 
 ![64](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/64.jpg)
 
-_Figure 64. : How to reset the font to the default one_
+_Figure 64. : Comment réinitialiser les paramètres de style à ceux par défaut_
 
 ![65](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/65.jpg)
 
-_Figure 65. : The default font_
+_Figure 65. : Le style par défaut_
 
-## 2.12 Help Menu
+## 2.12 Menu aide
 
-### 2.12.1 About
-If the user wants to see who participated in the development of this application, he can select in the menu bar _Help_, then _About_. It will open the about tab, where there is some information. To do the same thing, he can only click on the about tab.
+### 2.12.1 À propos
+
+Si l'utilisateur veut voir qui a participé au développement de cette application, il peut sélectionner dans la barre de menu _Aide_, puis _À propos_. Ça va ouvrir un nouvel onglet, où il y a un peu d'information. On peut également seulement cliquer sur l'onglet _À propos_ pour faire la même chose. 
 
 ![66](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/66.jpg)
 
-_Figure 66. : How to access the section about_
+_Figure 66. : Comment accéder à la section À propos_
 
 ![67](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/67.jpg)
 
-_Figure 67. : The section about_
+_Figure 67. : La section À propos_
 
-### 2.12.2 Help online
-If the user wants to learn more about the application, he can select in the menu bar _Help_, then _Help online_. It will open an Internet page on the Git repo of this application: [https://github.com/apajon/GUIPythonEncodeur/](https://github.com/apajon/GUIPythonEncodeur/).
+### 2.12.2 Aide sur Internet
+
+Si l'utilisateur veut en savoir plus sur cette application, il peut sélectionner dans la barre de menu _Aide_, plus _Aide sur Internet_. Ça va ouvrir une page Internet sur le repo Git de cette application: [https://github.com/apajon/GUIPythonEncodeur/](https://github.com/apajon/GUIPythonEncodeur/).
 
 ![68](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/68.jpg)
 
-_Figure 68. : How to access to the Git repo_
+_Figure 68. : Comment accéder au repo Git de cette application_
 
 ### 2.12.3 Wiki
-If the user wants to access this wiki directly from the software, he can select in the menu bar _Help_, then _Wiki_. It will open a web tab directly to the root of this Wiki.
+Si l'utilisateur veut accéder directement à ce Wiki à partir de l'application, il peut sélectionner dans la barre de menu _Aide_, puis _Wiki_. Ça va ouvrir une nouvelle page Internet directement à la racine de ce Wiki.
 
 ![69](https://github.com/apajon/GUIPythonEncodeur/blob/2c2de622c0be1493206547f4f04b08287ca42d12/_IMAGES%20DOCUMENTATION/69.jpg)
 
-_Figure 69. : How to access to the Wiki_
+_Figure 69. : Comment accéder au Wiki à partir de l'application_
