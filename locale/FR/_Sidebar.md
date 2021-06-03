@@ -20,7 +20,7 @@
 * **[Utilisation du logiciel avec l'encodeur](https://github.com/apajon/GUIPythonEncodeur/wiki/2-Use-the-Encoder-Software-FR)**
 
 ## 🧙 Autres
-* **[Annexes Scripts](https://github.com/apajon/GUIPythonEncodeur/wiki/Annexes-Scripts-FR)**
+* **[Annexes Scripts](https://github.com/apajon/GUIPythonEncodeur/wiki/Annexes-Scripts)**
 * **[Autres informations](https://github.com/apajon/GUIPythonEncodeur/wiki/Other-informations-FR)**
 
 ## 👷 Dévelopeurs
