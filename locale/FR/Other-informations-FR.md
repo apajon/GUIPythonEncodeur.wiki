@@ -52,3 +52,5 @@ If you follow the installation instructions you will have:
 [https://www.raspberrypi.org/documentation/configuration/wireless/access-point-routed.md](https://www.raspberrypi.org/documentation/configuration/wireless/access-point-routed.md)
 
 [http://ecotrust-canada.github.io/markdown-toc/](http://ecotrust-canada.github.io/markdown-toc/)
+
+[https://github.com/JustArchiNET/ArchiSteamFarm/wiki](https://github.com/JustArchiNET/ArchiSteamFarm/wiki) (inspiré de ce Wiki)
