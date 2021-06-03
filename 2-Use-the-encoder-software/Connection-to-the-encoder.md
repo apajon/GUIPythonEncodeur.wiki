@@ -1,44 +1,20 @@
-## 1.7 Install VNC (optional but recommended)
+## 2.2 Connection to the encoder
 
-VNC is useful to remote control the Desktop of the RaspberryPi.
+Click on _Connect_, in the tab _Connexion_ and a message _Connection succeed_ will appear.
 
-### 1.7.1 On the Raspberry
+_![36](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/36.jpg)_
 
-Open the Software installer of the RaspberryPi.
+_Figure 36. : Main GUI of the Encoder software with succeeded connection_
 
-![15](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/15.JPG)
+If nothing appears or a failed connection, try:
 
-_Figure 15. : Open the Software installer of the RaspberryPi_
+– 
+    Unplug/plug the encoder.
+– 
+    Go back to section the section Encoder software and install again.
+– 
+    Contact the developer: adrien.pajon@gmail.com.
 
-Select the VNC viewer and apply to install it.
+If everything goes well, if you move the encoder wheel, you will see the displaying numbers related to measures.
 
-![16](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/16.JPG)
-
-_Figure 16. : Select VNC Viewer and apply_
-
-Normally it will install VCN without error.
-
-You can check the installation and IP address by clicking on the VNC button in the menu bar.
-
-![17](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/17.JPG)
-
-_Figure 17. VNC button in the Menu bar_
-
-![18](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/18.JPG)
-
-_Figure 18. : Window of VNC viewer and IP address_
-
-### 1.7.2 On your computer
-
--
-    Download VCN viewer: [https://www.realvnc.com/fr/connect/download/viewer/](https://www.realvnc.com/fr/connect/download/viewer/).
--
-    Install and open it.
--
-    Add a new connection.
--
-    Add the VNC IP address from as written in the VNC window on the RaspberryPi.
--
-    Add a name to remember the raspberry like “Encoder Network” (Optional).
--
-    Open the connection, the first time it may ask to add the SSH, agree, and the use _Username : “`pi`”_ and _Password : “`amylior1234`”_
+Click on `Disconnect` will disconnect the Encoder.
