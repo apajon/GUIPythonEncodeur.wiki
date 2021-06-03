@@ -1,5 +1,5 @@
 
-## 1.7 Installer VNC (optionner mais recommandé)
+## 1.7 Installer VNC (optionnel mais recommandé)
 
 VNC est utile pour contrôler à distance le bureau RaspberryPi.
 
