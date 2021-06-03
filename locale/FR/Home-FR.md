@@ -5,9 +5,9 @@
  https://opensource.org/licenses/MIT
 -->
 
-Bienvenu dans le wiki de GUIPythonEncodeur !
+Bienvenue dans le Wiki de GUIPythonEncodeur !
 
-Vous pouvez choisir la langue que vous souhaitez lire en français ou en anglais en cliquant sur le drapeau.
+Vous pouvez choisir la langue que vous souhaitez lire en français ou en anglais en cliquant sur un drapeau.
 
 ***
 ## Principal
