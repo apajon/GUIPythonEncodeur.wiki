@@ -23,6 +23,8 @@
 * **[Annexes Scripts](https://github.com/apajon/GUIPythonEncodeur/wiki/Scripts-Annexes)**
 * **[Autres informations](https://github.com/apajon/GUIPythonEncodeur/wiki/Autres-Informations)**
 
-## Dévelopeurs
+## Auteurs de ce Wiki
 
-IN PROGRESS
+Adrien Pajon
+
+Raymond-Pierre Bouchard
