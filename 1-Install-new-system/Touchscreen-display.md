@@ -1,4 +1,4 @@
-## Touchscreen display
+## 1.1 Touchscreen display
 
 Connect the RaspberryPi to the official touchscreen.
 
