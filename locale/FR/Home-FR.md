@@ -19,6 +19,8 @@ Vous pouvez choisir la langue que vous souhaitez lire en français ou en anglais
 * **[Annexes Scripts](https://github.com/apajon/GUIPythonEncodeur/wiki/Scripts-Annexes)**
 * **[Autres informations](https://github.com/apajon/GUIPythonEncodeur/wiki/Autres-Informations)**
 
-## Dévelopeurs
+## Auteurs de ce Wiki
 
-IN PROGRESS
+Raymond-Pierre Bouchard
+
+Adrien Pajon
