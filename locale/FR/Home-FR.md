@@ -21,6 +21,6 @@ Vous pouvez choisir la langue que vous souhaitez lire en français ou en anglais
 
 ## Auteurs de ce Wiki
 
-Raymond-Pierre Bouchard
-
 Adrien Pajon
+
+Raymond-Pierre Bouchard
