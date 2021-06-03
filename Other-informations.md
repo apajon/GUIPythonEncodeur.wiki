@@ -3,7 +3,7 @@
 - [Table of abbreviations](#table-of-abbreviations)
 - [Table of setting names](#table-of-setting-names)
 - [Table of useful external software](#table-of-useful-external-software)
-- [Netography:](#netography-)
+- [Netography](#netography)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -47,7 +47,7 @@ If you follow the installation instructions you will have:
 
 **CyberDuck:** to easily transfer via SFTP protocol files between the RaspberryPie and a remote computer (to save backup of the data log files for example): https://cyberduck.io
 
-# Netography:
+# Netography
 
 [https://www.raspberrypi.org/documentation/configuration/wireless/access-point-routed.md](https://www.raspberrypi.org/documentation/configuration/wireless/access-point-routed.md)
 
