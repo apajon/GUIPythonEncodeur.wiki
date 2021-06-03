@@ -1,18 +1,18 @@
-## 2.3 Displayed measures
+## 2.3 Mesures affichées
 
-The displayed measures, all in the tab _Connexion_, in order from top to bottom are:
+Les mesures affichées, toutes dans l'onglet _Connexion_, en ordre de haut en bas sont:
 
 -
-    Time recording: in second, display the duration from the software opening
+    Le temps d'enregistrement: en secondes, affiche la durée depuis que le logiciel est ouvert.
 -    
-    Position Change: the number of impulses detected by the encoder during the last time interval with a duration represented by Time Change.
+    La variation de position: Le nombre d'impulsions détectées par l'encodeur durant le dernier intervalle de temps avec une durée représentée par la variation de temps. 
 -    
-    Time Change: in milliseconds, the time interval since the last time impulse where counted, related to Position Change
+    La variation de temps: en millisecondes, l'intervalle de temps depuis la dernière impulsion de temps a été comptée, relativement au changmeent de position.
 -
-    Distance: in decimeters, the total absolute recorded distance measured by the encoder, forward and backward. Distance is only visual and is not recorded.
+    Distance: en décimètres, la distance absolue totale mesurée par l'encodeur, en avançant and en reculant. La distance est seulement visuelle et n'est pas enregistrée.
 
-The frame rate (FPS) of display is 10 Hz, even if the measure sampling frequency is higher, because higher FPS is too quick to be observable by humans.
+Le taux de rafraîchissement (IPS) de l'affichage est de 10 Hz, même si la fréquence d'échantillonage des mesures est supérieure, car un rafraichissement plus rapide est trop vite pour être observable par l'oeil humain. 
 
 ![37](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/37.jpg)
 
-_Figure 37. : Main GUI of the Encoder software with measures from the Encoder_
+_Figure 37. : Interface graphique du logiciel de l'encodeur avec des mesure de l'encodeur_
