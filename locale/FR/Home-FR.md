@@ -12,7 +12,7 @@ Vous pouvez choisir la langue que vous souhaitez lire en français ou en anglais
 ***
 ## 👨‍🎓️ Principal
 
-* **[Installation nouveau système](https://github.com/apajon/GUIPythonEncodeur/wiki/1-Install-new-system-FR)**
+* **[Installation nouveau système](https://github.com/apajon/GUIPythonEncodeur/wiki/1---Installation-d'un-nouveau-syst%C3%A8me)**
 * **[Utilisation du logiciel avec l'encodeur](https://github.com/apajon/GUIPythonEncodeur/wiki/2-Use-the-Encoder-Software-FR)**
 
 ## 🧙 Autres
