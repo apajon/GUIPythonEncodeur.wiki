@@ -1,26 +1,26 @@
-## 2.8 Quick plot
+## 2.8 Graphique rapide
 
-Clicking on the button _Graph_, in the tab _Graph_ will display the plot from the last data log file.
+Cliquer sur le bouton _Graphique_, dans l'onglet _Graphique_ va afficher le graphique à partir du dernier fichier journal de données enregistrées.
 
 ![48](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/48.jpg)
 
-_Figure 48. : Main GUI of the Encoder software to choose filename_
+_Figure 48. : Interface graphique du logiciel de l'encodeur pour afficher le graphique_
 
-A graph will appear in the space dedicated to it, and plot based on the last data log file with:
+Un graphique va apparaître dans l'espace dédié, et s'afficher par rapport au dernier fichier journal de données enregistrées avec:
 
 – 
-    The name of the data log file used for the plot is readable in the title of the graph.
-– 
-    The absciss represents the timeline of the recorded data in s.
-– 
-    The recorded velocity (blue) in m/s is plotted with its scale on the left side.
-– 
-    The recorded position (red) in m is plotted with its scale on the right side.
+    Le nom du fichier journal utilisé pour le graphique va être le titre du graphique.
+–
+    L'axe des abcisses représente le temps des données enregistrées en secondes. 
+–
+    La vitesse enregistrée (bleu) en m/s est affichée avec son échelle sur le côté gauche.
+–
+    La position enregistrée (rouge) en m est affichée avec son échelle sur le côté droit.
 
 ![49](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/49.JPG)
 
-_Figure 49. : Example of data log plotting_
+_Figure 49. : Exemple de l'affichage d'un fichier journal sous forme de graphique_
 
-**Note**: The data log file used to plot the data is based on the last saved folder path + filename.
+**Note**: Le fichier journal utilisé pour afficher les données sous forme de graphique est basé sur le dernier chemin de dossier + fichier sauvegardé.
 
-**Note**: The plot search for the last of consecutive data log files. Which means that if you have (for example) files from 00 to 05 but the 04 is missing, the 03 will be plotted.
+**Note**:  Le graphique cherche pour les dernier des fichiers journaux consécutifs. Ça signifie par exemple que si on a des fichiers de 00 à 05, mais le 05 est manquant, le 03 va être affiché sous forme de graphique.
