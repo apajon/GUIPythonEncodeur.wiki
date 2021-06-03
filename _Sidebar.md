@@ -23,7 +23,7 @@
 * **[Annexes Scripts](https://github.com/apajon/GUIPythonEncodeur/wiki/Annexes-Scripts)**
 * **[Other informations](https://github.com/apajon/GUIPythonEncodeur/wiki/Other-informations)**
 
-## Auteurs of this Wiki
+## Authors of this Wiki
 
 Adrien Pajon
 
