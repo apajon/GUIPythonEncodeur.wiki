@@ -1,4 +1,4 @@
-## 1.9 Installer le point d'accès (optionner mais recommandé)
+## 1.9 Installer le point d'accès (optionnel mais recommandé)
 
 Le Point d'Accès est utile pour se connecter par Wi-Fi au RapsberryPi quand il n'y a pas de réseau disponible. 
 
