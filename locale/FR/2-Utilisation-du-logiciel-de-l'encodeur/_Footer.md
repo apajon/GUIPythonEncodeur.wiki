@@ -5,7 +5,7 @@
  https://opensource.org/licenses/MIT
 -->
 
-**[🏡 Home](https://github.com/apajon/GUIPythonEncodeur/wiki/Home-FR)**
+**[Home FR](https://github.com/apajon/GUIPythonEncodeur/wiki/Home-FR)**
 
   * [2.1 Ouvrir le logiciel d'enregistrement](https://github.com/apajon/GUIPythonEncodeur/wiki/Ouvrir-le-logiciel-d'enregistrement)
   * [2.2 Connexion à l'encodeur](https://github.com/apajon/GUIPythonEncodeur/wiki/Connexion-%C3%A0-l'encodeur)

@@ -12,7 +12,7 @@
 
 ## Base
 
-* **[Home](https://github.com/apajon/GUIPythonEncodeur/wiki/Home-FR)**
+* **[Home FR](https://github.com/apajon/GUIPythonEncodeur/wiki/Home-FR)**
 
 ## Principal
 
