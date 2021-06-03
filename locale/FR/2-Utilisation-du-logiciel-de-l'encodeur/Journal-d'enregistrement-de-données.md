@@ -1,57 +1,57 @@
-## 2.7 Data log
+## 2.7 Journal d'enregistrement de données
 
-### 2.7.1 Format file
+### 2.7.1 Format du fichier
 
-The data logs are recorded in a text file (.txt) in CSV format.
+Les données enregistrées sont sauvegardées dans in fichier texte (.txt) en format CSV.
 
-The first line is the header column of the CSV format and the column delimiter is “, “.
+La première ligne est la colonne d'entête du format CSV et le délimiteur de colonne “, “.
 
-**Note**: don’t forget the space after the comma in the column delimiter.
+**Note**: ne pas oublier l'espace après la virgule dans le délimiteur de colonne.
 
 ![45](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/45.JPG)
 
-_Figure 45. : Example of data log file_
+_Figure 45. : Example d'un fichier journal d'enregistrement de données_
 
-The recorded data are:
+Les données enregistrées sont:
 
-– TimeRecording: in second, the duration from the software opening.
+-
+    Le temps d'enregistrement: en secondes, affiche la durée depuis que le logiciel est ouvert.
+-    
+    La variation de position: Le nombre d'impulsions détectées par l'encodeur durant le dernier intervalle de temps avec une durée représentée par la variation de temps. 
+-    
+    La variation de temps: en millisecondes, l'intervalle de temps depuis la dernière impulsion de temps a été comptée, relativement au changmeent de position.
+– Index déclenché: Je ne sais pas ce que c'est car je ne l'ai pas utilisé. Regarder la documentation de Phidget22 pour plus d'informations.
 
-– PositionChange: the number of impulses detected by the encoder during the last time interval with a duration represented by TimeChange.
+### 2.7.2 Nom du fichier
 
-– TimeChange: in milliseconds, the time interval since the last time impulse where counted, related to PositionChange.
-
-– IndexTriggered: I don’t know what it is exactly since I have used it. Check Phidget22 documentation for more information.
-
-### 2.7.2 Filename
-
-You can choose the filename with _File_, in the tab _Options_.
+VOus pouvez choisir le nom du fichier avec _Fichier_, dans l'onglet _Options_.
 
 ![46](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/46.jpg)
 
-_Figure 46. : Main GUI of the Encoder software to choose filename_
+_Figure 46. : Interface graphique du logiciel de l'encodeur pour choisir le nom du fichier_
 
-**Note**: The filename is automatically incremented starting with 00 when starting the data recording. The file created with filename “XXXX_” are like: XXXX_00.txt, XXXX_01.txt, XXX_02.txt, …
+**Note**: Le nom du fichier est automatiquement incrémenté en commençant avec 00 quand l'enregistrement des données commence. Les fichiers créés avec un nom quelconque de fichier “XXXX_” sont: XXXX_00.txt, XXXX_01.txt, XXX_02.txt, …
 
-**Note**: The last saved filename is used even if it is not the filename written at the start of the system.
+**Note**: Le dernier nom de fichier sauvegardé est utilisé même si ce n'est pas le nom de fichier écrit au démarrage du système.
 
-### 2.7.3 Folder
+### 2.7.3 Dossier
 
-You can choose the folder path with _Directory_, in the tab _Options_. The folder path is where the datas are saved in log files. The folder is automatically created if needed.
+Vous pouvez choisir le chemin du dossier avec _Dossier_, dans l'onglet _Options_. Le chemin du dossier est où les données sont sauvegardées dans les fichiers journaux. Le dossier est automatiquement créé si nécessaire.
 
 ![47](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/47.jpg)
 
-_Figure 47. : Main GUI of the Encoder software to choose filename_
+_Figure 47. : Interface graphique du logiciel de l'encodeur pour choisir le dossier_
 
-**Note**: if you use “./” at the start of the folder name, the folder will be in the same folder of the software.
+**Note**: si vous utilisez “./” au début du nom du dossier, le dossier va être le même que celui du logiciel.
 
-**Note**: if you only use “./” as a folder name, the data log file will be directly in the folder containing the software.
+**Note**: si vous utilisez seulement “./” comme nom de dossier, le fichier journal va être directement enregistré dans le dossier contenant le logiciel.
 
-**Note**: don’t forget to put a “/”at the end of the folder name. if not, the folder name will be used and you will obtain:
+**Note**: ne mettez pas un “/” à la fin du nom du dossier. Sinon, le nom du dossier va être utilisé et vous allez obtenir:
 
-– Folder name: “./YYYY”
+– Nom du dossier: “./YYYY”
 
-– File name: “XXXX”
+– Nom du fichier: “XXXX”
 
-– Resulting filename “YYYYXXXX_00.txt”
+– Nom du fichier résultant “YYYYXXXX_00.txt”
 
-**Note**: The last saved folder path is used even if it is not the folder path written at the start of the system.
+**Note**: Le dernier chemin de dossier sauvegardé est utilisé même s'il n'est pas le chemin de dossier écrit au démarrage du système.
