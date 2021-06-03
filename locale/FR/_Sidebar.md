@@ -1,0 +1,31 @@
+<!--
+ Copyright (c) 2021 Adrien Pajon (adrien.pajon@gmail.com)
+ 
+ This software is released under the MIT License.
+ https://opensource.org/licenses/MIT
+-->
+
+| [![en-US](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)](https://github.com/apajon/GUIPythonEncodeur/wiki/Home) |
+| --- |
+
+| [![fr-FR](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/fr.png)](https://github.com/apajon/GUIPythonEncodeur/wiki/Home-FR) |
+| --- |
+
+***
+
+## 👨‍🏫 Base
+
+* **[🏡 Home](https://github.com/apajon/GUIPythonEncodeur/wiki/Home-FR)**
+
+## 👨‍🎓️ Principal
+
+* **[Installation nouveau système](https://github.com/apajon/GUIPythonEncodeur/wiki/1-Install-new-system-FR)**
+* **[Utilisation du logiciel avec l'encodeur](https://github.com/apajon/GUIPythonEncodeur/wiki/2-Use-the-Encoder-Software-FR)**
+
+## 🧙 Autres
+* **[Annexes Scripts](https://github.com/apajon/GUIPythonEncodeur/wiki/Annexes-Scripts-FR)**
+* **[Autres informations](https://github.com/apajon/GUIPythonEncodeur/wiki/Other-informations-FR)**
+
+## 👷 Dévelopeurs
+
+IN PROGRESS
