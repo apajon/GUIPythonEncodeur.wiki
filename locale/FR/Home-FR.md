@@ -8,3 +8,17 @@
 Bienvenu dans le wiki de GUIPythonEncodeur !
 
 Vous pouvez choisir la langue que vous souhaitez lire en français ou en anglais en cliquant sur le drapeau.
+
+***
+## 👨‍🎓️ Principal
+
+* **[Installation nouveau système](https://github.com/apajon/GUIPythonEncodeur/wiki/1-Install-new-system-FR)**
+* **[Utilisation du logiciel avec l'encodeur](https://github.com/apajon/GUIPythonEncodeur/wiki/2-Use-the-Encoder-Software-FR)**
+
+## 🧙 Autres
+* **[Annexes Scripts](https://github.com/apajon/GUIPythonEncodeur/wiki/Annexes-Scripts-FR)**
+* **[Autres informations](https://github.com/apajon/GUIPythonEncodeur/wiki/Other-informations-FR)**
+
+## 👷 Dévelopeurs
+
+IN PROGRESS
