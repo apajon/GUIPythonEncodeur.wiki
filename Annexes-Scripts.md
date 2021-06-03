@@ -35,7 +35,7 @@
 
     echo "Please REBOOT !!! to activate Phidget22 drivers"
 
-## script installMosquitto.sh
+## Script installMosquitto.sh
 
     # Install Mosquitto
     echo "Install Mosquitto"
@@ -44,14 +44,14 @@
     sudo systemctl enable mosquitto.service
     mosquitto -v
 
-## script install_rotate_lcd.sh
+## Script install_rotate_lcd.sh
 
     # Rotate lcd screentouch if upside-down
     echo "install rotate lcd screen"
     sudo printf "\nlcd_rotate=2\n" >> /boot/config.txt
     echo "PLEASE, reboot to activate changes !!!"
 
-## script install_accessPoint.sh
+## Script install_accessPoint.sh
 
     #install hostapd
     echo "Install hostapd"
@@ -116,7 +116,7 @@
     wpa_pairwise=TKIP\n\
     rsn_pairwise=CCMP\n" >> /etc/hostapd/hostapd.conf
 
-## script activate_accessPoint.sh
+## Script activate_accessPoint.sh
 
     echo "Activate Access Point"
     sudo cp /etc/dhcpcd.conf.AC /etc/dhcpcd.conf
@@ -124,7 +124,7 @@
     sudo systemctl enable dnsmasq.service
     sudo reboot
 
-## script desactivate_accessPoint.sh
+## Script desactivate_accessPoint.sh
 
     echo "Activate Access Point"
     sudo cp /etc/dhcpcd.conf.wifi /etc/dhcpcd.conf
