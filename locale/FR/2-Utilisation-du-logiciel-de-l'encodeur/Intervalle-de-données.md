@@ -1,6 +1,6 @@
 ## 2.6 Intervalle de données
 
-Dans la section Intervalle de données, dans l'onglet _Options_, la période d'échantillonnage des impulsions minimale peut être sélectionnée. Elle est en millisecondes.
+Dans la section Intervalle de données, dans l'onglet `Options`, la période d'échantillonnage des impulsions minimale peut être sélectionnée. Elle est en millisecondes.
 
 ![43](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/43.jpg)
 
