@@ -14,48 +14,73 @@ Redémarrer le système pour activer la modification et retourner à l'écran.
 
 ### 1.5.2 Avec le terminal de commandes
 
-Ouvrir un nouveau terminal avec Ctrl+shift+T ou cliquer sur le bouton de la barre de menu.
+Ouvrir un nouveau terminal avec `Ctrl+shift+T` ou cliquer sur le bouton de la barre de menu.
 
 ![10](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/10.JPG)
 
 _Figure 10. : Bouton pour ouvrir un nouveau terminal_
 
-Un terminal s'ouvre
+Un terminal s'ouvre.
 
 Installer les pilotes et librairies Phidget nécessaires.
 
 Installer les pilotes USB:
 
-`sudo apt-get install libusb-1.0-0-dev -y`
+```shell
+sudo apt-get install libusb-1.0-0-dev -y
+```
 
 Installer les pilotes Phidget22:
 
-`wget https://www.phidgets.com/downloads/phidget22/libraries/linux/libphidget22.tar.gz`
+```shell
+wget https://www.phidgets.com/downloads/phidget22/libraries/linux/libphidget22.tar.gz
+```
 
-`mkdir libphidget`
+```shell
+mkdir libphidget
+```
 
-`tar -xf libphidget22.tar.gz -C libphidget`
+```shell
+tar -xf libphidget22.tar.gz -C libphidget
+```
 
-`cd libphidget/libphidget22*`
+```shell
+cd libphidget/libphidget22*
+```
 
-`./configure`
+```shell
+./configure
+```
 
-`make`
+```shell
+make
+```
 
-`sudo make install`
+```shell
+sudo make install
+```
 
-`sudo cp plat/linux/udev/99-libphidget22.rules /etc/udev/rules.d`
+```shell
+sudo cp plat/linux/udev/99-libphidget22.rules /etc/udev/rules.d
+```
 
-`cd ../..`
+```shell
+cd ../..
+```
 
-`rm -R libphidget`
+```shell
+rm -R libphidget
+```
 
-`rm libphidget22.tar.gz`
-
+```shell
+rm libphidget22.tar.gz
+```
 
 Installer les pilotes Phidget22 pour python3:
 
-`sudo pip3 install Phidget22`
+```shell
+sudo pip3 install Phidget22
+```
 
 Redémarrer le système pour conserver les modifications.
 
