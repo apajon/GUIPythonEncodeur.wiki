@@ -46,13 +46,21 @@ sudo systemctl enable hostapd
 
 _Figure 25. : Terminal with command to activate hostapd_
 
-Install dnsmask with: `sudo apt install dnsmasq`
+Install dnsmask with: 
+
+```Shell
+sudo apt install dnsmasq
+```
 
 ![26](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/26.JPG)
 
 _Figure 26. : Terminal with command to install dnsmask_
 
-Then install iptables with : `sudo DEBIAN_FRONTEND=noninteractive apt install -y netfilter-persistent iptables-persistent`
+Then install iptables with : 
+
+```Shell
+sudo DEBIAN_FRONTEND=noninteractive apt install -y netfilter-persistent iptables-persistent
+```
 
 ![27](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/27.JPG)
 
@@ -80,7 +88,9 @@ _Figure 28. : Terminal with edited file dhcpcd.conf_
 
 `Ctrl+s` and then `Ctrl+x`
 
+```Shell
 sudo cp /etc/dhcpcd.conf /etc/dhcpcd.conf.AC
+```
 
 You now have two files: `/etc/dhcpcd.conf.wifi` and `/etc/dhcpcd.conf.AC`. They will be used to activate or disactivate the Access Point.
 
@@ -88,9 +98,13 @@ You now have two files: `/etc/dhcpcd.conf.wifi` and `/etc/dhcpcd.conf.AC`. They 
 
 #### 1.9.2.3 Configure the dnsmask with:
 
-`sudo mv /etc/dnsmasq.conf /etc/dnsmasq.conf.orig`
+```Shell
+sudo mv /etc/dnsmasq.conf /etc/dnsmasq.conf.orig
+```
 
-`sudo nano /etc/dnsmasq.conf`
+```Shell
+sudo nano /etc/dnsmasq.conf
+```
 
 It must have open a file. Scroll down to the end and add:
 
@@ -107,11 +121,15 @@ _Figure 29. : Terminal with edited file dnsmask.conf_
 
 `Ctrl+s` and then `Ctrl+x`
 
-`sudo rfkill unblock wlan`
+```Shell
+sudo rfkill unblock wlan
+```
 
 #### 1.9.2.4 Configure hostapd
 
-`sudo nano /etc/hostapd/hostapd.conf`
+```Shell
+sudo nano /etc/hostapd/hostapd.conf
+```
 
 It must have opened a file. Scroll down to the end and add or modify as follows:
 
