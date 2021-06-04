@@ -22,7 +22,11 @@ Cette méthode est basée sur [w1]
 
 #### 1.9.2.1 Installer le logiciel
 
-Commencer avec la commande : `sudo apt install -y hostapd`
+Commencer avec la commande : 
+
+```shell
+sudo apt install -y hostapd
+```
 
 ![24](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/24.JPG)
 
@@ -30,21 +34,33 @@ _Figure 24. : Terminal avec la commande pour installer hostapd_
 
 Puis activer le service hostapd avec:
 
-`sudo systemctl unmask hostapd`
+```shell
+sudo systemctl unmask hostapd
+```
 
-`sudo systemctl enable hostapd`
+```shell
+sudo systemctl enable hostapd
+```
 
 ![25](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/25.JPG)
 
 _Figure 25. : Terminal avec la commande pour activer hostapd_
 
-Installer dnsmask avec: `sudo apt install dnsmasq`
+Installer dnsmask avec: 
+
+```shell
+sudo apt install dnsmasq
+```
 
 ![26](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/26.JPG)
 
 _Figure 26. : Terminal avec la commande pour installer dnsmask_
 
-Puis installer iptables avec: `sudo DEBIAN_FRONTEND=noninteractive apt install -y netfilter-persistent iptables-persistent`
+Puis installer iptables avec: 
+
+```shell
+sudo DEBIAN_FRONTEND=noninteractive apt install -y netfilter-persistent iptables-persistent
+```
 
 ![27](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/27.JPG)
 
@@ -52,9 +68,13 @@ _Figure 27. : Terminal avec la commande pour installer iptables_
 
 #### 1.9.2.2
 
-`sudo cp /etc/dhcpcd.conf /etc/dhcpcd.conf.wifi`
+```shell
+sudo cp /etc/dhcpcd.conf /etc/dhcpcd.conf.wifi
+```
 
-`sudo nano /etc/dhcpcd.conf`
+```shell
+sudo nano /etc/dhcpcd.conf
+```
 
 Ça va ouvrir un fichier. Descendre en bas du fichier at ajouter:
 
@@ -68,7 +88,9 @@ _Figure 28. : Terminal avec le fichier modifié dhcpcd.conf_
 
 `Ctrl+s` et puis `Ctrl+x`
 
+```shell
 sudo cp /etc/dhcpcd.conf /etc/dhcpcd.conf.AC
+```
 
 Il y a maintenant deux fichiers: `/etc/dhcpcd.conf.wifi` et `/etc/dhcpcd.conf.AC`. Ils vont être utilisés pour activer et désactiver le point d'accès.
 
@@ -76,9 +98,13 @@ Il y a maintenant deux fichiers: `/etc/dhcpcd.conf.wifi` et `/etc/dhcpcd.conf.AC
 
 #### 1.9.2.3 Configurer le dnsmask avec:
 
-`sudo mv /etc/dnsmasq.conf /etc/dnsmasq.conf.orig`
+```shell
+sudo mv /etc/dnsmasq.conf /etc/dnsmasq.conf.orig
+```
 
-`sudo nano /etc/dnsmasq.conf`
+```shell
+sudo nano /etc/dnsmasq.conf
+```
 
 Ça a ouvert un fichier. Descendre en bas du fichier et ajouter:
 
@@ -95,11 +121,15 @@ _Figure 29. : Temrinal avec le fichier dnsmask.conf modifié_
 
 `Ctrl+s` et puis `Ctrl+x`
 
-`sudo rfkill unblock wlan`
+```shell
+sudo rfkill unblock wlan
+```
 
 #### 1.9.2.4 Configurer hostapd
 
-`sudo nano /etc/hostapd/hostapd.conf`
+```shell
+sudo nano /etc/hostapd/hostapd.conf
+```
 
 Ça va ouvrir un fichier. Descendre en bas du fichier et ajouter et modifier comme suit:
 
@@ -127,7 +157,7 @@ Noter la ligne `country_code=CA`: ça configure l'ordinateur pour utiliser les f
 
 _Figure 30. : Terminal le fichier hostapd.conf édité_
 
-Vous pouvez maintenant vous connecter via le point d'accès du RapsberryPI comme sur n'importe quel réseau Wi-Fi. (ATTENTION, la connexion Internet n'est pas partagée via le point d'accès).
+Vous pouvez maintenant vous connecter via le point d'accès du RapsberryPi comme sur n'importe quel réseau Wi-Fi. (ATTENTION, la connexion Internet n'est pas partagée via le point d'accès).
 
 ### 1.9.3 Raccourci sur le bureau
 
