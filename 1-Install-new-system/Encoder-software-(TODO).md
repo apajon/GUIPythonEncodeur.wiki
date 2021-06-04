@@ -62,10 +62,10 @@ You can reboot the system to applied changes.
 
 ### 1.5.3 Config files
 
-If you have installed Mosquitto be sure to have the following parameters in the file `config.cfg`.
+If you have installed Mosquitto, be sure to have the following parameters in the file `config.cfg`.
 
 ![11](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/11.JPG)
 
 _Figure 11. : Parameters in config.cfg_
 
-If mosquito is not installed, you can let empty those parameters.
+If Mosquito is not installed, you can let empty those parameters.
