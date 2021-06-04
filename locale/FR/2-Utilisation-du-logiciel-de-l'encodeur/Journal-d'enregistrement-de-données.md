@@ -19,13 +19,13 @@ Les données enregistrées sont:
 -    
     La variation de position: Le nombre d'impulsions détectées par l'encodeur durant le dernier intervalle de temps avec une durée représentée par la variation de temps. 
 -    
-    La variation de temps: en millisecondes, l'intervalle de temps depuis la dernière impulsion de temps a été comptée, relativement au changmeent de position.
+    La variation de temps: en millisecondes, l'intervalle de temps depuis la dernière impulsion de temps a été compté, relativement au changement de position.
 - 
-    Index déclenché: Je ne sais pas ce que c'est car je ne l'ai pas utilisé. Regarder la documentation de Phidget22 pour plus d'informations.
+    Index déclenché: Je ne sais pas ce que c'est, car je ne l'ai pas utilisé. Regarder la documentation de Phidget22 pour plus d'informations.
 
 ### 2.7.2 Nom du fichier
 
-VOus pouvez choisir le nom du fichier avec _Fichier_, dans l'onglet _Options_.
+Vous pouvez choisir le nom du fichier avec _Fichier_, dans l'onglet _Options_.
 
 ![46](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/46.jpg)
 
