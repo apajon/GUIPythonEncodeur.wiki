@@ -32,7 +32,11 @@ sudo apt install -y mosquitto mosquitto-clients
 
 _Figure 20. : Un terminal avec la commande d'installation_
 
-Activer le service avec: `sudo systemctl enable mosquitto.service`
+Activer le service avec: 
+
+```shell
+sudo systemctl enable mosquitto.service
+```
 
 ![21](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/21.JPG)
 
