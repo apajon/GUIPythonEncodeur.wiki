@@ -3,11 +3,11 @@
 The displayed measures, all in the tab _Connexion_, in order from top to bottom are:
 
 -
-    Time recording: in second, display the duration from the software opening
+    Time recording: in second, display the duration, from the software opening
 -    
     Position Change: the number of impulses detected by the encoder during the last time interval with a duration represented by Time Change.
 -    
-    Time Change: in milliseconds, the time interval since the last time impulse where counted, related to Position Change
+    Time Change: in milliseconds, the time interval since the last time impulse was counted, related to Position Change
 -
     Distance: in decimeters, the total absolute recorded distance measured by the encoder, forward and backward. Distance is only visual and is not recorded.
 
