@@ -34,25 +34,45 @@ Install Phidget22 drivers:
 
 ```shell
 wget https://www.phidgets.com/downloads/phidget22/libraries/linux/libphidget22.tar.gz
+```
 
+```Shell
 mkdir libphidget
+```
 
+```shell
 tar -xf libphidget22.tar.gz -C libphidget
+```
 
+```shell
 cd libphidget/libphidget22*
+```
 
+```shell
 ./configure
+```
 
+```shell
 make
+```
 
+```shell
 sudo make install
+```
 
+```shell
 sudo cp plat/linux/udev/99-libphidget22.rules /etc/udev/rules.d
+```
 
+```shell
 cd ../..
+```
 
+```shell
 rm -R libphidget
+```
 
+```shell
 rm libphidget22.tar.gz
 ```
 
