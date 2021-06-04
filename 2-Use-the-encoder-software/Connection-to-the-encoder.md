@@ -1,6 +1,6 @@
 ## 2.2 Connection to the encoder
 
-Click on _Connect_, in the tab _Connexion_ and a message _Connection succeed_ will appear.
+Click on `Connect`, in the tab `Connexion `and a message `Connection succeed` will appear.
 
 _![36](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/36.jpg)_
 
