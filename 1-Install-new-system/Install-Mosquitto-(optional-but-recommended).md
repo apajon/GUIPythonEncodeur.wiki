@@ -2,7 +2,7 @@
 
 Mosquitto is useful to facilitate the recording of Encoder data with a high sampling frequency.
 
-Two way to install, the easy one and less easy (respectively with and without automatic script).
+Two ways to install, the easy one and less easy (respectively with and without automatic script).
 
 ### 1.8.1 With script
 
