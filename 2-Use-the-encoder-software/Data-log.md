@@ -51,11 +51,11 @@ _Figure 47. : Main GUI of the Encoder software to choose filename_
 
 **Note**: don’t forget to put a “/”at the end of the folder name. if not, the folder name will be used and you will obtain:
 
-– 
+- 
     Folder name: “./YYYY”
-– 
+- 
     File name: “XXXX”
-– 
+- 
     Resulting filename “YYYYXXXX_00.txt”
 
 **Note**: The last saved folder path is used even if it is not the folder path written at the start of the system.
