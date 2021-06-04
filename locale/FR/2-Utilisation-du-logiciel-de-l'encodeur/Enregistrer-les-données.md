@@ -1,6 +1,6 @@
 ## 2.4 Enregistrer les données
 
-Cocher sur la case _Enregistrement_, dans l'onglet _Connexion_, commence l'enregistrement des données dans un fichier journal.
+Cocher sur la case `Enregistrement`, dans l'onglet `Connexion`, commence l'enregistrement des données dans un fichier journal.
 
 ![38](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/38.jpg)
 
