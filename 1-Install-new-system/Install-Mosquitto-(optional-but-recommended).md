@@ -52,4 +52,4 @@ mosquitto -v
 
 _Figure 22. : Terminal with verification command of Mosquitto_
 
-**Note**: sometimes the command Mosquitto -v prompts a warning message saying “Error: Address already in use“. That warning message means that your Mosquitto Broker is already running, so don’t worry about that.
+**Note**: sometimes the command `mosquitto -v` prompts a warning message saying `Error: Address already in use`. That warning message means that your Mosquitto Broker is already running, so don’t worry about that.
