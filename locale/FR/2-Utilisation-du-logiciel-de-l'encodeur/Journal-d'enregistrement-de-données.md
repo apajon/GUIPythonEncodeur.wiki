@@ -20,7 +20,8 @@ Les données enregistrées sont:
     La variation de position: Le nombre d'impulsions détectées par l'encodeur durant le dernier intervalle de temps avec une durée représentée par la variation de temps. 
 -    
     La variation de temps: en millisecondes, l'intervalle de temps depuis la dernière impulsion de temps a été comptée, relativement au changmeent de position.
-– Index déclenché: Je ne sais pas ce que c'est car je ne l'ai pas utilisé. Regarder la documentation de Phidget22 pour plus d'informations.
+- 
+    Index déclenché: Je ne sais pas ce que c'est car je ne l'ai pas utilisé. Regarder la documentation de Phidget22 pour plus d'informations.
 
 ### 2.7.2 Nom du fichier
 
@@ -33,6 +34,8 @@ _Figure 46. : Interface graphique du logiciel de l'encodeur pour choisir le nom 
 **Note**: Le nom du fichier est automatiquement incrémenté en commençant avec 00 quand l'enregistrement des données commence. Les fichiers créés avec un nom quelconque de fichier “XXXX_” sont: XXXX_00.txt, XXXX_01.txt, XXX_02.txt, …
 
 **Note**: Le dernier nom de fichier sauvegardé est utilisé même si ce n'est pas le nom de fichier écrit au démarrage du système.
+
+**Note**: Le nom du fichier dans lequel le journal d'enregistrement des données sera sauvegardé est indiqué sur la barre de statut (en bas).
 
 ### 2.7.3 Dossier
 
@@ -48,10 +51,13 @@ _Figure 47. : Interface graphique du logiciel de l'encodeur pour choisir le doss
 
 **Note**: ne mettez pas un “/” à la fin du nom du dossier. Sinon, le nom du dossier va être utilisé et vous allez obtenir:
 
-– Nom du dossier: “./YYYY”
-
-– Nom du fichier: “XXXX”
-
-– Nom du fichier résultant “YYYYXXXX_00.txt”
+-
+    Nom du dossier: “./YYYY”
+- 
+    Nom du fichier: “XXXX”
+- 
+    Nom du fichier résultant “YYYYXXXX_00.txt”
 
 **Note**: Le dernier chemin de dossier sauvegardé est utilisé même s'il n'est pas le chemin de dossier écrit au démarrage du système.
+
+**Note**: Le nom du dossier est inscrit sur la barre de statut (en bas)
