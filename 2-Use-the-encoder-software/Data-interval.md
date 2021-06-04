@@ -12,7 +12,7 @@ _Figure 43. : Main GUI of the Encoder software with Data Interval section_
 
 **Note**: The min-max possible values are blocked. Check in `config.cfg` file in section `[encoder]` the value of `minivaluedataint `and `maxvaluedataint`. They must follow the encoder specifications.
 
-**Note**: The value of data interval (en milliseconds) is displayed on the status bar (at the bottom).
+**Note**: The value of the data interval (in milliseconds) is displayed on the status bar (at the bottom).
 
 ![44](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/44.JPG)
 
