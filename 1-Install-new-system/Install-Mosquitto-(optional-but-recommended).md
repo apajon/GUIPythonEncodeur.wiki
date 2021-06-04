@@ -20,21 +20,33 @@ _Figure 19. : Button to open a new terminal_
 
 Use the command:
 
-`sudo apt update`
+```Shell
+sudo apt update
+```
 
-`sudo apt install -y mosquitto mosquitto-clients`
+```Shell
+sudo apt install -y mosquitto mosquitto-clients
+```
 
 ![20](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/20.JPG)
 
 _Figure 20. : Terminal with install command_
 
-Activate the service with: `sudo systemctl enable mosquitto.service`
+Activate the service with: 
+
+```Shell
+sudo systemctl enable mosquitto.service
+```
 
 ![21](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/21.JPG)
 
 _Figure 21. : Terminal with activation service command_
 
-Verify that Mosquitto is well installed and running with: `mosquitto -v`
+Verify that Mosquitto is well installed and running with: 
+
+```Shell
+mosquitto -v
+```
 
 ![22](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/22.JPG)
 
