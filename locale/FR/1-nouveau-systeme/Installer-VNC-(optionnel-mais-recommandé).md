@@ -15,7 +15,7 @@ Choisir _VNC viewer_ et appliquer pour l'installer.
 
 ![16](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/16.JPG)
 
-_Figure 16. : Choisir VNC Viewer and appliquer_
+_Figure 16. : Choisir VNC Viewer et appliquer_
 
 Normalement, ça va installer VNC sans erreur. 
 

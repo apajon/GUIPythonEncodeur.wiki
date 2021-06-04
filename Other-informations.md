@@ -29,6 +29,8 @@
 
 - 
     GUI : Graphical User Interface
+-
+    FPS: Frames per seconds
 
 # Table of setting names
 

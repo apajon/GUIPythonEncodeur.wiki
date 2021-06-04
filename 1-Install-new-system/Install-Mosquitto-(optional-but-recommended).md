@@ -2,7 +2,7 @@
 
 Mosquitto is useful to facilitate the recording of Encoder data with a high sampling frequency.
 
-Two way to install, the easy one and less easy (respectively with and without automatic script).
+Two ways to install, the easy one and less easy (respectively with and without automatic script).
 
 ### 1.8.1 With script
 
@@ -38,6 +38,6 @@ Verify that Mosquitto is well installed and running with: `mosquitto -v`
 
 ![22](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/22.JPG)
 
-_Figure 22. : Terminal with verification command of mosquitto_
+_Figure 22. : Terminal with verification command of Mosquitto_
 
 **Note**: sometimes the command Mosquitto -v prompts a warning message saying “Error: Address already in use“. That warning message means that your Mosquitto Broker is already running, so don’t worry about that.

@@ -101,7 +101,7 @@ _Figure 29. : Temrinal avec le fichier dnsmask.conf modifié_
 
 `sudo nano /etc/hostapd/hostapd.conf`
 
-Ça a ouvrer un fichier. Descendre en bas du fichier et ajouter et modifier comme suit:
+Ça va ouvrir un fichier. Descendre en bas du fichier et ajouter et modifier comme suit:
 
     country_code=CA
     interface=wlan0
@@ -121,13 +121,13 @@ Noter la ligne `ssid=PiEncoder`: ça configure le nom du point d'accès.
 
 Noter la ligne `wpa_passphrase=amylior1234`: ça configure le mot de passe du point d'accès.
 
-Noter la ligne `country_code=CA`: ça configure l'ordinateur pout utiliser les fréquences sans fil correctes au Royaume-Uni. Adapter cette ligne et spécifier le code ISO composé de deux lettes pour votre pays. Voir Wikipédia pour une liste des codes ISO 3166-1 à deux lettres.
+Noter la ligne `country_code=CA`: ça configure l'ordinateur pour utiliser les fréquences sans fil correctes au Royaume-Uni. Adapter cette ligne et spécifier le code ISO composé de deux lettes pour votre pays. Voir Wikipédia pour une liste des codes ISO 3166-1 à deux lettres.
 
 ![30](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/30.JPG)
 
 _Figure 30. : Terminal le fichier hostapd.conf édité_
 
-Vous pouvez maintenant vous connecter via le point d'accès du rapsberryPI comme sur n'importe quel réseau Wi-Fi. (ATTENTION, la connexion internet n'est pas partagée via le point d'accès).
+Vous pouvez maintenant vous connecter via le point d'accès du RapsberryPI comme sur n'importe quel réseau Wi-Fi. (ATTENTION, la connexion Internet n'est pas partagée via le point d'accès).
 
 ### 1.9.3 Raccourci sur le bureau
 
@@ -145,6 +145,6 @@ _Figure 31. : le bureau du RaspberryPi avec les raccourcis pour contrôler le po
 
 Vous pouvez maintenant redémarrer le système.
 
-Au redémarrage, le Wi-Fi est désactivé et le point d'accès est activé. Vous pouvez voir le point d'accès du RaspberryPi sur es réseaux disponible sur votre ordinateur ou téléphone.
+Au redémarrage, le Wi-Fi est désactivé et le point d'accès est activé. Vous pouvez voir le point d'accès du RaspberryPi sur les réseaux disponible sur votre ordinateur ou téléphone.
 
 Pour activer le Wi-Fi, utiliser le raccourci d'activation. Pour activer le point d'accès, utiliser le raccourci de désactivation.

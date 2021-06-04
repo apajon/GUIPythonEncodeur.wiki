@@ -6,4 +6,4 @@
 
 _Figure 50. : Comment choisir la langue_
 
-**Note:** Quand vous fermez l'application, le paramètre de langue est sauvagardé pour quand vous le ré-ouvrez. 
+**Note:** Quand vous fermez l'application, le paramètre de langue est sauvegardé pour quand vous le rouvrez. 
