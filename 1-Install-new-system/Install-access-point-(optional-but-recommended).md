@@ -22,7 +22,11 @@ This method is based on [w1]
 
 #### 1.9.2.1 Install the software
 
-Begin with the command : `sudo apt install -y hostapd`
+Begin with the command : 
+
+```Shell
+sudo apt install -y hostapd
+```
 
 ![24](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/24.JPG)
 
@@ -30,9 +34,13 @@ _Figure 24. : Terminal with command to install hostapd_
 
 Then activate the hostapd service with:
 
-`sudo systemctl unmask hostapd`
+```Shell
+sudo systemctl unmask hostapd
+```
 
-`sudo systemctl enable hostapd`
+```Shell
+sudo systemctl enable hostapd
+```
 
 ![25](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/25.JPG)
 
@@ -52,9 +60,13 @@ _Figure 27. : Terminal with command to install iptables_
 
 #### 1.9.2.2
 
-`sudo cp /etc/dhcpcd.conf /etc/dhcpcd.conf.wifi`
+```Shell
+sudo cp /etc/dhcpcd.conf /etc/dhcpcd.conf.wifi
+```
 
-`sudo nano /etc/dhcpcd.conf`
+```Shell
+sudo nano /etc/dhcpcd.conf
+```
 
 It must have open a file. Scroll down to the end and add:
 
