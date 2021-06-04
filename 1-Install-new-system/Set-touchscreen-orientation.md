@@ -40,7 +40,7 @@ _Figure 14. : modification of /boot/config.txt_
 
 Then press `Ctrl+s` (to save) and then `Ctrl+x` (to quit)
 
-To reboot write 
+To reboot write:
 
 ```shell
 sudo reboot
