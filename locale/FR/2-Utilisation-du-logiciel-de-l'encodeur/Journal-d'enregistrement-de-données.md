@@ -60,4 +60,4 @@ _Figure 47. : Interface graphique du logiciel de l'encodeur pour choisir le doss
 
 **Note**: Le dernier chemin de dossier sauvegardé est utilisé même s'il n'est pas le chemin de dossier écrit au démarrage du système.
 
-**Note**: Le nom du dossier est inscrit sur la barre de statut (en bas)
+**Note**: Le nom du dossier est inscrit sur la barre de statut (en bas).
