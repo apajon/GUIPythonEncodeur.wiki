@@ -1,6 +1,6 @@
 ## 2.3 Mesures affichées
 
-Les mesures affichées, toutes dans l'onglet _Connexion_, en ordre de haut en bas sont:
+Les mesures affichées, toutes dans l'onglet `Connexion`, en ordre de haut en bas sont:
 
 -
     Le temps d'enregistrement: en secondes, affiche la durée depuis que le logiciel est ouvert.
