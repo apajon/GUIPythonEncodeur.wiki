@@ -78,9 +78,11 @@ sudo nano /etc/dhcpcd.conf
 
 Ça va ouvrir un fichier. Descendre en bas du fichier at ajouter:
 
-    interface wlan0      
-        static ip_address=192.168.4.1/24
-        nohook wpa_supplicant
+```vim
+interface wlan0      
+    static ip_address=192.168.4.1/24
+    nohook wpa_supplicant
+```
 
 ![28](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/28.JPG)
 
@@ -108,12 +110,14 @@ sudo nano /etc/dnsmasq.conf
 
 Ça a ouvert un fichier. Descendre en bas du fichier et ajouter:
 
-    interface=wlan0 # Listening interface
-    dhcp-range=192.168.4.2,192.168.4.20,255.255.255.0,24h
-                    # Pool of IP addresses served via DHCP
-    domain=wlan     # Local wireless DNS domain
-    address=/gw.wlan/192.168.4.1
-                    # Alias for this router
+```vim
+interface=wlan0 # Listening interface
+dhcp-range=192.168.4.2,192.168.4.20,255.255.255.0,24h
+                # Pool of IP addresses served via DHCP
+domain=wlan     # Local wireless DNS domain
+address=/gw.wlan/192.168.4.1
+                # Alias for this router
+```
 
 ![29](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/29.JPG)
 
@@ -133,19 +137,21 @@ sudo nano /etc/hostapd/hostapd.conf
 
 Ça va ouvrir un fichier. Descendre en bas du fichier et ajouter et modifier comme suit:
 
-    country_code=CA
-    interface=wlan0
-    ssid=PiEncoder
-    hw_mode=g
-    channel=7
-    macaddr_acl=0
-    auth_algs=1
-    ignore_broadcast_ssid=0
-    wpa=2
-    wpa_passphrase=amylior1234
-    wpa_key_mgmt=WPA-PSK
-    wpa_pairwise=TKIP
-    rsn_pairwise=CCMP
+```vim
+country_code=CA
+interface=wlan0
+ssid=PiEncoder
+hw_mode=g
+channel=7
+macaddr_acl=0
+auth_algs=1
+ignore_broadcast_ssid=0
+wpa=2
+wpa_passphrase=amylior1234
+wpa_key_mgmt=WPA-PSK
+wpa_pairwise=TKIP
+rsn_pairwise=CCMP
+```
 
 Noter la ligne `ssid=PiEncoder`: ça configure le nom du point d'accès.
 
