@@ -1,6 +1,6 @@
 ## 2.8 Graphique rapide
 
-Cliquer sur le bouton _Graphique_, dans l'onglet _Graphique_ va afficher le graphique à partir du dernier fichier journal de données enregistrées.
+Cliquer sur le bouton `Graphique`, dans l'onglet `Graphique `va afficher le graphique à partir du dernier fichier journal de données enregistrées.
 
 ![48](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/48.jpg)
 
