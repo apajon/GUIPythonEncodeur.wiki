@@ -8,11 +8,11 @@ _Figure 36. : Interface graphique du logiciel de l'encodeur avec une connexion r
 
 Si rien n'apparaît, ou la connexion échoue, essayez:
 
-– 
+- 
     Débrancher/rebrancher l'encodeur.
-– 
+- 
     Revenir à la section du logiciel de l'enncodeur et le réinstaller.
-– 
+- 
     Contacter le développeur: adrien.pajon@gmail.com.
 
 Si tout va bien, si vous déplacez la roue de l'encodeur, vous allez voir les numéros s'afficher relatifs aux mesures.
