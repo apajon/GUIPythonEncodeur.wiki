@@ -26,32 +26,35 @@ Install Phidget needed drivers and libraries
 
 Install USB drivers:
 
-`sudo apt-get install libusb-1.0-0-dev -y`
-
+```shell
+sudo apt-get install libusb-1.0-0-dev -y
+```
 
 Install Phidget22 drivers:
 
-`wget https://www.phidgets.com/downloads/phidget22/libraries/linux/libphidget22.tar.gz`
+```shell
+wget https://www.phidgets.com/downloads/phidget22/libraries/linux/libphidget22.tar.gz
 
-`mkdir libphidget`
+mkdir libphidget
 
-`tar -xf libphidget22.tar.gz -C libphidget`
+tar -xf libphidget22.tar.gz -C libphidget
 
-`cd libphidget/libphidget22*`
+cd libphidget/libphidget22*
 
-`./configure`
+./configure
 
-`make`
+make
 
-`sudo make install`
+sudo make install
 
-`sudo cp plat/linux/udev/99-libphidget22.rules /etc/udev/rules.d`
+sudo cp plat/linux/udev/99-libphidget22.rules /etc/udev/rules.d
 
-`cd ../..`
+cd ../..
 
-`rm -R libphidget`
+rm -R libphidget
 
-`rm libphidget22.tar.gz`
+rm libphidget22.tar.gz
+```
 
 
 Install Phidget22 for python3:
