@@ -1,6 +1,6 @@
 ## 2.5 Reset distance
 
-The Reset distance button, in the tab _Connexion_, reset the displayed Distance to 0.
+The Reset distance button, in the tab `Connexion`, reset the displayed Distance to 0.
 
 **Note**: the displayed Distance is only visual and not recorded in the data log file.
 
