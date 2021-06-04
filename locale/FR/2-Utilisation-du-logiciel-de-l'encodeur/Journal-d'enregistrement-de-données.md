@@ -31,7 +31,7 @@ Vous pouvez choisir le nom du fichier avec `Fichier`, dans l'onglet `Options`.
 
 _Figure 46. : Interface graphique du logiciel de l'encodeur pour choisir le nom du fichier_
 
-**Note**: Le nom du fichier est automatiquement incrémenté en commençant avec 00 quand l'enregistrement des données commence. Les fichiers créés avec un nom quelconque de fichier “XXXX_” sont: XXXX_00.txt, XXXX_01.txt, XXX_02.txt, …
+**Note**: Le nom du fichier est automatiquement incrémenté en commençant avec 00 quand l'enregistrement des données commence. Les fichiers créés avec un nom quelconque de fichier `XXXX_` sont: `XXXX_00.txt`, `XXXX_01.txt`, `XXX_02.txt`, …
 
 **Note**: Le dernier nom de fichier sauvegardé est utilisé même si ce n'est pas le nom de fichier écrit au démarrage du système.
 
