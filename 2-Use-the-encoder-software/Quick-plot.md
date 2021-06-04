@@ -1,6 +1,6 @@
 ## 2.8 Quick plot
 
-Clicking on the button _Graph_, in the tab _Graph_ will display the plot from the last data log file.
+Clicking on the button `Graph`, in the tab `Graph` will display the plot from the last data log file.
 
 ![48](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/48.jpg)
 
