@@ -4,7 +4,7 @@
 
 Les données enregistrées sont sauvegardées dans in fichier texte (.txt) en format CSV.
 
-La première ligne est la colonne d'entête du format CSV et le délimiteur de colonne “, “.
+La première ligne est la colonne d'entête du format CSV et le délimiteur de colonne est `,`.
 
 **Note**: ne pas oublier l'espace après la virgule dans le délimiteur de colonne.
 
