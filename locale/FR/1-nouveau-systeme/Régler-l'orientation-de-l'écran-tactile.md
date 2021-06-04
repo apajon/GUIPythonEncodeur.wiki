@@ -1,6 +1,6 @@
 ## 1.6 Régler l'orientation de l'écran tactile
 
-Si l'écran taction est de haut en bas en conformité avec l'orientation avec le boitier, il y a deux façons de faire tourner l'écran, la facile et la moins facile (respectivement avec et sans un script automatique). 
+Si l'écran tactile est de haut en bas en conformité avec l'orientation avec le boitier, il y a deux façons de faire tourner l'écran, la facile et la moins facile (respectivement avec et sans un script automatique). 
 
 ### 1.6.1 Avec un script
 
