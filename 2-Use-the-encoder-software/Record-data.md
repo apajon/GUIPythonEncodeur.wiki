@@ -1,6 +1,6 @@
 ## 2.4 Record data
 
-Clicking on the _Register_ checkbox, in the tab _Connexion_, starts the recording of measures in a data log file.
+Clicking on the `Register` checkbox, in the tab `Connexion`, starts the recording of measures in a data log file.
 
 ![38](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/38.jpg)
 
