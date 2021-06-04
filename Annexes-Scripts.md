@@ -12,7 +12,7 @@
 
 ## Script installEncoder.sh
 
-```bash
+```vim
 # Install phidget needed drivers and libraries
 echo "Install USB drivers"
 sudo apt-get install libusb-1.0-0-dev -y
@@ -39,7 +39,7 @@ echo "Please REBOOT !!! to activate Phidget22 drivers"
 
 ## Script installMosquitto.sh
 
-```bash
+```vim
 # Install Mosquitto
 echo "Install Mosquitto"
 sudo apt update
@@ -50,7 +50,7 @@ mosquitto -v
 
 ## Script install_rotate_lcd.sh
 
-```bash
+```vim
 # Rotate lcd screentouch if upside-down
 echo "install rotate lcd screen"
 sudo printf "\nlcd_rotate=2\n" >> /boot/config.txt
@@ -59,7 +59,7 @@ echo "PLEASE, reboot to activate changes !!!"
 
 ## Script install_accessPoint.sh
 
-```bash
+```vim
 #install hostapd
 echo "Install hostapd"
 sudo apt install -y hostapd
@@ -126,7 +126,7 @@ rsn_pairwise=CCMP\n" >> /etc/hostapd/hostapd.conf
 
 ## Script activate_accessPoint.sh
 
-```bash
+```vim
 echo "Activate Access Point"
 sudo cp /etc/dhcpcd.conf.AC /etc/dhcpcd.conf
 sudo systemctl enable hostapd.service
@@ -136,7 +136,7 @@ sudo reboot
 
 ## Script desactivate_accessPoint.sh
 
-```bash
+```vim
 echo "Activate Access Point"
 sudo cp /etc/dhcpcd.conf.wifi /etc/dhcpcd.conf
 sudo systemctl disable hostapd.service
