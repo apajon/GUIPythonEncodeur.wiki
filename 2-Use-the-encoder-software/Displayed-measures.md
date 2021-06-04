@@ -1,6 +1,6 @@
 ## 2.3 Displayed measures
 
-The displayed measures, all in the tab _Connexion_, in order from top to bottom are:
+The displayed measures, all in the tab `Connexion`, in order from top to bottom are:
 
 -
     Time recording: in second, display the duration, from the software opening
