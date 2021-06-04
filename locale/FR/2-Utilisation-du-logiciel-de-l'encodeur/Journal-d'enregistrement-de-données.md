@@ -45,18 +45,18 @@ Vous pouvez choisir le chemin du dossier avec `Dossier`, dans l'onglet `Options`
 
 _Figure 47. : Interface graphique du logiciel de l'encodeur pour choisir le dossier_
 
-**Note**: si vous utilisez “./” au début du nom du dossier, le dossier va être le même que celui du logiciel.
+**Note**: si vous utilisez `./` au début du nom du dossier, le dossier va être le même que celui du logiciel.
 
-**Note**: si vous utilisez seulement “./” comme nom de dossier, le fichier journal va être directement enregistré dans le dossier contenant le logiciel.
+**Note**: si vous utilisez seulement `./` comme nom de dossier, le fichier journal va être directement enregistré dans le dossier contenant le logiciel.
 
-**Note**: ne mettez pas un “/” à la fin du nom du dossier. Sinon, le nom du dossier va être utilisé et vous allez obtenir:
+**Note**: ne mettez pas un `/` à la fin du nom du dossier. Sinon, le nom du dossier va être utilisé et vous allez obtenir:
 
 -
-    Nom du dossier: “./YYYY”
+    Nom du dossier: `./YYYY`
 - 
-    Nom du fichier: “XXXX”
+    Nom du fichier: `XXXX`
 - 
-    Nom du fichier résultant “YYYYXXXX_00.txt”
+    Nom du fichier résultant `YYYYXXXX_00.txt`
 
 **Note**: Le dernier chemin de dossier sauvegardé est utilisé même s'il n'est pas le chemin de dossier écrit au démarrage du système.
 
