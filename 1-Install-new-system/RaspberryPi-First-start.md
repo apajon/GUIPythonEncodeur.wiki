@@ -28,6 +28,6 @@ network.
 
 ![9](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/9.JPG)
 
-_Figure 9. : Wi-Fi network verification_
+_Figure 9. : Wi-Fi Network verification_
 
 You can also turn off the Bluetooth to save resources from the RaspberryPi.
