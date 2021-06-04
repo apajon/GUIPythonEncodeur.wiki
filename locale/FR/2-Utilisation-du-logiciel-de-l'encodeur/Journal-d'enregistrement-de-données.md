@@ -25,7 +25,7 @@ Les données enregistrées sont:
 
 ### 2.7.2 Nom du fichier
 
-Vous pouvez choisir le nom du fichier avec _Fichier_, dans l'onglet _Options_.
+Vous pouvez choisir le nom du fichier avec `Fichier`, dans l'onglet `Options`.
 
 ![46](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/46.jpg)
 
@@ -39,7 +39,7 @@ _Figure 46. : Interface graphique du logiciel de l'encodeur pour choisir le nom 
 
 ### 2.7.3 Dossier
 
-Vous pouvez choisir le chemin du dossier avec _Dossier_, dans l'onglet _Options_. Le chemin du dossier est où les données sont sauvegardées dans les fichiers journaux. Le dossier est automatiquement créé si nécessaire.
+Vous pouvez choisir le chemin du dossier avec `Dossier`, dans l'onglet `Options`. Le chemin du dossier est où les données sont sauvegardées dans les fichiers journaux. Le dossier est automatiquement créé si nécessaire.
 
 ![47](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/47.jpg)
 
