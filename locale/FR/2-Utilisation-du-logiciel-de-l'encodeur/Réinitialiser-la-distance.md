@@ -1,6 +1,6 @@
 ## 2.5 Réinitialiser la distance
 
-Le bouton _Réinitialiser distance_, dans l'onglet _Connexion_, remet à 0 la distance affichée.
+Le bouton `Réinitialiser distance`, dans l'onglet `Connexion`, remet à 0 la distance affichée.
 
 **Note**: la distance affichée est seulement visuelle et n'est pas enregistrée dans le fichier journal d'enregistrement.
 
