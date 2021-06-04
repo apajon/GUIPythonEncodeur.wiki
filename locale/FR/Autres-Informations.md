@@ -29,6 +29,8 @@
 
 - 
     GUI : Graphical User Interface (Interface utilisateur graphique)
+-
+    IPS: Images par seconde
 
 # Table des paramètres
 
