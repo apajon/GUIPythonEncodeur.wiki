@@ -59,7 +59,9 @@ rm libphidget22.tar.gz
 
 Install Phidget22 for python3:
 
-`sudo pip3 install Phidget22`
+```shell
+sudo pip3 install Phidget22
+```
 
 You can reboot the system to applied changes.
 
