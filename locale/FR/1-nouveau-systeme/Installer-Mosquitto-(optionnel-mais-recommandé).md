@@ -40,4 +40,4 @@ Vérifier que Mosquitto est bien installé avec la commande: `mosquitto -v`
 
 _Figure 22. : Un terminal avec la commande de vérification de Mosquitto_
 
-**Note**: parfois la commande `mosquitto -v` génère un message d'avertissement disant: “Error: Address already in use“. Ce message signifie que que Mosquitto est en train de fonctionner, donc ne pas s'inquiéter par rapport à ça.
+**Note**: parfois la commande `mosquitto -v` génère un message d'avertissement disant: “Error: Address already in use“. Ce message signifie que Mosquitto est en train de fonctionner, donc ne pas s'inquiéter par rapport à ça.
