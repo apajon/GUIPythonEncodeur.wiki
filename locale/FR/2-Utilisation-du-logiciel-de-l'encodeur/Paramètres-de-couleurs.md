@@ -26,9 +26,9 @@ _Figure 53. : Comment changer les couleurs pour le mode sombre_
 
 _Figure 54. : Le mode sombre_
 
-### 2.10.3 Personnaliser la couleur d'arrière plan
+### 2.10.3 Personnaliser la couleur d'arrière-plan
 
-Pour choisir une couleur d'arrière-plan, sélectionner dans la barre de menu _Affichage_, puis _Couleur_, puis _Palette de couleur arrière-plan_ (`CTRL `+ `P`). Un nouvel onglet avec une palette de couleur va apparaître, dans lequel vous pouvez choisir la couleur que vous voulez pour l'arrière-plan.
+Pour choisir une couleur d'arrière-plan, sélectionner dans la barre de menu _Affichage_, puis _Couleur_, puis _Palette de couleur arrière-plan_ (`CTRL `+ `P`). Un nouvel onglet avec une palette de couleur va apparaitre, dans lequel vous pouvez choisir la couleur que vous voulez pour l'arrière-plan.
 
 ![55](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/55.jpg)
 
@@ -40,11 +40,11 @@ _Figure 56. : La palette de couleurs_
 
 ![57](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/57.jpg)
 
-_Figure 57. : Un example d'une couleur d'arrière-plan personnalisée_
+_Figure 57. : Un exemple d'une couleur d'arrière-plan personnalisée_
 
 ### 2.10.4 Personnaliser la couleur du texte
 
-Pour choisir la couleur du texte, choisir dans la barre de menu _Affichage_, puis _Couleur_, puis _Palette de couleur texte_ (`CTRL `+ `Q`). Un nouvel onglet avec une palette de couleur va apparaître, dans lequel bous pouvez choisir la couleur que vous voulez pour le texte.
+Pour choisir la couleur du texte, choisir dans la barre de menu _Affichage_, puis _Couleur_, puis _Palette de couleur texte_ (`CTRL `+ `Q`). Un nouvel onglet avec une palette de couleur va apparaitre, dans lequel bous pouvez choisir la couleur que vous voulez pour le texte.
 
 ![58](https://github.com/apajon/GUIPythonEncodeur/blob/549947c5cbfcb1a8c0bfb416c9aa58764c06ad19/_IMAGES%20DOCUMENTATION/58.jpg)
 
