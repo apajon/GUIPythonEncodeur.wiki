@@ -31,7 +31,7 @@ You can choose the filename with `File`, in the tab `Options`.
 
 _Figure 46. : Main GUI of the Encoder software to choose filename_
 
-**Note**: The filename is automatically incremented starting with 00 when starting the data recording. The file created with filename “XXXX_” are like: XXXX_00.txt, XXXX_01.txt, XXX_02.txt, …
+**Note**: The filename is automatically incremented starting with 00 when starting the data recording. The file created with filename `XXXX_` are like: `XXXX_00.txt`, `XXXX_01.txt`, `XXX_02.txt`, …
 
 **Note**: The last saved filename is used even if it is not the filename written at the start of the system.
 
