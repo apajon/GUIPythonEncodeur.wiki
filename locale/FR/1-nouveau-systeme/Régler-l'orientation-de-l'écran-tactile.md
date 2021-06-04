@@ -22,9 +22,19 @@ Un terminal s'ouvre.
 
 _Figure 13. : Nouveau terminal_
 
-Écrire la commande suivante: `sudo nano /boot/config.txt` et appuyer sur `ENTER`.
+Écrire la commande suivante: 
 
-Descendre en bas du fichier et ajouter: `lcd_rotate=2`.
+```shell
+sudo nano /boot/config.txt
+```
+
+ et appuyer sur `ENTER`.
+
+Descendre en bas du fichier et ajouter: 
+
+```shell
+lcd_rotate=2
+```
 
 ![14](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/14.JPG)
 
@@ -32,4 +42,10 @@ _Figure 14. : modification de /boot/config.txt_
 
 Puis appuyer `Ctrl+s` (pour sauvegarder) et puis `Ctrl+x` (pour quitter)
 
-Pour redémarrer, écrire `sudo reboot` puis appuyer sur `ENTER`.
+Pour redémarrer, écrire: 
+
+```shell
+sudo reboot
+```
+
+et appuyer sur `ENTER`.
