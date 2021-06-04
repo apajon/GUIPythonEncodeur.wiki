@@ -78,8 +78,8 @@ sudo nano /etc/dhcpcd.conf
 
 It must have open a file. Scroll down to the end and add:
 
-    interface wlan0      
-        static ip_address=192.168.4.1/24
+interface wlan0      
+    static ip_address=192.168.4.1/24
         nohook wpa_supplicant
 
 ![28](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/28.JPG)
