@@ -1,10 +1,10 @@
 ## 1.5 Logiciel de l'encodeur (à faire)
 
-Télécharger le 
+Téléchargez le logiciel
 
-Vous devez installer les pilotes Phidget22 pour être en mesure à utiliser l'encodeur.
+Vous devez installer les pilotes Phidget22 pour être en mesure d'utiliser l'encodeur.
 
-Deux alternatives pour les installer, une facile et l'autre moins facile (respectivement avec et sans un script automatique).
+Deux alternatives pour les installer, avec un script automatique ou bien avec le terminal de commandes.
 
 ### 1.5.1 Avec un script
 
@@ -14,7 +14,7 @@ Redémarrer le système pour activer la modification et retourner à l'écran.
 
 ### 1.5.2 Avec le terminal de commandes
 
-Ouvrir un nouveau terminal avec `Ctrl+shift+T` ou cliquer sur le bouton de la barre de menu.
+Ouvrir un nouveau terminal avec `Ctrl+shift+T` ou cliquer sur le bouton dans la barre de menu.
 
 ![10](https://github.com/apajon/GUIPythonEncodeur/blob/40645e08225269486e0f0c7daa0785421ba219ee/_IMAGES%20DOCUMENTATION/10.JPG)
 

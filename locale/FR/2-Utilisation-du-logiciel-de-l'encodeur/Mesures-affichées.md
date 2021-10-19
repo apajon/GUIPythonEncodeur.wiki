@@ -1,6 +1,6 @@
 ## 2.3 Mesures affichées
 
-Les mesures affichées, toutes dans l'onglet `Connexion`, en ordre de haut en bas sont:
+Les mesures affichées, dans l'onglet `Connexion`, dans l'ordre de haut en bas sont:
 
 -
     Le temps d'enregistrement: en secondes, affiche la durée depuis que le logiciel est ouvert.
@@ -11,7 +11,7 @@ Les mesures affichées, toutes dans l'onglet `Connexion`, en ordre de haut en ba
 -
     Distance: en décimètres, la distance absolue totale mesurée par l'encodeur, en avançant et en reculant. La distance est seulement visuelle et n'est pas enregistrée.
 
-Le taux de rafraichissement (IPS) de l'affichage est de 10 Hz, même si la fréquence d'échantillonnage des mesures est supérieure, car un rafraichissement plus rapide est trop vite pour être observable par l'oeil humain. 
+Le taux de rafraichissement (IPS) de l'affichage est de 10 Hz, même si la fréquence d'échantillonnage des mesures est supérieure, car un rafraichissement plus élevé sera trop rapide pour être observable. 
 
 ![37](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/37.jpg)
 

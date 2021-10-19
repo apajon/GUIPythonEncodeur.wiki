@@ -2,7 +2,7 @@
 - [Partenaires](#partenaires)
 - [Table des abréviations](#table-des-abr-viations)
 - [Table des paramètres](#table-des-param-tres)
-- [Table of useful external software](#table-of-useful-external-software)
+- [Table des logiciels externes utiles](#table-des-logiciels-externes-utiles)
 - [Nétographie](#n-tographie)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
@@ -10,7 +10,7 @@
 # Auteurs de ce Wiki
 
 - 
-    Adrien Pajon, PhD
+    Adrien Pajon, ing, PhD
 - 
     François Routhier, ing, PhD
 - 
@@ -34,7 +34,7 @@
 
 # Table des paramètres
 
-If you follow the installation instructions you will have:
+Si vous suivez les instructions d'installation, vous aurez :
 
 - 
     Nom du point d'accès: PieEncoder
@@ -43,11 +43,11 @@ If you follow the installation instructions you will have:
 - 
     Mot de passe: amylior1234
 
-# Table of useful external software
+# Table des logiciels externes utiles
 
 **VNC viewer:** Pour accéder à distance et contrôler le bureau du RapsberryPi: https://www.realvnc.com/fr/connect/download/viewer/
 
-**CyberDuck:** Pour transférer facilement des données entre le RapsberryPi et un ordinateur distant via le protocole SFTP (pour sauvegarder, par exemple, une sauvegarde des fichiers journaux des données de l'encodeur): https://cyberduck.io
+**CyberDuck:** Pour transférer facilement des données entre le RapsberryPi et un ordinateur distant via le protocole SFTP (pour sauvegarder les données de l'encodeur, par exemple): https://cyberduck.io
 
 # Nétographie
 

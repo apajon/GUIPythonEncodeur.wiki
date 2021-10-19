@@ -1,15 +1,15 @@
 ## 2.8 Graphique rapide
 
-Cliquer sur le bouton `Graphique`, dans l'onglet `Graphique `va afficher le graphique à partir du dernier fichier journal de données enregistrées.
+Cliquer sur le bouton `Graphique`, dans l'onglet `Graphique ` affichera le graphique à partir des dernières données enregistrées.
 
 ![48](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/48.jpg)
 
 _Figure 48. : Interface graphique du logiciel de l'encodeur pour afficher le graphique_
 
-Un graphique va apparaitre dans l'espace dédié, et s'afficher par rapport au dernier fichier journal de données enregistrées avec:
+Un graphique apparaîtra dans l'espace dédié, et s'affichera par rapport aux dernières données enregistrées avec :
 
 – 
-    Le nom du fichier journal utilisé pour le graphique va être le titre du graphique.
+    Le titre du graphique sera le nom du fichier des données.
 –
     L'axe des abscisses représente le temps des données enregistrées en secondes. 
 –
@@ -19,8 +19,8 @@ Un graphique va apparaitre dans l'espace dédié, et s'afficher par rapport au d
 
 ![49](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/49.JPG)
 
-_Figure 49. : Exemple de l'affichage d'un fichier journal sous forme de graphique_
+_Figure 49. : Exemple de graphique_
 
-**Note**: Le fichier journal utilisé pour afficher les données sous forme de graphique est basé sur le dernier chemin de dossier + fichier sauvegardé.
+**Note**: Le fichier de données utilisé pour afficher le graphique est basé sur le dernier chemin du dossier + fichier sauvegardé.
 
-**Note**:  Le graphique cherche pour le dernier des fichiers journaux consécutifs. Ça signifie par exemple que si on a des fichiers de 00 à 05, mais le 05 est manquant, le 03 va être affiché sous forme de graphique.
+**Note**:  Le graphique cherche le dernier numéro de fichier consécutif. Cela signifie par exemple que si on a des fichiers de 00 à 05, mais que le 04 est manquant, le 03 sera affiché sous forme de graphique.

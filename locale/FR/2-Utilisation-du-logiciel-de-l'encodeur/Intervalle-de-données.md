@@ -6,7 +6,7 @@ Dans la section Intervalle de données, dans l'onglet `Options`, la période d'�
 
 _Figure 43. : Interface graphique du logiciel de l'encodeur avec la section Intervalle de données_
 
-**Note**: Cette valeur n'influence pas de taux de rafraichissement des données affichées.
+**Note**: Cette valeur n'influence pas le taux de rafraichissement des données affichées.
 
 **Note**: La dernière valeur sauvegardée est utilisée même si ce n'est pas la valeur écrite au démarrage du système.
 

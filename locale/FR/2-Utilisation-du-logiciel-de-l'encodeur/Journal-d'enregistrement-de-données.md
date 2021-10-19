@@ -2,26 +2,26 @@
 
 ### 2.7.1 Format du fichier
 
-Les données enregistrées sont sauvegardées dans in fichier texte (.txt) en format CSV.
+Les données enregistrées sont sauvegardées dans un fichier texte (.txt) en format CSV.
 
-La première ligne est la colonne d'entête du format CSV et le délimiteur de colonne est `,`.
+La première ligne est la colonne d'entête du format CSV et le délimiteur de colonne est `, `.
 
 **Note**: ne pas oublier l'espace après la virgule dans le délimiteur de colonne.
 
 ![45](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/45.JPG)
 
-_Figure 45. : Example d'un fichier journal d'enregistrement de données_
+_Figure 45. : Exemple d'un fichier journal d'enregistrement de données_
 
 Les données enregistrées sont:
 
 -
-    Le temps d'enregistrement: en secondes, affiche la durée depuis que le logiciel est ouvert.
+    Le temps d'enregistrement: en secondes, affiche la durée d'enregistrement depuis que le logiciel est ouvert.
 -    
     La variation de position: Le nombre d'impulsions détectées par l'encodeur durant le dernier intervalle de temps avec une durée représentée par la variation de temps. 
 -    
     La variation de temps: en millisecondes, l'intervalle de temps depuis la dernière impulsion de temps a été compté, relativement au changement de position.
 - 
-    Index déclenché: Je ne sais pas ce que c'est, car je ne l'ai pas utilisé. Regarder la documentation de Phidget22 pour plus d'informations.
+    Index déclenché: Regarder la documentation de Phidget22 pour plus d'informations.
 
 ### 2.7.2 Nom du fichier
 
@@ -39,7 +39,7 @@ _Figure 46. : Interface graphique du logiciel de l'encodeur pour choisir le nom 
 
 ### 2.7.3 Dossier
 
-Vous pouvez choisir le chemin du dossier avec `Dossier`, dans l'onglet `Options`. Le chemin du dossier est où les données sont sauvegardées dans les fichiers journaux. Le dossier est automatiquement créé si nécessaire.
+Vous pouvez choisir le chemin du dossier avec `Dossier`, dans l'onglet `Options`. Le chemin du dossier se situe là où les données sont sauvegardées. Le dossier est automatiquement créé si nécessaire.
 
 ![47](https://github.com/apajon/GUIPythonEncodeur/blob/99ce15f744514a98cf63d3dd374ec92ab557715d/_IMAGES%20DOCUMENTATION/47.jpg)
 

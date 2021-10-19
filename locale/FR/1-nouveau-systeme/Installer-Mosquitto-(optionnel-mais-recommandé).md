@@ -2,7 +2,7 @@
 
 Mosquitto est utile pour facilier l'enregistrement des données de l'encodeur avec une fréquence d'échantillonage élevée.
 
-Il y a deux alternatives pour l'installer, celle facile et celle moins facile (respectivement avec et sans un script automatique).
+Il y a deux alternatives pour l'installer, avec un script automatique ou bien avec le terminal de commandes.
 
 ### 1.8.1 Avec un script
 
@@ -12,7 +12,7 @@ Redémarrer le système n'est pas nécessaire.
 
 ### 1.8.2 Avec le terminal de commandes
 
-Ouvrir un nouveau terminal avec`Ctrl+shift+T` ou cliquer sur le bouton de la barre de menu
+Ouvrir un nouveau terminal avec`Ctrl+shift+T` ou bien cliquer sur le bouton dans la barre de menu
 
 ![19](https://github.com/apajon/GUIPythonEncodeur/blob/82c3b79f0fec7041edb303ac97dc88348e0c47e0/_IMAGES%20DOCUMENTATION/19.JPG)
 
@@ -52,4 +52,4 @@ mosquitto -v
 
 _Figure 22. : Un terminal avec la commande de vérification de Mosquitto_
 
-**Note**: parfois la commande `mosquitto -v` génère un message d'avertissement disant: `Error: Address already in use.` Ce message signifie que Mosquitto est en train de fonctionner, donc ne pas s'inquiéter par rapport à ça.
+**Note**: parfois la commande `mosquitto -v` génère un message d'avertissement disant: `Error: Address already in use.` Ce message signifie que Mosquitto est en train de fonctionner, il n'y a donc pas d'inquiétudes à avoir.
